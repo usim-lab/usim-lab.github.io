@@ -4879,7 +4879,7 @@
         },
         {
          "t": "p",
-         "html": "<b>[In preparation]<br>Main author : 5</b><i><br></i>[5<u>]</u> <b><u>Jinuk Choi</u></b>†, Gyoung Hwa Jeong†, Youngtak Kim†, Hyojung Lim, and Uk Sim*, \"XXXX/MWCNT for NO3RR\", <i>Submitted<br></i>[4<u>]</u> <b><u>Jinuk Choi</u></b>†, Hyojung Lim†, Seonghyeon Park†, and Uk Sim*, \"High-Entropy Oxide for NOxRR and OER\", <i>Submitted<br></i>[3<u>]</u> Hyojung Lim†, <b><u>Jinuk Choi</u></b>†, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani,  and Uk Sim*, \"Mo-based Catalyst for NO3RR\", <i>Submitted<br></i>[2<u>]</u> Seongjun Cho†, <b><u>Jinuk Choi</u></b>†, Uk Sim*, Tae-Hoon Kim*, \"High Entropy Catalyst for Water Electrolysis\", <i>In progress<br></i>[1<u>]</u> Eunji Baek†, <b><u>Jinuk Choi</u></b>†, Uk Sim*, and Kyoungsuk Jin*, \"Electrochemical Polymer Reduction\", <i>In progress<br><br></i>"
+         "html": "<b>[In preparation]<br>Main author : 6</b><i><br></i>[6<u>]</u> <b><u>Jinuk Choi</u></b>†, Gyoung Hwa Jeong†, Youngtak Kim†, Hyojung Lim, and Uk Sim*, \"XXXX/MWCNT for NO3RR\", <i>Submitted<br></i>[5<u>]</u> <b><u>Jinuk Choi</u></b>†, Hyojung Lim†, Seonghyeon Park†, and Uk Sim*, \"High-Entropy Oxide for NOxRR and OER\", <i>Submitted<br></i>[4<u>]</u> Hyojung Lim†, <b><u>Jinuk Choi</u></b>†, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani,  and Uk Sim*, \"Mo-based Catalyst for NO3RR\", <i>Submitted<br></i>[3<u>]</u> <b><u>Jinuk Choi</u></b>†, Eunji Baek†, Uk Sim*, and Kyoungsuk Jin*, \"Review of Electrochemical Polymer Reduction\", <i>Submitted<br></i>[2<u>]</u> Seongjun Cho†, <b><u>Jinuk Choi</u></b>†, Uk Sim*, Tae-Hoon Kim*, \"High Entropy Catalyst for Water Electrolysis\", <i>In progress<br></i>[1<u>]</u> Eunji Baek†, <b><u>Jinuk Choi</u></b>†, Uk Sim*, and Kyoungsuk Jin*, \"Electrochemical Polymer Reduction\", <i>In progress<br><br></i>"
         },
         {
          "t": "p",
@@ -39613,19 +39613,23 @@
       },
       {
        "k": "p",
-       "html": "Main author : 5"
+       "html": "Main author : 6"
       },
       {
        "k": "p",
-       "html": "[5<u>]</u> <b><u>Jinuk Choi</u></b>†, Gyoung Hwa Jeong†, Youngtak Kim†, Hyojung Lim, and Uk Sim*, \"XXXX/MWCNT for NO3RR\", <i>Submitted</i>"
+       "html": "[6<u>]</u> <b><u>Jinuk Choi</u></b>†, Gyoung Hwa Jeong†, Youngtak Kim†, Hyojung Lim, and Uk Sim*, \"XXXX/MWCNT for NO3RR\", <i>Submitted</i>"
       },
       {
        "k": "p",
-       "html": "[4<u>]</u> <b><u>Jinuk Choi</u></b>†, Hyojung Lim†, Seonghyeon Park†, and Uk Sim*, \"High-Entropy Oxide for NOxRR and OER\", <i>Submitted</i>"
+       "html": "[5<u>]</u> <b><u>Jinuk Choi</u></b>†, Hyojung Lim†, Seonghyeon Park†, and Uk Sim*, \"High-Entropy Oxide for NOxRR and OER\", <i>Submitted</i>"
       },
       {
        "k": "p",
-       "html": "[3<u>]</u> Hyojung Lim†, <b><u>Jinuk Choi</u></b>†, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani,  and Uk Sim*, \"Mo-based Catalyst for NO3RR\", <i>Submitted</i>"
+       "html": "[4<u>]</u> Hyojung Lim†, <b><u>Jinuk Choi</u></b>†, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani,  and Uk Sim*, \"Mo-based Catalyst for NO3RR\", <i>Submitted</i>"
+      },
+      {
+       "k": "p",
+       "html": "[3<u>]</u> <b><u>Jinuk Choi</u></b>†, Eunji Baek†, Uk Sim*, and Kyoungsuk Jin*, \"Review of Electrochemical Polymer Reduction\", <i>Submitted</i>"
       },
       {
        "k": "p",
@@ -39737,7 +39741,7 @@
       }
      ],
      "stats": {
-      "main": 25,
+      "main": 26,
       "co": 8
      },
      "degree_suffix": ""
