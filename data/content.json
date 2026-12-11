@@ -4226,7 +4226,11 @@
         },
         {
          "t": "p",
-         "html": "<b>Main author: 7<br>Co-author : 9</b>"
+         "html": "<b>Main author: 8<br>Co-author : 9</b>"
+        },
+        {
+         "t": "p",
+         "html": "17. Joon Young Kim†, Kyu In Shim†, <b><u>Tae-Yong An†</u></b>, Seungil Park†, Jeong Woo Han, Kwang Ho Lee, Gyoung Hwa Jeong, Subramani Surendran, Hyojin Noh, Tae-Hoon Kim*, Jong Won Shin*, Uk Sim*, and Nam Ho Heo*, \"Water-Mediated Halide-Selective Coupling in Zeolite-Confined Lead Halide Quantum Dots with Narrow Emission Bandwidths\"<i>, </i><b><i>Advanced Functional Materials</i></b><i>, 2026, Accepted</i> <i>(Impact Factor 19.9, JCR 4.7% in PHYSICS, APPLIED 9/191</i>)"
         },
         {
          "t": "p",
@@ -10376,6 +10380,46 @@
      "is_title": false
     },
     {
+     "id": "h.445c60ee65de5740_0",
+     "banner": null,
+     "cols": [
+      {
+       "id": "h.445c60ee65de5740_3",
+       "blocks": [
+        {
+         "t": "p",
+         "html": "165."
+        },
+        {
+         "t": "p",
+         "html": "Joon Young Kim†, Kyu In Shim†, Tae-Yong An†, Seungil Park†, Jeong Woo Han, Kwang Ho Lee, Gyoung Hwa Jeong, Subramani Surendran, Hyojin Noh, Tae-Hoon Kim*, Jong Won Shin*, Uk Sim*, and Nam Ho Heo*"
+        },
+        {
+         "t": "p",
+         "html": "\"Water-Mediated Halide-Selective Coupling in Zeolite-Confined Lead Halide Quantum Dots with Narrow Emission Bandwidths\""
+        },
+        {
+         "t": "p",
+         "html": "<b><i>Advanced Functional Materials</i></b><i>, 2026, Accepted </i>"
+        },
+        {
+         "t": "p",
+         "html": "<i>(Impact Factor 19.9, JCR 4.7% in PHYSICS, APPLIED 9/191</i>)"
+        },
+        {
+         "t": "p",
+         "html": "<b>Wiley</b>"
+        },
+        {
+         "t": "p",
+         "html": "<b>※ Acknowledgment<br></b>RS-2026-25554569 (<b>성균관대 글로컬랩</b>), RS-2026-25501632 (<b>NRL</b>), 2026-RISE(Glocal University 30)-05-011 (<b>외부</b>), K26L4M2C3 (<b>외부</b>), RS-2022-NR071859 (<b>외부</b>)"
+        }
+       ]
+      }
+     ],
+     "is_title": false
+    },
+    {
      "id": "h.380dd03e7ed84965_1",
      "banner": null,
      "cols": [
@@ -10412,11 +10456,11 @@
      "is_title": false
     },
     {
-     "id": "h.445c60ee65de5740_0",
+     "id": "h.5f17961facfa5bf_4",
      "banner": null,
      "cols": [
       {
-       "id": "h.445c60ee65de5740_3",
+       "id": "h.5f17961facfa5bf_7",
        "blocks": [
         {
          "t": "p",
@@ -38893,11 +38937,15 @@
       },
       {
        "k": "p",
-       "html": "<b>Main author: 7</b>"
+       "html": "<b>Main author: 8</b>"
       },
       {
        "k": "p",
        "html": "Co-author : 9"
+      },
+      {
+       "k": "p",
+       "html": "17. Joon Young Kim†, Kyu In Shim†, <b><u>Tae-Yong An†</u></b>, Seungil Park†, Jeong Woo Han, Kwang Ho Lee, Gyoung Hwa Jeong, Subramani Surendran, Hyojin Noh, Tae-Hoon Kim*, Jong Won Shin*, Uk Sim*, and Nam Ho Heo*, \"Water-Mediated Halide-Selective Coupling in Zeolite-Confined Lead Halide Quantum Dots with Narrow Emission Bandwidths\"<i>, </i><b><i>Advanced Functional Materials</i></b><i>, 2026, Accepted</i> <i>(Impact Factor 19.9, JCR 4.7% in PHYSICS, APPLIED 9/191</i>)"
       },
       {
        "k": "p",
@@ -39017,7 +39065,7 @@
       }
      ],
      "stats": {
-      "main": 7,
+      "main": 8,
       "co": 9
      },
      "degree_suffix": ""
@@ -44186,6 +44234,32 @@
   ],
   "items": [
    {
+    "num": 165,
+    "images": [],
+    "group": 2026,
+    "authors": "Joon Young Kim†, Kyu In Shim†, Tae-Yong An†, Seungil Park†, Jeong Woo Han, Kwang Ho Lee, Gyoung Hwa Jeong, Subramani Surendran, Hyojin Noh, Tae-Hoon Kim*, Jong Won Shin*, Uk Sim*, and Nam Ho Heo*",
+    "title": "Water-Mediated Halide-Selective Coupling in Zeolite-Confined Lead Halide Quantum Dots with Narrow Emission Bandwidths",
+    "title_html": "\"Water-Mediated Halide-Selective Coupling in Zeolite-Confined Lead Halide Quantum Dots with Narrow Emission Bandwidths\"",
+    "journal_html": "<b><i>Advanced Functional Materials</i></b><i>, 2026, Accepted </i>",
+    "journal_text": "Advanced Functional Materials, 2026, Accepted",
+    "journal": "Advanced Functional Materials",
+    "year": 2026,
+    "doi": "",
+    "pdf": "",
+    "links": [],
+    "impact": "Impact Factor 19.9, JCR 4.7% in PHYSICS, APPLIED 9/191",
+    "accepted": true,
+    "in_press": false,
+    "publisher": "Wiley",
+    "ack": [
+     "RS-2026-25554569 (<b>성균관대 글로컬랩</b>), RS-2026-25501632 (<b>NRL</b>), 2026-RISE(Glocal University 30)-05-011 (<b>외부</b>), K26L4M2C3 (<b>외부</b>), RS-2022-NR071859 (<b>외부</b>)"
+    ],
+    "notes": [],
+    "news": [],
+    "cover": false,
+    "extra_html": []
+   },
+   {
     "num": 164,
     "images": [],
     "group": 2026,
@@ -49294,8 +49368,8 @@
    }
   ],
   "in_prep_link": "https://sites.google.com/view/uksim/publicationin-prep",
-  "count": 164,
-  "max_num": 164
+  "count": 165,
+  "max_num": 165
  },
  "covers": [
   "assets/img/1db1e3df2f1c.jpg",
@@ -57834,8 +57908,8 @@
   }
  ],
  "stats": {
-  "publications": 164,
-  "publications_listed": 164,
+  "publications": 165,
+  "publications_listed": 165,
   "patents_registered": 17,
   "patents_applications": 30,
   "presentations": 326,
