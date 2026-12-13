@@ -1094,12 +1094,40 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     $$("#mobile-menu a").forEach((a) => a.addEventListener("click", () => $("#mobile-menu").classList.remove("show")));
     $$("[data-set-lang]").forEach((b) => b.onclick = () => setLang(b.dataset.setLang));
     $("#nav-search").onclick = () => openChat("search");
+    bindNavMore();
     const links = $$(".nav-links > a"), ind = $(".nav-indicator"), parent = $(".nav-links");
     const move = (el) => { if (!el) { ind.style.opacity = 0; return; } const r = el.getBoundingClientRect(), pr = parent.getBoundingClientRect(); ind.style.left = (r.left - pr.left) + "px"; ind.style.width = r.width + "px"; ind.style.opacity = 1; };
     links.forEach((l) => l.addEventListener("mouseenter", () => move(l)));
     parent.addEventListener("mouseleave", () => move(parent.querySelector(":scope > a.active")));
     window.addEventListener("resize", () => move(parent.querySelector(":scope > a.active")));
     setActiveNav(currentSlug || "");
+  }
+  /* "More" menu: hover opens it and leaving closes it only after a short delay (so the pointer can travel
+     into the menu); click / tap / Enter toggles it; outside click, Escape, or picking an item closes it. */
+  let moreTimer = 0, moreGlobal = false;
+  function setMore(on) {
+    const more = $(".nav-more"); if (!more) return;
+    clearTimeout(moreTimer);
+    more.classList.toggle("open", on);
+    const b = more.querySelector(":scope > button"); if (b) b.setAttribute("aria-expanded", on ? "true" : "false");
+  }
+  function bindNavMore() {
+    const more = $(".nav-more"); if (!more) return;
+    const btn = more.querySelector(":scope > button");
+    let lastPointer = "";
+    btn.type = "button"; btn.setAttribute("aria-haspopup", "true"); btn.setAttribute("aria-expanded", "false");
+    more.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") setMore(true); });
+    more.addEventListener("pointerleave", (e) => { if (e.pointerType !== "mouse") return; clearTimeout(moreTimer); moreTimer = setTimeout(() => setMore(false), 450); });
+    more.addEventListener("pointerdown", (e) => { lastPointer = e.pointerType; });
+    // a mouse click on the button keeps the hover-opened menu open; touch / pen / keyboard toggle it
+    btn.addEventListener("click", (e) => { e.preventDefault(); setMore(lastPointer === "mouse" ? true : !more.classList.contains("open")); lastPointer = ""; });
+    $$(".nav-drop a", more).forEach((a) => a.addEventListener("click", () => setMore(false)));
+    more.addEventListener("focusin", (e) => { if (e.target.closest(".nav-drop")) setMore(true); });
+    more.addEventListener("focusout", (e) => { if (!more.contains(e.relatedTarget) && !more.matches(":hover")) setMore(false); });
+    if (moreGlobal) return;
+    moreGlobal = true;
+    document.addEventListener("pointerdown", (e) => { const m = $(".nav-more"); if (m && m.classList.contains("open") && !m.contains(e.target)) setMore(false); }, true);
+    document.addEventListener("keydown", (e) => { const m = $(".nav-more"); if (e.key === "Escape" && m && m.classList.contains("open")) { setMore(false); if (m.contains(document.activeElement)) m.querySelector(":scope > button").focus(); } });
   }
   function setActiveNav(slug) {
     $$(".nav-links a, .nav-drop a").forEach((a) => a.classList.toggle("active", a.dataset.slug === slug || (slug.startsWith(a.dataset.slug + "/") && a.dataset.slug)));
