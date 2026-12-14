@@ -1284,8 +1284,22 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
   }
 
   /* ---- "Ask AI" on page items: hover pill (mouse) + AI tap mode (touch and mouse) ---- */
-  let pillRef = null, pillTimer = null, lensOn = false;
-  function positionPill(el) { const pill = $("#ai-pill"); const r = el.getBoundingClientRect(); pill.style.left = Math.max(90, Math.min(window.innerWidth - 90, r.left + r.width / 2)) + "px"; pill.style.top = Math.max(60, r.top) + "px"; }
+  let pillRef = null, pillTimer = null, pillMute = null, lensOn = false;
+  // The pill straddles the hovered item's top edge, so the way up to it never leaves the item
+  // (it used to float above the item, over the item before it: moving toward it handed it to
+  // that item, and for items whose top was scrolled away it landed on the nav bar). When the
+  // item's top is hidden, the pill sits just inside the item's visible part, below the nav.
+  function positionPill(el) {
+    const pill = $("#ai-pill"); const r = el.getBoundingClientRect();
+    const nav = $(".nav"); const navB = nav ? Math.max(0, nav.getBoundingClientRect().bottom) : 0;
+    const w = pill.offsetWidth || 200, h = pill.offsetHeight || 36, vw = window.innerWidth, vh = window.innerHeight;
+    let cy = r.top >= navB + h / 2 + 6 ? r.top : Math.max(r.top, navB) + h / 2 + 8;
+    cy = Math.max(navB + h / 2 + 6, Math.min(cy, vh - h / 2 - 6));
+    const half = w / 2 + 10; let cx = r.left + r.width / 2;
+    if (r.width > w + 20) cx = Math.max(Math.max(r.left, 0) + half, Math.min(Math.min(r.right, vw) - half, cx));
+    cx = Math.max(w / 2 + 8, Math.min(vw - w / 2 - 8, cx));
+    pill.style.left = cx + "px"; pill.style.top = cy + "px";
+  }
   let lensObs = null;
   function syncLensBadges() {
     if (!lensOn) { $$(".lens-badge").forEach((b) => b.remove()); return; }
@@ -1314,22 +1328,33 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
       askAbout(el.getAttribute("data-ai"));
     }, true);
     if (!window.matchMedia("(hover: hover)").matches) return;
+    const hidePill = () => { clearTimeout(pillTimer); pill.classList.remove("show"); if (pillRef) pillRef.classList.remove("ai-hot"); pillRef = null; };
+    // leaving the item or the pill only hides it after a pause, and not while the pointer is back on either
+    const hideSoon = (ms) => { clearTimeout(pillTimer); pillTimer = setTimeout(() => { if (pill.matches(":hover") || (pillRef && pillRef.isConnected && pillRef.matches(":hover"))) return; hidePill(); }, ms); };
     document.addEventListener("mouseover", (e) => {
-      const el = e.target.closest("[data-ai]"); if (!el || lensOn) return;
+      if (lensOn || pill.contains(e.target)) return;
+      const off = e.target.closest(".nav, #chat-panel, #tabbar, #profile-panel, #lightbox");
+      const el = off ? null : e.target.closest("[data-ai]"); if (pillMute && el !== pillMute) pillMute = null;
+      if (off) { if (pillRef) hidePill(); return; }
+      if (!el || el === pillMute) return; // just asked about this item: no pill again until the pointer leaves it
+      clearTimeout(pillTimer);
+      if (el === pillRef && pill.classList.contains("show")) return; // moving inside the same item: keep the pill where it is
       if (pillRef && pillRef !== el) pillRef.classList.remove("ai-hot");
-      clearTimeout(pillTimer); pillRef = el; el.classList.add("ai-hot");
+      pillRef = el; el.classList.add("ai-hot");
       $("#ai-pill-text").textContent = (LANG === "en" ? "Ask AI — " : "AI에게 물어보기 — ") + (el.getAttribute("data-ai-label") || "");
       positionPill(el); pill.classList.add("show");
     });
     document.addEventListener("mouseout", (e) => {
       const el = e.target.closest("[data-ai]"); if (!el || el !== pillRef) return;
       if (e.relatedTarget && (el.contains(e.relatedTarget) || pill.contains(e.relatedTarget))) return;
-      pillTimer = setTimeout(() => { if (!pill.matches(":hover")) { pill.classList.remove("show"); el.classList.remove("ai-hot"); pillRef = null; } }, 280);
+      hideSoon(600);
     });
     pill.addEventListener("mouseenter", () => clearTimeout(pillTimer));
-    pill.addEventListener("mouseleave", () => { pill.classList.remove("show"); if (pillRef) pillRef.classList.remove("ai-hot"); pillRef = null; });
-    pill.addEventListener("click", () => { if (!pillRef) return; const ref = pillRef.getAttribute("data-ai"); pill.classList.remove("show"); pillRef.classList.remove("ai-hot"); askAbout(ref); });
-    window.addEventListener("scroll", () => { if (pillRef && pill.classList.contains("show")) positionPill(pillRef); }, { passive: true });
+    pill.addEventListener("mouseleave", (e) => { if (pillRef && e.relatedTarget && pillRef.contains(e.relatedTarget)) return; hideSoon(600); });
+    pill.addEventListener("click", () => { if (!pillRef) return; const ref = pillRef.getAttribute("data-ai"); pillMute = pillRef; hidePill(); askAbout(ref); });
+    window.addEventListener("scroll", () => { if (!pillRef || !pill.classList.contains("show")) return; if (!pillRef.isConnected) return hidePill(); positionPill(pillRef); }, { passive: true });
+    window.addEventListener("hashchange", hidePill);
+    window.addEventListener("blur", hidePill);
   }
   function askAbout(ref) {
     const item = resolveItem(ref); if (!item) return;

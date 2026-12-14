@@ -887,11 +887,12 @@ section.sec.alt { background: var(--bg-2); }
 /* ================================================================
    HOVER "ASK AI" PILL
    ================================================================ */
-#ai-pill { position: fixed; z-index: 70; padding: 8px 14px; border-radius: 9999px; background: rgba(20,20,25,.9); color: #fff; font-size: 12px; font-weight: 600;
+#ai-pill { position: fixed; z-index: 48; padding: 8px 14px; border-radius: 9999px; background: rgba(20,20,25,.9); color: #fff; font-size: 12px; font-weight: 600;
   backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); border: 1px solid rgba(255,255,255,.2);
-  box-shadow: 0 12px 28px -8px rgba(0,0,0,.35); opacity: 0; transform: translate(-50%, -150%) scale(.9); pointer-events: none; white-space: nowrap; max-width: 80vw; overflow: hidden; text-overflow: ellipsis;
+  box-shadow: 0 12px 28px -8px rgba(0,0,0,.35); opacity: 0; transform: translate(-50%, -30%) scale(.9); pointer-events: none; white-space: nowrap; max-width: min(460px, 80vw); overflow: hidden; text-overflow: ellipsis;
   transition: opacity .25s, transform .3s cubic-bezier(.34,1.56,.64,1); cursor: pointer; }
-#ai-pill.show { opacity: 1; transform: translate(-50%, -180%) scale(1); pointer-events: auto; }
+/* centred on the point positionPill gives (the item's top edge), below the nav bar (z 50) */
+#ai-pill.show { opacity: 1; transform: translate(-50%, -50%) scale(1); pointer-events: auto; }
 #ai-pill:hover { background: #000; }
 #ai-pill::before { content: ""; position: absolute; bottom: -5px; left: 50%; transform: translateX(-50%) rotate(45deg); width: 10px; height: 10px; background: inherit; border-right: 1px solid rgba(255,255,255,.2); border-bottom: 1px solid rgba(255,255,255,.2); }
 #ai-pill .ai-spark { margin-right: 6px; }
