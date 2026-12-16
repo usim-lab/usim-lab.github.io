@@ -10360,6 +10360,46 @@
        "blocks": [
         {
          "t": "p",
+         "html": "166."
+        },
+        {
+         "t": "p",
+         "html": "Junho Shim, Il-Gu Kim, Dongjin Lee, Pildo Jeong, Dae Jun Moon*, Gyoung Hwa Jeong*, Tae-Hoon Kim*, and Uk Sim*"
+        },
+        {
+         "t": "p",
+         "html": "\"Machine-Learning Interatomic Potentials for Materials: Why They Emerged, What They Enable, and Where They Fail\""
+        },
+        {
+         "t": "p",
+         "html": "<b><i>Electronic Materials Letters</i></b><i>, 2026, Accepted, </i><a href=\"https://doi.org/10.1007/s13391-026-00677-w\" target=\"_blank\" rel=\"noopener\"><i><u>https://doi.org/10.1007/s13391-026-00677-w</u></i></a>"
+        },
+        {
+         "t": "p",
+         "html": "<i>(Impact Factor 3.1, JCR 57.6% in MATERIALS SCIENCE, MULTIDISCIPLINARY 272/472)</i>"
+        },
+        {
+         "t": "p",
+         "html": "<b>Springer </b>"
+        },
+        {
+         "t": "p",
+         "html": "<b>※ Acknowledgment<br></b>2026-anchor-05-011, 2026-1408-01, 2021M3H4A6A01045764 (<b>구조안전</b>), RS-2026-25586296"
+        }
+       ]
+      }
+     ],
+     "is_title": false
+    },
+    {
+     "id": "h.1f78dbf53c4e1a95_0",
+     "banner": null,
+     "cols": [
+      {
+       "id": "h.1f78dbf53c4e1a95_3",
+       "blocks": [
+        {
+         "t": "p",
          "html": "165."
         },
         {
@@ -44171,6 +44211,32 @@
   ],
   "items": [
    {
+    "num": 166,
+    "images": [],
+    "group": 2026,
+    "authors": "Junho Shim, Il-Gu Kim, Dongjin Lee, Pildo Jeong, Dae Jun Moon*, Gyoung Hwa Jeong*, Tae-Hoon Kim*, and Uk Sim*",
+    "title": "Machine-Learning Interatomic Potentials for Materials: Why They Emerged, What They Enable, and Where They Fail",
+    "title_html": "\"Machine-Learning Interatomic Potentials for Materials: Why They Emerged, What They Enable, and Where They Fail\"",
+    "journal_html": "<b><i>Electronic Materials Letters</i></b><i>, 2026, Accepted, </i><a href=\"https://doi.org/10.1007/s13391-026-00677-w\" target=\"_blank\" rel=\"noopener\"><i><u>https://doi.org/10.1007/s13391-026-00677-w</u></i></a>",
+    "journal_text": "Electronic Materials Letters, 2026, Accepted, https://doi.org/10.1007/s13391-026-00677-w",
+    "journal": "Electronic Materials Letters",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s13391-026-00677-w",
+    "pdf": "",
+    "links": [],
+    "impact": "Impact Factor 3.1, JCR 57.6% in MATERIALS SCIENCE, MULTIDISCIPLINARY 272/472",
+    "accepted": true,
+    "in_press": false,
+    "publisher": "Springer",
+    "ack": [
+     "2026-anchor-05-011, 2026-1408-01, 2021M3H4A6A01045764 (<b>구조안전</b>), RS-2026-25586296"
+    ],
+    "notes": [],
+    "news": [],
+    "cover": false,
+    "extra_html": []
+   },
+   {
     "num": 165,
     "images": [],
     "group": 2026,
@@ -49305,8 +49371,8 @@
    }
   ],
   "in_prep_link": "https://sites.google.com/view/uksim/publicationin-prep",
-  "count": 165,
-  "max_num": 165
+  "count": 166,
+  "max_num": 166
  },
  "covers": [
   "assets/img/1db1e3df2f1c.jpg",
@@ -57845,8 +57911,8 @@
   }
  ],
  "stats": {
-  "publications": 165,
-  "publications_listed": 165,
+  "publications": 166,
+  "publications_listed": 166,
   "patents_registered": 17,
   "patents_applications": 30,
   "presentations": 326,
