@@ -131,6 +131,10 @@ window.NEEL_OVERRIDES = {
           ]
       }
   },
+  "scholar": {
+    "_note": "논문 목록의 인용 지표 옆에 'Google Scholar 프로필' 링크를 붙이려면 심욱 교수님 Scholar 프로필 주소(https://scholar.google.com/citations?user=...)를 넣으세요. 비워 두면 링크를 숨깁니다.",
+    "profile": "https://scholar.google.com/citations?user=g5Ic06oAAAAJ"
+  },
   "ai": {
     "endpoint": "https://usim-ai.usim-ai.workers.dev",
     "model": "claude-opus-5-5"

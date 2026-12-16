@@ -1,0 +1,1098 @@
+{
+ "_about": "DOIs for papers that have none on the Google Site (sync/citations.py). Edit by hand: doi \"\" = no DOI, lock true = keep as is. A DOI on the Google Site wins.",
+ "items": {
+  "watermediatedhalideselectivecouplinginzeoliteconfinedleadhalidequantumdotswithnarrowemissi": {
+   "num": 165,
+   "title": "Water-Mediated Halide-Selective Coupling in Zeolite-Confined Lead Halide Quantum Dots with Narrow Emission Bandwidths",
+   "doi": "10.1002/adfm.80291",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Water‐Mediated Halide‐Selective Coupling in Zeolite‐Confined Lead Halide Quantum Dots With Narrow Emission Bandwidths"
+  },
+  "anionvacancyrichhighentropydichalcogenideforacceleratedureaoxidationandenergyefficienthydr": {
+   "num": 163,
+   "title": "Anion-Vacancy-Rich High-Entropy Dichalcogenide for Accelerated Urea Oxidation and Energy-Efficient Hydrogen Production",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-17"
+  },
+  "synergisticmodulationincobaltndopedcarbonpreparedbyplasmaarcdischargeprocesstowardssustain": {
+   "num": 162,
+   "title": "Synergistic Modulation in Cobalt@N-doped Carbon Prepared by Plasma-Arc Discharge Process: Towards Sustained Rechargeable Zinc-Air Battery Dr",
+   "doi": "10.1016/j.cej.2026.182663",
+   "how": "crossref",
+   "score": 0.996,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Synergistic modulation in cobalt@N-doped carbon prepared by plasma-arc discharge process: Toward sustained rechargeable zinc-air battery dri"
+  },
+  "areviewoflightandmicroclimateeffectsoncropgrowthunderagrivoltaicsystems": {
+   "num": 161,
+   "title": "A Review of Light and Microclimate Effects on Crop Growth under Agrivoltaic Systems",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-17"
+  },
+  "gisbasedassessmentofnationwidepaddyfieldagrivoltaicsuitabilityandscenariobasedinstalledcap": {
+   "num": 160,
+   "title": "GIS-based Assessment of Nationwide Paddy-field Agrivoltaic Suitability and Scenario-based Installed-capacity Potential in South Korea",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-17"
+  },
+  "comparativeinsightintonegativeelectrodeperformanceinleadacidandleadcarbonbatteriesunderhig": {
+   "num": 133,
+   "title": "Comparative insight into negative electrode performance in lead-acid and lead-carbon batteries under high-load and partial state-of-charge c",
+   "doi": "10.1016/j.est.2025.116745",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Comparative insight into negative electrode performance in lead-acid and lead-carbon batteries under high-load and partial state-of-charge c"
+  },
+  "strategiesforurbanhydrogenutilizationafocusonfuelcelltechnologyandhydrogeninfrastructurede": {
+   "num": 132,
+   "title": "Strategies for Urban Hydrogen Utilization: A Focus on Fuel Cell Technology and Hydrogen Infrastructure Development",
+   "doi": "10.1007/s11814-025-00507-z",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Strategies for Urban Hydrogen Utilization: A Focus on Fuel Cell Technology and Hydrogen Infrastructure Development"
+  },
+  "fabricationofselfrepairingandlowswellingpolymernetworkviadynamicboronicesterbondsforenhanc": {
+   "num": 131,
+   "title": "Fabrication of self-repairing and low-swelling polymer network via dynamic boronic ester bonds for enhanced membranes longevity and stabilit",
+   "doi": "10.1016/j.jiec.2025.05.013",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Fabrication of self-repairing and low-swelling polymer network via dynamic boronic ester bonds for enhanced membranes longevity and stabilit"
+  },
+  "strategicinsightsintoprussianblueanaloguesbasedcatalystsdesignandregulationforenhancedelec": {
+   "num": 130,
+   "title": "Strategic insights into Prussian Blue Analogues-based catalysts: Design and regulation for enhanced electrochemical energy storage and conve",
+   "doi": "10.1016/j.nxmate.2025.100930",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Strategic insights into Prussian Blue Analogues-based catalysts: Design and regulation for enhanced electrochemical energy storage and conve"
+  },
+  "recenttrendsofphotoelectrochemicalwatersplittingtoproducecleanhydrogen": {
+   "num": 127,
+   "title": "Recent Trends of Photoelectrochemical Water Splitting to Produce Clean Hydrogen",
+   "doi": "10.21218/cpr.2025.13.2.106",
+   "how": "page",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "doi.org",
+   "registry_title": "Recent Trends of Photoelectrochemical Water Splitting to Produce Clean Hydrogen"
+  },
+  "realizingtheelectrodeengineeringsignificancethroughporousorganicframeworkmaterialsforhighc": {
+   "num": 122,
+   "title": "Realizing the Electrode Engineering Significance Through Porous Organic Framework Materials for High-Capacity Aqueous Zn-Alkaline Battery",
+   "doi": "10.1002/smll.202406539",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Realizing the Electrode Engineering Significance Through Porous Organic Framework Materials for High‐Capacity Aqueous Zn–Alkaline Battery"
+  },
+  "achievinghigherefficiencyonn2reductionreactionthroughmoandbibasedactivesitesforsustainable": {
+   "num": 118,
+   "title": "Achieving Higher Efficiency on N2 Reduction Reaction through Mo and Bi-based Active Sites for Sustainable Photoelectrochemical Ammonia Produ",
+   "doi": "10.1002/solr.202400386",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Achieving Higher Efficiency on N 2 Reduction Reaction through Mo‐ and Bi‐Based Active Sites for Sustainable Photoelectrochemical Ammonia Pro"
+  },
+  "solutionflamehybridsynthesisofdefectenrichedmesoporouscuoxnanowiresforenhancedelectrochemi": {
+   "num": 115,
+   "title": "Solution-flame Hybrid Synthesis of Defect-enriched Mesoporous CuOx Nanowires for Enhanced Electrochemical Nitrate-to-Ammonia Production",
+   "doi": "10.1016/j.jechem.2024.07.057",
+   "how": "pii",
+   "score": 0.996,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Solution-flame hybrid synthesis of defect-enriched mesoporous CuO nanowires for enhanced electrochemical nitrate-to-ammonia production"
+  },
+  "znpbccompositescoatinglayeronstainlesssteelforbipolarplateofunitizedregenerativefuelcells": {
+   "num": 113,
+   "title": "ZnPb/C Composites Coating Layer on Stainless Steel for Bipolar Plate of Unitized Regenerative Fuel Cells",
+   "doi": "10.1007/s42823-024-00817-y",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "ZnPb/C composites coating layer on stainless steel for bipolar plate of unitized regenerative fuel cells"
+  },
+  "theeffectofthenumberofsulfonicacidsinpolysiloxanesasfillersforpolymerelectrolytemembranesi": {
+   "num": 111,
+   "title": "The effect of the number of sulfonic acids in polysiloxanes as fillers for polymer electrolyte membranes in energy storage applications",
+   "doi": "10.1016/j.colsurfa.2024.134191",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "The effect of the number of sulfonic acids in polysiloxanes as fillers for polymer electrolyte membranes in energy storage applications"
+  },
+  "dynamicroleofdopantandgrapheneonbivo4photoanodeforenhancedphotoelectrochemicalhydrogenprod": {
+   "num": 110,
+   "title": "Dynamic role of dopant and graphene on BiVO4 photoanode for enhanced photoelectrochemical hydrogen production",
+   "doi": "10.1016/j.energy.2024.131329",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Dynamic role of dopant and graphene on BiVO4 photoanode for enhanced photoelectrochemical hydrogen production"
+  },
+  "trendsincatalystdesignforphotoelectrochemicalnitrogenreductionreactionforammoniaproduction": {
+   "num": 108,
+   "title": "Trends in catalyst design for photoelectrochemical nitrogen reduction reaction for ammonia production",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-17"
+  },
+  "defectengineeredternarymetalspineltypenifecooxideasbifunctionalelectrocatalystforoverallel": {
+   "num": 106,
+   "title": "Defect Engineered Ternary Metal Spinel-type Ni-Fe-Co oxide as Bifunctional Electrocatalyst for Overall Electrochemical Water Splitting",
+   "doi": "10.1016/j.jcis.2024.02.042",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Defect engineered ternary metal spinel-type Ni-Fe-Co oxide as bifunctional electrocatalyst for overall electrochemical water splitting"
+  },
+  "structurallyengineeredhighlyefficientelectrocatalyticperformanceof3dimensionalmonichalcoge": {
+   "num": 103,
+   "title": "Structurally Engineered Highly Efficient Electrocatalytic Performance of 3-Dimensional Mo/Ni Chalcogenides for Boosting Overall Water Splitt",
+   "doi": "10.1016/j.chemosphere.2024.141233",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Structurally engineered highly efficient electrocatalytic performance of 3-dimensional Mo/Ni chalcogenides for boosting overall water splitt"
+  },
+  "optimizingcompoundingratiosofpolycarbonateandrecycledpolyethyleneterephthalateforelectroni": {
+   "num": 102,
+   "title": "Optimizing Compounding Ratios of Polycarbonate and Recycled Polyethylene Terephthalate for Electronic Device Covers: A Study on Sustainable ",
+   "doi": "10.1007/s43207-024-00367-z",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Optimizing compounding ratios of polycarbonate and recycled polyethylene terephthalate for electronic device covers: a study on sustainable "
+  },
+  "nioh2niooh2dnanosheetstailoredwithfeoohnanorodsasynergyofmorphologicalengineeringtowardsbi": {
+   "num": 101,
+   "title": "Ni(OH)2NiOOH 2D-Nanosheets Tailored with FeOOH Nanorods: A Synergy of Morphological Engineering towards Bifunctional Overall Water Splitting",
+   "doi": "10.1016/j.ijhydene.2023.11.307",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Ni(OH)2NiOOH 2D-nanosheets tailored with FeOOH nanorods: A synergy of morphological engineering towards bifunctional overall water splitting"
+  },
+  "bimetallicnionife2o4heterostructureswithinterfacialeffectsforboostingelectrochemicalwaters": {
+   "num": 100,
+   "title": "Bimetallic NiO/NiFe2O4 Heterostructures with Interfacial Effects for Boosting Electrochemical Water Splitting Applications",
+   "doi": "10.1016/j.jelechem.2023.117947",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Bimetallic NiO/NiFe2O4 heterostructures with interfacial effects for boosting electrochemical water splitting applications"
+  },
+  "synergisticallyenhancedelectrocatalyticperformanceofnioinfusedcrystallinegraphiticcarbonto": {
+   "num": 99,
+   "title": "Synergistically Enhanced Electrocatalytic Performance of NiO Infused Crystalline Graphitic Carbon Towards Overall Water Splitting",
+   "doi": "10.1016/j.matlet.2023.135593",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Synergistically enhanced electrocatalytic performance of NiO infused crystalline graphitic carbon towards overall water splitting"
+  },
+  "bifunctional2dstructuredcatalystsforairelectrodesinrechargeablemetalairbatteries": {
+   "num": 98,
+   "title": "Bifunctional 2D structured catalysts for air electrodes in rechargeable metal–air batteries",
+   "doi": "10.20517/energymater.2023.66",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Bifunctional 2D structured catalysts for air electrodes in rechargeable metal-air batteries"
+  },
+  "leadcarbonbatteriesforautomotiveapplicationsanalyzingnegativeplateperformanceunderpartials": {
+   "num": 97,
+   "title": "Lead‑carbon batteries for automotive applications: Analyzing negative plate performance under partial state-of-charge cycles",
+   "doi": "10.1016/j.est.2023.109041",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Lead‑carbon batteries for automotive applications: Analyzing negative plate performance under partial state-of-charge cycles"
+  },
+  "rolesofheterojunctionandcuvacanciesintheaucu2xsefortheenhancementofelectrochemicalnitrogen": {
+   "num": 93,
+   "title": "Roles of Heterojunction and Cu Vacancies in the Au@Cu2-xSe for the Enhancement of Electrochemical Nitrogen Reduction Performance",
+   "doi": "10.1021/acsami.3c07947",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Roles of Heterojunction and Cu Vacancies in the Au@Cu 2– x Se for the Enhancement of Electrochemical Nitrogen Reduction Performance"
+  },
+  "surfaceengineeringofznoelectrocatalystbyndopingtowardselectrochemicalco2reduction": {
+   "num": 92,
+   "title": "Surface Engineering of ZnO Electrocatalyst by N Doping Towards Electrochemical CO2 Reduction",
+   "doi": "10.1016/j.jechem.2023.09.007",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Surface engineering of ZnO electrocatalyst by N doping towards electrochemical CO2 reduction"
+  },
+  "redistributingtheelectronicstatesof2dcovalentorganicframeworksforelectrochemicalenergyappl": {
+   "num": 91,
+   "title": "Redistributing the Electronic States of 2D-Covalent Organic Frameworks for Electrochemical Energy Applications",
+   "doi": "10.1002/aenm.202301918",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Redistributing the Electronic States of 2D‐Covalent Organic Frameworks for Electrochemical Energy Applications"
+  },
+  "insitudecoratedcu2fesns4nanosheetarraysforlowvoltagehydrogenproductionthroughammoniaoxidat": {
+   "num": 90,
+   "title": "In situ Decorated Cu2FeSnS4 Nanosheet Arrays for Low Voltage Hydrogen Production through Ammonia Oxidation Reaction",
+   "doi": "10.1039/d3qm00291h",
+   "how": "link",
+   "score": 0.985,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "In situ decorated Cu 2 FeSnS 4 nanosheet arrays for low voltage hydrogen production through the ammonia oxidation reaction"
+  },
+  "synergisticeffectofpolydopamineincorporatedcopperelectrocatalystbydopamineoxidationforeffi": {
+   "num": 89,
+   "title": "Synergistic Effect of Polydopamine Incorporated Copper Electrocatalyst by Dopamine Oxidation for Efficient Hydrogen Production",
+   "doi": "10.1016/j.jcis.2023.06.184",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Synergistic effect of Polydopamine incorporated Copper electrocatalyst by dopamine oxidation for efficient hydrogen production"
+  },
+  "recentprogressinthedevelopmentofcarbonbasedmaterialsinleadcarbonbatteries": {
+   "num": 87,
+   "title": "Recent Progress in the Development of Carbon-Based Materials in Lead-Carbon Batteries",
+   "doi": "10.1002/cnl2.78",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Recent progress in the development of carbon‐based materials in lead–carbon batteries"
+  },
+  "advancesinfunctionalizednanomaterialincorporatedbiosensingplatformsfordetectingcancerbioma": {
+   "num": 86,
+   "title": "Advances in functionalized nanomaterial-incorporated biosensing platforms for detecting cancer biomarkers during biopsies",
+   "doi": "10.1002/cnma.202300092",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Advances in Functionalized Nanomaterial‐incorporated Biosensing Platforms for Detecting Cancer Biomarkers during Biopsies"
+  },
+  "cycleperformanceanalysisofleadcarbonelectrodeunderhighloadconditionsforautomotivebatteryap": {
+   "num": 85,
+   "title": "Cycle Performance Analysis of Lead-Carbon Electrode under High-load Conditions for Automotive Battery Applications",
+   "doi": "10.1016/j.jpowsour.2023.233291",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Cycle performance analysis of lead–carbon electrode under high-load conditions for automotive battery applications"
+  },
+  "boostingiondiffusionatni2p3dnanostructurecarbonnetworkinterfaceforsuperioranddurablesodium": {
+   "num": 83,
+   "title": "Boosting Ion Diffusion at Ni2P@3D Nanostructure Carbon Network Interface for Superior and Durable Sodium-Ion Hybrid Capacitor",
+   "doi": "10.1016/j.electacta.2023.142363",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Boosting ion diffusion at Ni2P@3D nanostructure carbon network interface for superior and durable sodium-ion hybrid capacitor"
+  },
+  "highentropyalloyfromtheoreticalevaluationtoelectrocatalyticactivityofhydrogenevolutionreac": {
+   "num": 82,
+   "title": "High entropy alloy: From theoretical evaluation to electrocatalytic activity of hydrogen evolution reaction",
+   "doi": "10.1016/j.coelec.2023.101293",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "High entropy alloy: From theoretical evaluation to electrocatalytic activity of hydrogen evolution reaction"
+  },
+  "meticulousintegrationofnandcactivesitesinni2pelectrocatalystforsustainableammoniaoxidation": {
+   "num": 81,
+   "title": "Meticulous Integration of N and C Active Sites in Ni2P Electrocatalyst for Sustainable Ammonia Oxidation and Efficient Hydrogen Production",
+   "doi": "10.1016/j.cej.2023.142314",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Meticulous integration of N and C active sites in Ni2P electrocatalyst for sustainable ammonia oxidation and efficient hydrogen production"
+  },
+  "hydrogenandvalueaddedproductsyieldfromhybridwaterelectrolysisacriticalreviewonrecentdevelo": {
+   "num": 80,
+   "title": "Hydrogen and Value-Added Products Yield from Hybrid Water Electrolysis: A Critical Review on Recent Developments",
+   "doi": "10.1016/j.rser.2023.113227",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Hydrogen and value-added products yield from hybrid water electrolysis: A critical review on recent developments"
+  },
+  "paradoxofthioureaafalsepositiveandpromoterforelectrochemicalnitrogenreductiononnickelsulfi": {
+   "num": 79,
+   "title": "Paradox of Thiourea: A False-Positive and Promoter for Electrochemical Nitrogen Reduction on Nickel Sulfide Catalysts",
+   "doi": "10.1016/j.apcatb.2023.122485",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Paradox of thiourea: A false-positive and promoter for electrochemical nitrogen reduction on nickel sulfide catalysts"
+  },
+  "promotingelectrochemicalammoniasynthesisbysynergizedperformancesofmo2cmo2nheterostructures": {
+   "num": 78,
+   "title": "Promoting Electrochemical Ammonia Synthesis by Synergized Performances of Mo2C-Mo2N Heterostructures",
+   "doi": "10.3389/fchem.2023.1122150",
+   "how": "link",
+   "score": 0.994,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Promoting electrochemical ammonia synthesis by synergized performances of Mo2C-Mo2N heterostructure"
+  },
+  "recentinphotoelectrochemicalwatersplittingforgreenhydrogenproduction": {
+   "num": 77,
+   "title": "Recent in Photoelectrochemical Water Splitting for Green Hydrogen Production",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-17"
+  },
+  "mechanismofenhancedflowabilityspreadabilityin3dprintednialloypowder": {
+   "num": 76,
+   "title": "Mechanism of Enhanced Flowability/Spreadability in 3D Printed Ni  Alloy Powder",
+   "doi": "10.1016/j.powtec.2022.118198",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Mechanism of Enhanced Flowability/Spreadability in 3D Printed Ni Alloy Powder"
+  },
+  "manipulatingwettabilityofcatalyticsurfaceforimprovingammoniaproductionfromelectrochemicaln": {
+   "num": 75,
+   "title": "Manipulating Wettability of Catalytic Surface for Improving Ammonia Production from Electrochemical Nitrogen Reduction",
+   "doi": "10.1016/j.jcis.2022.11.052",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Manipulating wettability of catalytic surface for improving ammonia production from electrochemical nitrogen reduction"
+  },
+  "electrosynthesisoflowptloadedhighentropycatalystsforeffectivehydrogenevolutionwithimproved": {
+   "num": 73,
+   "title": "Electrosynthesis of Low Pt-loaded High Entropy Catalysts for Effective Hydrogen Evolution with Improved Acidic Durability",
+   "doi": "10.1002/admt.202200882",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Electrosynthesis of Low Pt‐Loaded High Entropy Catalysts for Effective Hydrogen Evolution with Improved Acidic Durability"
+  },
+  "sulphurassistednitrogenrichcnfforimprovingelectronicinteractionsinconioheterostructurestow": {
+   "num": 70,
+   "title": "Sulphur Assisted Nitrogen-rich CNF for Improving Electronic Interactions in Co-NiO Heterostructures towards Accelerated Overall Water Splitt",
+   "doi": "10.1002/admt.202200572",
+   "how": "link",
+   "score": 0.996,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Sulphur Assisted Nitrogen‐Rich CNF for Improving Electronic Interactions in Co‐NiO Heterostructures Toward Accelerated Overall Water Splitti"
+  },
+  "enhancedelectrocatalyticfullwatersplittingreactionbyinterfacialelectricfieldin2d2dheteroju": {
+   "num": 69,
+   "title": "Enhanced Electrocatalytic Full Water-splitting Reaction by Interfacial Electric Field in 2D/2D Heterojunction",
+   "doi": "10.1016/j.cej.2022.137789",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Enhanced electrocatalytic full water-splitting reaction by interfacial electric field in 2D/2D heterojunction"
+  },
+  "synergisticinteractionofmos2nanoflakesonla2zr2o7nanofibersforimprovingphotoelectrochemical": {
+   "num": 68,
+   "title": "Synergistic Interaction of MoS2 Nanoflakes on La2Zr2O7 Nanofibers for Improving Photo-electrochemical Nitrogen Reduction",
+   "doi": "10.1021/acsami.2c05653",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Synergistic Interaction of MoS 2 Nanoflakes on La 2 Zr 2 O 7 Nanofibers for Improving Photoelectrochemical Nitrogen Reduction"
+  },
+  "synthesesandelectronicstructureengineeringoftransitionmetalnitridesforsupercapacitorapplic": {
+   "num": 67,
+   "title": "Syntheses and Electronic Structure Engineering of Transition Metal Nitrides for Supercapacitor Application",
+   "doi": "10.1039/d2ta02584a",
+   "how": "link",
+   "score": 0.995,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Syntheses and electronic structure engineering of transition metal nitrides for supercapacitor applications"
+  },
+  "doesencapsulationstrategyofptnanoparticleswithcarbonlayersreallyensurebothhighlyactiveandd": {
+   "num": 66,
+   "title": "Does Encapsulation Strategy of Pt Nanoparticles with Carbon Layers Really Ensure both Highly Active and Durable Electrocatalysis in Fuel Cel",
+   "doi": "10.1021/acscatal.2c01618",
+   "how": "link",
+   "score": 0.988,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Does the Encapsulation Strategy of Pt Nanoparticles with Carbon Layers Really Ensure Both Highly Active and Durable Electrocatalysis in Fuel"
+  },
+  "controlledoptimizationofmgandzninalalloysforimprovedcorrosionresistanceviauniformcorrosion": {
+   "num": 65,
+   "title": "Controlled optimization of Mg and Zn in Al alloys for improved corrosion resistance via uniform corrosion",
+   "doi": "10.1039/d1ma01220g",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Controlled optimization of Mg and Zn in Al alloys for improved corrosion resistance via uniform corrosion"
+  },
+  "asulfurselfdopedmultifunctionalbiocharcatalystforoverallwatersplittingandsupercapacitorfro": {
+   "num": 64,
+   "title": "A Sulfur Self-doped Multifunctional Biochar Catalyst for Overall Water Splitting and Supercapacitor from Camellia Japonica Flowers",
+   "doi": "10.1002/cey2.207",
+   "how": "link",
+   "score": 0.996,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "A sulfur self‐doped multifunctional biochar catalyst for overall water splitting and a supercapacitor from Camellia japonica flowers"
+  },
+  "expandedsolarabsorptionspectrumtoimprovephotoelectrochemicaloxygenevolutionreactioneffecto": {
+   "num": 63,
+   "title": "Expanded solar absorption spectrum to improve photoelectrochemical oxygen evolution reaction: Effect of upconversion nanoparticles on photoc",
+   "doi": "10.1016/j.cej.2022.135503",
+   "how": "pii",
+   "score": 0.871,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Expanded solar absorption spectrum to improve photoelectrochemical oxygen evolution reaction: Synergistic effect of upconversion nanoparticl"
+  },
+  "nitrogenimpregnatedcarboncoatedtio2nanoparticlesforn2reductiontoammoniaunderambientconditi": {
+   "num": 62,
+   "title": "Nitrogen impregnated Carbon Coated TiO2 Nanoparticles for N2 Reduction to Ammonia under Ambient Conditions",
+   "doi": "10.1016/j.matlet.2022.131808",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Nitrogen-impregnated carbon-coated TiO2 nanoparticles for N2 reduction to ammonia under ambient conditions"
+  },
+  "spineltypeni2geo4nanostructureasanovelelectrocatalystforelectrochemicalammoniasynthesisvia": {
+   "num": 60,
+   "title": "Spinel-type Ni2GeO4 Nanostructure as a Novel Electrocatalyst for Electrochemical Ammonia Synthesis via  Nitrogen Reduction Reaction under Am",
+   "doi": "10.1002/er.7414",
+   "how": "link",
+   "score": 0.917,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Spinel‐type Ni 2 GeO 4 electrocatalyst for electrochemical ammonia synthesis via nitrogen reduction reaction under ambient conditions"
+  },
+  "anchoringofni12p5microbricksinnitrogenandphosphorusrichcarbonframeworkengineeringbifunctio": {
+   "num": 59,
+   "title": "Anchoring of Ni12P5 Micro-bricks in Nitrogen and Phosphorus-rich Carbon Framework: Engineering Bifunctional active sites for Efficient High ",
+   "doi": "10.1021/acssuschemeng.1c06514",
+   "how": "link",
+   "score": 0.941,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Anchoring of Ni 12 P 5 Microbricks in Nitrogen- and Phosphorus-Enriched Carbon Frameworks: Engineering Bifunctional Active Sites for Efficie"
+  },
+  "thermalplasmaarcdischargemethodforhighyieldproductionofhexagonalalnnanoparticlessynthesisa": {
+   "num": 58,
+   "title": "Thermal plasma arc discharge method for high yield production of hexagonal AlN nanoparticles: synthesis and characterization",
+   "doi": "10.1007/s43207-021-00177-7",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Thermal plasma arc discharge method for high-yield production of hexagonal AlN nanoparticles: synthesis and characterization"
+  },
+  "fluorinedopedgrapheneoxidepreparedbydirectplasmatreatmentforsupercapacitorapplications": {
+   "num": 57,
+   "title": "Fluorine-doped Graphene Oxide Prepared by Direct Plasma Treatment for Supercapacitor Applications",
+   "doi": "10.1016/j.cej.2021.132086",
+   "how": "pii",
+   "score": 0.994,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Fluorine-doped graphene oxide prepared by direct plasma treatment for supercapacitor application"
+  },
+  "designofnoveltransitionmetalbasedmultiphasestannateanefficientelectrocatalystforoxygenevol": {
+   "num": 56,
+   "title": "Design of Novel transition metal based multiphase stannate: An efficient electrocatalyst for oxygen evolution reaction",
+   "doi": "10.1016/j.matchemphys.2021.125613",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Design of Novel transition metal based multiphase stannate: An efficient electrocatalyst for oxygen evolution reaction"
+  },
+  "promisingexpectationsforpneumococcalvaccinationduringcovid19": {
+   "num": 55,
+   "title": "Promising Expectations for pneumococcal vaccination during COVID-19",
+   "doi": "10.3390/vaccines9121507",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Promising Expectations for Pneumococcal Vaccination during COVID-19"
+  },
+  "boostingecofriendlyhydrogengenerationbyureaassistedwaterelectrolysisusingm2geo4mfecoasanac": {
+   "num": 54,
+   "title": "Boosting eco-friendly hydrogen generation by urea-assisted water electrolysis using M2GeO4 (M = Fe, Co) as an active electrocatalyst",
+   "doi": "10.1039/d1en00529d",
+   "how": "link",
+   "score": 0.973,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Boosting eco-friendly hydrogen generation by urea-assisted water electrolysis using spinel M 2 GeO 4 (M = Fe, Co) as an active electrocataly"
+  },
+  "3dprintedtungstencarbidebasedhierarchicalelectrodeforefficientelectrochemicalammoniaproduc": {
+   "num": 53,
+   "title": "3D Printed Tungsten Carbide-based Hierarchical Electrode for Efficient Electrochemical Ammonia Production",
+   "doi": "10.1007/s43207-021-00142-4",
+   "how": "link",
+   "score": 0.922,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "3D-printed cobalt-rich tungsten carbide hierarchical electrode for efficient electrochemical ammonia production"
+  },
+  "insitugrowncomn2o43dtetragonsoncarbonclothflexibleelectrodesforefficientrechargeablezincai": {
+   "num": 52,
+   "title": "In situ Grown CoMn2O4 3D-tetragons on Carbon Cloth: Flexible Electrodes for efficient Rechargeable Zinc-Air Battery Powered Water Splitting ",
+   "doi": "10.1002/smll.202103613",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "In Situ Grown CoMn 2 O 4 3D‐Tetragons on Carbon Cloth: Flexible Electrodes for Efficient Rechargeable Zinc–Air Battery Powered Water Splitti"
+  },
+  "bioinspiredcamelliajaponicacarbondotswithhighnearinfraredabsorbanceforefficientphototherma": {
+   "num": 51,
+   "title": "Bioinspired Camellia japonica carbon dots with high near-infrared absorbance for efficient photothermal cancer therapy",
+   "doi": "10.1039/d1nr03999g",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Bioinspired Camellia japonica carbon dots with high near-infrared absorbance for efficient photothermal cancer therapy"
+  },
+  "thermalexpansioncharacterizationofthinfilmsusingharmonicjouleheatingcombinedwithatomicforc": {
+   "num": 50,
+   "title": "Thermal expansion characterization of thin films using harmonic Joule heating combined with atomic force microscopy",
+   "doi": "10.1063/5.0049160",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Thermal expansion characterization of thin films using harmonic Joule heating combined with atomic force microscopy"
+  },
+  "facilefabricationofnanotubularheterostructureforenhancedphotoelectrochemicalperformance": {
+   "num": 49,
+   "title": "Facile Fabrication of Nanotubular Heterostructure for Enhanced Photoelectrochemical Performance",
+   "doi": "10.1016/j.ceramint.2020.09.261",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Facile fabrication of nanotubular heterostructure for enhanced photoelectrochemical performance"
+  },
+  "nonnoblemetalbasedsingleatomcatalystsforefficientelectrochemicalco2reductionreaction": {
+   "num": 48,
+   "title": "Non-noble Metal-based Single-atom Catalysts for Efficient Electrochemical CO2 Reduction Reaction",
+   "doi": "10.1149/1945-7111/abc593",
+   "how": "link",
+   "score": 0.966,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Review—Non-Noble Metal-Based Single-Atom Catalysts for Efficient Electrochemical CO 2 Reduction Reaction"
+  },
+  "tunabledielectricandthermalpropertiesofoxidedielectricsviasubstratebiasinginplasmaenhanced": {
+   "num": 47,
+   "title": "Tunable Dielectric and Thermal Properties of Oxide Dielectrics via Substrate Biasing in Plasma Enhanced Atomic Layer Deposition",
+   "doi": "10.1021/acsami.0c11086",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Tunable Dielectric and Thermal Properties of Oxide Dielectrics via Substrate Biasing in Plasma-Enhanced Atomic Layer Deposition"
+  },
+  "recentadvancesinrationaldesignofefficientelectrocatalystsforfullwatersplittingacrossallphc": {
+   "num": 46,
+   "title": "Recent Advances in Rational Design of Efficient  Electrocatalysts for Full Water Splitting across all pH Conditions",
+   "doi": "10.1557/mrs.2020.166",
+   "how": "crossref",
+   "score": 0.995,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Recent advances in rational design of efficient electrocatalyst for full water splitting across all pH conditions"
+  },
+  "enhancedbifunctionalelectrocatalyticactivityofnicobimetallicchalcogenidesforefficientwater": {
+   "num": 45,
+   "title": "Enhanced Bifunctional Electrocatalytic Activity of Ni-Co Bimetallic Chalcogenides for Efficient Water-Splitting Applications",
+   "doi": "10.1016/j.jallcom.2020.156389",
+   "how": "pii",
+   "score": 0.995,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Enhanced bifunctional electrocatalytic activity of Ni-Co bimetallic chalcogenides for efficient water-splitting application"
+  },
+  "020texturedtungstentrioxidenanostructurewithenhancedphotoelectrochemicalactivity": {
+   "num": 44,
+   "title": "(020)-Textured Tungsten Trioxide Nanostructure with Enhanced Photoelectrochemical Activity",
+   "doi": "10.1016/j.jcat.2020.06.012",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "(0 2 0)-Textured tungsten trioxide nanostructure with enhanced photoelectrochemical activity"
+  },
+  "rationaldesignofspineloxidenanocompositeswithtailoredelectrochemicaloxygenevolutionandredu": {
+   "num": 43,
+   "title": "Rational Design of Spinel Oxide Nanocomposites with Tailored Electrochemical Oxygen Evolution and Reduction Reactions for Zinc-air Batteries",
+   "doi": "10.3390/app10093165",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Rational Design of Spinel Oxide Nanocomposites with Tailored Electrochemical Oxygen Evolution and Reduction Reactions for ZincAir Batteries"
+  },
+  "biopolymerinspiredndopednanocarbonusingcarbonizedpolydopamineahighperformanceelectrocataly": {
+   "num": 42,
+   "title": "Biopolymer-inspired N-doped Nanocarbon using Carbonized Polydopamine: A High Performance Electrocatalyst for Hydrogen Evolution Reaction",
+   "doi": "10.3390/polym12040912",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Biopolymer-Inspired N-Doped Nanocarbon Using Carbonized Polydopamine: A High-Performance Electrocatalyst for Hydrogen-Evolution Reaction"
+  },
+  "synergisticenhancementinthesensingperformanceofamixedpotentialnh3sensorusingsno2cufe2o4sen": {
+   "num": 41,
+   "title": "Synergistic Enhancement in the Sensing Performance of a Mixed-potential NH3 Sensor using SnO2@CuFe2O4 Sensing Electrode",
+   "doi": "10.1016/j.snb.2020.127748",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Synergistic enhancement in the sensing performance of a mixed-potential NH3 sensor using SnO2@CuFe2O4 sensing electrode"
+  },
+  "fabricationofaningeniousmetallicasymmetricsupercapacitorbytheintegrationanodicironoxideand": {
+   "num": 40,
+   "title": "Fabrication of an Ingenious Metallic Asymmetric Supercapacitor by the Integration Anodic Iron Oxide and Cathodic Nickel Phosphide",
+   "doi": "10.1016/j.apsusc.2020.145424",
+   "how": "pii",
+   "score": 0.991,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Fabrication of an ingenious metallic asymmetric supercapacitor by the integration of anodic iron oxide and cathodic nickel phosphide"
+  },
+  "photoelectrochemicalwatersplittingreactionsystembasedonmetalorganichalideperovskites": {
+   "num": 39,
+   "title": "Photoelectrochemical Water Splitting Reaction System based on Metal-organic Halide Perovskites",
+   "doi": "10.3390/ma13010210",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Photoelectrochemical Water Splitting Reaction System Based on Metal-Organic Halide Perovskites"
+  },
+  "lowdimensionalcarbonbasedcatalystsforefficientphotocatalyticandphotoelectrochemicalwatersp": {
+   "num": 38,
+   "title": "Low Dimensional Carbon-based Catalysts for Efficient Photocatalytic and Photo/Electrochemical Water Splitting Reactions",
+   "doi": "10.3390/ma13010114",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Low Dimensional Carbon-Based Catalysts for Efficient Photocatalytic and Photo/Electrochemical Water Splitting Reactions"
+  },
+  "thesynergisticeffectofnitrogenandfluorinecodopingingraphenequantumdotcatalystsforfullwater": {
+   "num": 37,
+   "title": "The Synergistic Effect of Nitrogen and Fluorine Co-doping in Graphene Quantum Dot Catalysts for Full Water Splitting and Supercapacitor",
+   "doi": "10.1016/j.apsusc.2019.145157",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "The synergistic effect of nitrogen and fluorine co-doping in graphene quantum dot catalysts for full water splitting and supercapacitor"
+  },
+  "insitudepositionofgrapheneoxidecatalystforefficientphotoelectrochemicalhydrogenevolutionre": {
+   "num": 36,
+   "title": "In-situ Deposition of Graphene Oxide Catalyst for Efficient Photoelectrochemical Hydrogen Evolution Reaction using Atmospheric Plasma",
+   "doi": "10.3390/ma13010012",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "In-situ Deposition of Graphene Oxide Catalyst for Efficient Photoelectrochemical Hydrogen Evolution Reaction Using Atmospheric Plasma"
+  },
+  "invitrotargetingandimagingofneurogenicdifferentiationinmousebonemarrowderivedmesenchymalst": {
+   "num": 35,
+   "title": "In vitro Targeting and Imaging of Neurogenic Differentiation in Mouse Bone-marrow derived Mesenchymal Stem Cells with Superparamagnetic Iron",
+   "doi": "10.3390/app9163259",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "In Vitro Targeting and Imaging of Neurogenic Differentiation in Mouse Bone-Marrow Derived Mesenchymal Stem Cells with Superparamagnetic Iron"
+  },
+  "hydrothermaldepositionofcosnanostructuresanditsmultifunctionalapplicationsinsupercapattery": {
+   "num": 34,
+   "title": "Hydrothermal Deposition of CoS Nanostructures and its Multifunctional Applications in Supercapattery and Water Electrolyser",
+   "doi": "10.1016/j.apsusc.2019.07.162",
+   "how": "pii",
+   "score": 0.991,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Hydrothermal deposition of CoS nanostructures and its multifunctional applications in supercapattery and water electrolyzer"
+  },
+  "apolydopaminemediatedbiomimeticfacilesynthesisofmolybdenumcarbidephosphidenanodotsencapsul": {
+   "num": 33,
+   "title": "A Polydopamine-Mediated Biomimetic Facile Synthesis of Molybdenum Carbide-Phosphide Nanodots Encapsulated in Carbon Shell for Electrochemica",
+   "doi": "10.1016/j.compositesb.2019.107071",
+   "how": "pii",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "A polydopamine-mediated biomimetic facile synthesis of molybdenum carbide-phosphide nanodots encapsulated in carbon shell for electrochemica"
+  },
+  "ni2p2o7microsheetsasefficientbifunctionalelectrocatalystsforwatersplittingapplication": {
+   "num": 32,
+   "title": "Ni2P2O7 Microsheets as Efficient Bi-functional Electrocatalysts for Water Splitting Application",
+   "doi": "10.1039/c9se00265k",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Ni 2 P 2 O 7 microsheets as efficient Bi-functional electrocatalysts for water splitting application"
+  },
+  "achievinghighlyefficientco2tocoelectroreductionexceeding300macm2withsingleatomnickelelectr": {
+   "num": 31,
+   "title": "Achieving highly efficient CO2 to CO electroreduction exceeding 300 mA/cm2 with single-atom nickel electrocatalysts",
+   "doi": "10.1039/c9ta02405k",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Achieving highly efficient CO 2 to CO electroreduction exceeding 300 mA cm −2 with single-atom nickel electrocatalysts"
+  },
+  "electrochemicalmethodsfundamentalsandapplicationsfromallenjbardandlarryrfaulkner": {
+   "num": 30,
+   "title": "Electrochemical Methods: Fundamentals and Applications from Allen J. Bard and Larry R. Faulkner",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-17"
+  },
+  "photocatalyticandelectrocatalyticapproachestowardsatmosphericnitrogenreductiontoammoniaund": {
+   "num": 29,
+   "title": "Photocatalytic and Electrocatalytic Approaches towards Atmospheric Nitrogen Reduction to Ammonia under Ambient Conditions",
+   "doi": "10.1186/s40580-019-0182-5",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Photocatalytic and electrocatalytic approaches towards atmospheric nitrogen reduction to ammonia under ambient conditions"
+  },
+  "researchtrendsinsolartohydrogenproductionusingphotoelectrochemicalcell": {
+   "num": 28,
+   "title": "Research Trends in Solar-to-Hydrogen Production using Photoelectrochemical Cell",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-17"
+  },
+  "electrochemicalnitrogenreductionreactiontoammoniaproductionatambientcondition": {
+   "num": 27,
+   "title": "Electrochemical Nitrogen Reduction Reaction to Ammonia Production at Ambient Condition",
+   "doi": "10.5229/jkes.2019.22.1.1",
+   "how": "page",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "doi.org",
+   "registry_title": "Electrochemical Nitrogen Reduction Reaction to Ammonia Production at Ambient Condition"
+  },
+  "efficientphotoelectrochemicalwatersplittingreactionusingelectrodepositedco3se4catalyst": {
+   "num": 26,
+   "title": "Efficient Photoelectrochemical Water Splitting Reaction using Electrodeposited Co3Se4 Catalyst",
+   "doi": "10.3390/app9010016",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Efficient Photoelectrochemical Water Splitting Reaction using Electrodeposited Co3Se4 Catalyst"
+  },
+  "carbonenrichedcobaltphosphidewithassortednanostructureasamultifunctionalelectrodeforenergy": {
+   "num": 25,
+   "title": "Carbon Enriched Cobalt Phosphide with Assorted Nanostructure as a Multifunctional Electrode for Energy Conversion and Storage Devices",
+   "doi": "10.1002/slct.201802709",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Carbon‐Enriched Cobalt Phosphide with Assorted Nanostructure as a Multifunctional Electrode for Energy Conversion and Storage Devices"
+  },
+  "photoassistedhydrogenevolutionwithreducedgrapheneoxidecatalystonsiliconnanowirephotocathod": {
+   "num": 24,
+   "title": "Photo-Assisted Hydrogen Evolution with Reduced Graphene Oxide Catalyst on Silicon Nanowire Photocathode for Enhanced Hydrogen Production",
+   "doi": "10.3390/app8112046",
+   "how": "crossref",
+   "score": 0.863,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Photo-Assisted Hydrogen Evolution with Reduced Graphene Oxide Catalyst on Silicon Nanowire Photocathode"
+  },
+  "tris2benzimidazolylmethylaminedirectedsynthesisofsingleatomnickelcatalystsforelectrochemic": {
+   "num": 23,
+   "title": "Tris(2‐benzimidazolylmethyl)amine‐directed Synthesis of Single‐atom Nickel Catalysts for Electrochemical CO production from CO2",
+   "doi": "10.1002/chem.201803615",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Tris(2‐benzimidazolylmethyl)amine‐Directed Synthesis of Single‐Atom Nickel Catalysts for Electrochemical CO Production from CO 2"
+  },
+  "hierarchicalcarbonsiliconnanowireheterostructuresforhydrogenevolutionreaction": {
+   "num": 22,
+   "title": "Hierarchical Carbon-Silicon Nanowire Heterostructures for Hydrogen Evolution Reaction",
+   "doi": "10.1039/c8nr02262c",
+   "how": "link",
+   "score": 0.981,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Hierarchical carbon–silicon nanowire heterostructures for the hydrogen evolution reaction"
+  },
+  "electrochemicalanalysisofcarbonnanosheetcatalystonsiliconphotocathodeforhydrogengeneration": {
+   "num": 21,
+   "title": "Electrochemical Analysis of Carbon Nanosheet Catalyst on Silicon Photocathode for Hydrogen Generation",
+   "doi": "10.1002/bkcs.11394",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Electrochemical Analysis of Carbon Nanosheet Catalyst on Silicon Photocathode for Hydrogen Generation"
+  },
+  "sulfurmodifiedgraphiticcarbonnitridenanostructuresasanefficientelectrocatalystforwateroxid": {
+   "num": 20,
+   "title": "Sulfur-modified Graphitic Carbon Nitride Nanostructures as an Efficient Electrocatalyst for Water Oxidation",
+   "doi": "10.1002/smll.201603893",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Sulfur-Modified Graphitic Carbon Nitride Nanostructures as an Efficient Electrocatalyst for Water Oxidation"
+  },
+  "doublelayergrapheneoutperformingmonolayerascatalystonsiliconphotocathodeforhydrogenproduct": {
+   "num": 19,
+   "title": "Double-layer Graphene Outperforming Monolayer as Catalyst on Silicon Photocathode for Hydrogen Production",
+   "doi": "10.1021/acsami.6b11750",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Double-Layer Graphene Outperforming Monolayer as Catalyst on Silicon Photocathode for Hydrogen Production"
+  },
+  "controlledmolybdenumdisulfideassemblyinsidecarbonnanofiberbyboudouardreactioninspiredselec": {
+   "num": 18,
+   "title": "Controlled Molybdenum Disulfide Assembly inside Carbon Nanofiber by Boudouard Reaction inspired Selective Carbon Oxidation",
+   "doi": "10.1002/adma.201605327",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Controlled Molybdenum Disulfide Assembly inside Carbon Nanofiber by Boudouard Reaction Inspired Selective Carbon Oxidation"
+  },
+  "graphenequantumsheetcatalyzedsiliconphotocathodeforselectiveco2conversiontoco": {
+   "num": 17,
+   "title": "Graphene Quantum Sheet Catalyzed Silicon Photocathode for Selective CO2 Conversion to CO",
+   "doi": "10.1002/adfm.201502751",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Graphene Quantum Sheet Catalyzed Silicon Photocathode for Selective CO 2 Conversion to CO"
+  },
+  "recentadvancesonwaterelectrolysiscatalysts": {
+   "num": 16,
+   "title": "Recent Advances on Water Electrolysis Catalysts",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-17"
+  },
+  "developmentofsiliconbasedphotoelectrochemicalcellforwatersplittinghydrogenproduction": {
+   "num": 15,
+   "title": "Development of Silicon-based Photoelectrochemical Cell for Water Splitting Hydrogen Production",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-17"
+  },
+  "hydrogenproductionbyelectrolysisandphotoelectrochemicalsystem": {
+   "num": 14,
+   "title": "Hydrogen Production by Electrolysis and Photoelectrochemical System",
+   "doi": "10.1002/9781118991978.hces223",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Hydrogen Production by Electrolysis and Photoelectrochemical System"
+  },
+  "ndopedgraphenequantumsheetsonsiliconnanowirephotocathodeforhydrogenproduction": {
+   "num": 13,
+   "title": "N-doped Graphene Quantum Sheets on Silicon Nanowire Photocathode for Hydrogen Production",
+   "doi": "10.1039/c4ee03607g",
+   "how": "link",
+   "score": 0.994,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "N-doped graphene quantum sheets on silicon nanowire photocathodes for hydrogen production"
+  },
+  "partiallyoxidizedsub10nmmnonanocrystalswithhighactivityforwateroxidationcatalysis": {
+   "num": 12,
+   "title": "Partially Oxidized Sub-10 nm MnO Nanocrystals with High Activity for Water Oxidation Catalysis",
+   "doi": "10.1038/srep10279",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Partially Oxidized Sub-10 nm MnO Nanocrystals with High Activity for Water Oxidation Catalysis"
+  },
+  "onestepsynthesisofndopedgraphenequantumsheetsfrommonolayergraphenebynitrogenplasma": {
+   "num": 11,
+   "title": "One-Step Synthesis of N-doped Graphene Quantum Sheets from Monolayer Graphene by Nitrogen Plasma",
+   "doi": "10.1002/adma.201306287",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "One‐Step Synthesis of N‐doped Graphene Quantum Sheets from Monolayer Graphene by Nitrogen Plasma"
+  },
+  "hydratedmanganeseiiphosphatemn3po423h2oasawateroxidationcatalyst": {
+   "num": 10,
+   "title": "Hydrated Manganese (II) Phosphate (Mn3(PO4)2-3H2O) as a Water Oxidation Catalyst",
+   "doi": "10.1021/ja5026529",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Hydrated Manganese(II) Phosphate (Mn 3 (PO 4 ) 2 ·3H 2 O) as a Water Oxidation Catalyst"
+  },
+  "anironoxidephotoanodewithhierarchicalnanostructureforefficientwateroxidation": {
+   "num": 9,
+   "title": "An Iron Oxide Photoanode with Hierarchical Nanostructure for Efficient Water Oxidation",
+   "doi": "10.1039/c3ta13830e",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "An iron oxide photoanode with hierarchical nanostructure for efficient water oxidation"
+  },
+  "ndopedmonolayergraphenecatalystonsiliconphotocathodeforhydrogenproduction": {
+   "num": 8,
+   "title": "N-doped Monolayer Graphene Catalyst on Silicon Photocathode for Hydrogen Production",
+   "doi": "10.1039/c3ee42106f",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "N-doped monolayer graphene catalyst on silicon photocathode for hydrogen production"
+  },
+  "nanostructuraldependenceofhydrogenproductioninsiliconphotocathode": {
+   "num": 7,
+   "title": "Nanostructural Dependence of Hydrogen Production in Silicon Photocathode",
+   "doi": "10.1039/c3ta00048f",
+   "how": "link",
+   "score": 0.992,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Nanostructural dependence of hydrogen production in silicon photocathodes"
+  },
+  "anewhematitephotoanodedopingstrategyforsolarwatersplittingoxygenvacancygeneration": {
+   "num": 6,
+   "title": "A New Hematite Photoanode Doping Strategy for Solar Water Splitting: Oxygen Vacancy Generation",
+   "doi": "10.1039/c2cp44352j",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "A new hematite photoanode doping strategy for solar water splitting: oxygen vacancy generation"
+  },
+  "enhancedperformanceofnatao3usingmolecularcocatalystmo3s44forwatersplittingintoh2ando2": {
+   "num": 5,
+   "title": "Enhanced Performance of NaTaO3 using Molecular Co-catalyst [Mo3S4]4+ for Water Splitting into H2 and O2",
+   "doi": "10.1039/c2cc36216c",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Enhanced performance of NaTaO3 using molecular co-catalyst [Mo3S4]4+ for water splitting into H2 and O2"
+  },
+  "growthmechanismofhighlyuniforminasgaasquantumdotwithperiodicarsineinterruptionbymetalorgan": {
+   "num": 4,
+   "title": "Growth Mechanism of Highly Uniform InAs/GaAs Quantum Dot with Periodic Arsine Interruption by Metalorganic Chemical Vapor Deposition",
+   "doi": "10.1063/1.3624665",
+   "how": "link",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Growth mechanism of highly uniform InAs/GaAs quantum dot with periodic arsine interruption by metalorganic chemical vapor deposition"
+  },
+  "competitivegrowthmechanismsofinasquantumdotsoninxga1xaslayerduringpostgrowthinterruption": {
+   "num": 3,
+   "title": "Competitive Growth Mechanisms of InAs Quantum Dots on InxGa1−xAs Layer during Post Growth Interruption",
+   "doi": "10.1016/j.tsf.2010.03.156",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Competitive growth mechanisms of InAs quantum dots on InxGa1−xAs layer during post growth interruption"
+  },
+  "enhancementofopticalpropertiesofinasquantumdotsgrownbyusingperiodicarsineinterruption": {
+   "num": 2,
+   "title": "Enhancement of Optical Properties of InAs Quantum Dots Grown by using Periodic Arsine Interruption",
+   "doi": "10.1016/j.tsf.2009.01.170",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Enhancement of optical properties of InAs quantum dots grown by using periodic arsine interruption"
+  },
+  "effectsofthewelllayerontheemissionwavelengthofinasingaasdotinawellstructure": {
+   "num": 1,
+   "title": "Effects of the Well Layer on the Emission Wavelength of InAs/InGaAs Dot-in a-Well Structure",
+   "doi": "10.3938/jkps.52.34",
+   "how": "crossref",
+   "score": 1.0,
+   "found": "2026-12-17",
+   "registry": "crossref",
+   "registry_title": "Effects of the Well Layer on the Emission Wavelength of InAs/InGaAs Dot-in-a-Well Structure"
+  }
+ }
+}

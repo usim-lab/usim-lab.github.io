@@ -273,7 +273,7 @@
   }
   function statCards(cls) {
     const items = [
-      ["#/publication", t("stat_pubs"), stats.pubs, t("stat_pubs_hint")],
+      ["#/publication", t("stat_pubs"), stats.pubs, CITES && CITES.total ? L2(`인용 ${fmtN(CITES.total)}회 · h-index ${CITES.h}`, `${fmtN(CITES.total)} citations · h-index ${CITES.h}`) : t("stat_pubs_hint")],
       ["#/patent", t("stat_pat"), stats.pats, t("stat_pat_hint")],
       ["#/presentation", t("stat_pres"), stats.pres, t("stat_pres_hint")],
       ["#/award", t("stat_award"), stats.awards, t("stat_award_hint")],
@@ -659,14 +659,15 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     const summary = nPub ? L2(
       `${span}년 NEEL에서 논문 ${nPub}편에 ${top.length ? "참여했으며" : "참여했습니다"}${showFirst ? `(그중 ${nFirst}편은 1저자·공동 1저자)` : ""}${top.length ? `, 주로 <b>${esc(top.join(", "))}</b> 연구를 해 왔습니다` : ""}.`,
       `${nPub} NEEL paper${nPub > 1 ? "s" : ""} (${span})${showFirst ? `, ${nFirst} as first or co-first author` : ""}${top.length ? ` — mostly on <b>${esc(top.join(" and "))}</b>` : ""}.`) : "";
-    const tiles = [[L2("NEEL 논문", "NEEL papers"), nPub], [t("main_author"), st.main != null ? st.main : nFirst], [t("co_author"), st.co != null ? st.co : 0], [L2("표지 논문", "Covers"), nCover], [t("stat_pat"), p.pats.length], [t("stat_pres"), p.pres.length], [t("stat_award"), p.awards.length]].filter((x) => x[1]);
+    const nCite = p.pubs.reduce((sum, x) => sum + ((citeOf(x.pb) || {}).c || 0), 0);
+    const tiles = [[L2("NEEL 논문", "NEEL papers"), nPub], [L2("논문 인용", "Citations"), nCite ? fmtN(nCite) : 0], [t("main_author"), st.main != null ? st.main : nFirst], [t("co_author"), st.co != null ? st.co : 0], [L2("표지 논문", "Covers"), nCover], [t("stat_pat"), p.pats.length], [t("stat_pres"), p.pres.length], [t("stat_award"), p.awards.length]].filter((x) => x[1]);
     const collab = new Map(); p.pubs.forEach(({ pb }) => (people().pubPeople.get(pb.num) || []).forEach((x) => { if (x.p !== p) collab.set(x.p, (collab.get(x.p) || 0) + 1); }));
     const collabTop = Array.from(collab.entries()).sort((a, b) => b[1] - a[1]).slice(0, 8);
     const rec = personRecords(p);
     const all = people().list, k = all.indexOf(p), prev = all[(k - 1 + all.length) % all.length], next = all[(k + 1) % all.length];
     const maxT = themes.length ? themes[0].n : 1;
     const pubLi = ({ pb, first, corr }) => `<li class="pf-pub"><div class="pf-pub-t">${pb.doi ? `<a href="${esc(pb.doi)}" target="_blank" rel="noopener">${esc(pb.title)}</a>` : esc(pb.title)}</div>
-        <div class="pf-pub-m"><span class="journal">${esc(pb.journal)}</span><span class="mono">${esc(pb.year || "")}</span>${first ? `<span class="tag">${L2("1저자", "1st author")}</span>` : ""}${corr ? `<span class="tag pink">${L2("교신", "Corresp.")}</span>` : ""}${pb.cover ? `<span class="tag gold">★ Cover</span>` : ""}<a class="pf-num" href="#/publication#pub-${pb.num}">#${pb.num}</a></div></li>`;
+        <div class="pf-pub-m"><span class="journal">${esc(pb.journal)}</span><span class="mono">${esc(pb.year || "")}</span>${citeOf(pb) && citeOf(pb).c ? `<button type="button" class="tag" data-cite="${pb.num}" title="${L2("인용 분석 보기", "Citation analysis")}">${L2("인용", "cited")} ${fmtN(citeOf(pb).c)}</button>` : ""}${first ? `<span class="tag">${L2("1저자", "1st author")}</span>` : ""}${corr ? `<span class="tag pink">${L2("교신", "Corresp.")}</span>` : ""}${pb.cover ? `<span class="tag gold">★ Cover</span>` : ""}<a class="pf-num" href="#/publication#pub-${pb.num}">#${pb.num}</a></div></li>`;
     const acc = (title, n, body, open) => `<details class="pf-acc"${open ? " open" : ""}><summary><span>${title}</span><span class="mono muted">${n}</span></summary><div class="pf-acc-b">${body}</div></details>`;
     const LIM = 6;
     return `<div class="pf-top">
@@ -738,24 +739,25 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
       <div class="pub-meta"><span class="journal">${esc(p.journal)}</span><span class="year">${p.year || ""}</span>${p.impact ? `<span>${esc(p.impact)}</span>` : ""}${p.publisher ? `<span>${esc(p.publisher)}</span>` : ""}${p.doi ? `<a href="${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}${p.pdf ? `<a href="${esc(p.pdf)}" target="_blank" rel="noopener">PDF</a>` : ""}${(p.links || []).filter((u) => !/doi\.org|drive\.google/.test(u) && !(p.news || []).some((n) => n.url === u)).slice(0, 1).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">Link</a>`).join("")}</div>
       ${!compact && ((p.ack && p.ack.length) || (p.notes && p.notes.length)) ? `<div class="pub-extra">${p.notes && p.notes.length ? `<div class="rich">${p.notes.join("<br>")}</div>` : ""}${p.ack && p.ack.length ? `<div><span class="lbl">Acknowledgment</span><span class="rich">${p.ack.join(" ")}</span></div>` : ""}</div>` : ""}
       ${!compact && p.news && p.news.length ? `<div class="pub-news">${p.news.map((n) => `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>`).join("")}</div>` : ""}
-    </div>${thumbs}</div>`;
+    </div>${thumbs}${citeBadge(p)}</div>`;
   }
   function pagePublication() {
     const years = Array.from(new Set(PUBS.map((p) => p.year).filter(Boolean))).sort((a, b) => b - a);
     const hdr = (D.publications && D.publications.header) || "";
     const inprep = D.publications && D.publications.in_prep_link ? (D.pages["publicationin-prep"] ? "#/publicationin-prep" : D.publications.in_prep_link) : "";
-    return hero({ kicker: t("pubs_title"), title: `${stats.pubs} ${L2("편의 논문.", "Papers.")}`, lead: `${esc(hdr)}${inprep ? `<br><a href="${esc(inprep)}" class="link-arrow" style="margin-top:8px">${t("in_prep")}</a>` : ""}`, b1: "ba", b2: "be" }) + `
+    return hero({ kicker: t("pubs_title"), title: `${stats.pubs} ${L2("편의 논문.", "Papers.")}`, lead: `${esc(hdr)}${inprep ? `<br><a href="${esc(inprep)}" class="link-arrow" style="margin-top:8px">${t("in_prep")}</a>` : ""}`, b1: "ba", b2: "be" }) + citeOverview() + `
 <section class="sec tight"><div class="container">
   <div class="toolbar reveal"><div class="searchbar"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg><input id="pub-q" type="text" placeholder="${t("search")} · title, author, journal, year…" autocomplete="off"></div>
-    <label class="chip" id="pub-cover" style="user-select:none"><input type="checkbox" id="pub-cover-cb" style="margin:0"> ★ ${t("cover_only")}</label></div>
+    <div class="toolbar-r" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${CITES ? `<div class="seg-switch" id="pub-sort" role="group" aria-label="${L2("정렬", "Sort")}"><button type="button" data-sort="new" class="on">${L2("최신순", "Newest")}</button><button type="button" data-sort="cite">${L2("인용순", "Most cited")}</button></div>` : ""}
+    <label class="chip" id="pub-cover" style="user-select:none"><input type="checkbox" id="pub-cover-cb" style="margin:0"> ★ ${t("cover_only")}</label></div></div>
   <div class="chips hscroll reveal d-1" id="pub-years" style="margin-bottom:32px"><button class="chip active" data-y="all">${t("all")}</button>${years.map((y) => `<button class="chip" data-y="${y}">${y}</button>`).join("")}</div>
   <div id="pub-host"></div><p class="count-note" id="pub-count"></p>
 </div></section>`;
   }
   function mountPublication() {
     const host = $("#pub-host"); if (!host) return;
-    const q = $("#pub-q"), cb = $("#pub-cover-cb"); let year = "all";
-    const params = new URLSearchParams((location.hash.split("?")[1] || ""));
+    const q = $("#pub-q"), cb = $("#pub-cover-cb"); let year = "all", sortBy = "new";
+    const params = new URLSearchParams((location.hash.split("?")[1] || "").split("#")[0]);
     if (params.get("q")) q.value = params.get("q");
     function render() {
       const terms = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -763,6 +765,12 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
       if (year !== "all") list = list.filter((p) => String(p.year) === year);
       if (cb.checked) list = list.filter((p) => p.cover);
       if (terms.length) list = list.filter((p) => { const hay = (p.title + " " + txt(p.authors) + " " + p.journal + " " + p.year + " " + p.num).toLowerCase(); return terms.every((x) => hay.includes(x)); });
+      if (sortBy === "cite") {
+        const ranked = list.filter((p) => citeOf(p) && citeOf(p).c).sort((a, b) => citeOf(b).c - citeOf(a).c || b.num - a.num), rest = list.filter((p) => !(citeOf(p) && citeOf(p).c));
+        host.innerHTML = ranked.length || rest.length ? `<div class="year-head"><h3 class="display">${L2("인용순", "Most cited")}</h3><div class="line"></div><span class="cnt">${ranked.length} PAPERS</span></div><div class="lg pub-list" style="padding:6px 22px">${ranked.map((p, i) => pubRow(p).replace('<div class="pub-num">', `<div class="pub-num" title="${L2("인용 순위", "citation rank")}"><b>${i + 1}</b>`).replace('class="pub-row"', 'class="pub-row rank-row"')).join("")}</div>${rest.length ? `<div class="year-head"><h3 class="display" style="font-size:20px">${L2("인용 정보 없음", "No citation data yet")}</h3><div class="line"></div><span class="cnt">${rest.length} PAPERS</span></div><div class="lg pub-list" style="padding:6px 22px">${rest.map((p) => pubRow(p)).join("")}</div>` : ""}` : `<div class="empty">${t("no_results")}</div>`;
+        $("#pub-count").textContent = `${list.length} / ${PUBS.length}`;
+        return;
+      }
       const byYear = {};
       list.forEach((p) => { (byYear[p.year] = byYear[p.year] || []).push(p); });
       const ys = Object.keys(byYear).sort((a, b) => b - a);
@@ -771,8 +779,402 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
       scrollToHashAnchor();
     }
     q.addEventListener("input", render); cb.addEventListener("change", render);
+    const ss = $("#pub-sort"); if (ss) ss.addEventListener("click", (e) => { const b = e.target.closest("button[data-sort]"); if (!b) return; $$("#pub-sort button").forEach((x) => x.classList.toggle("on", x === b)); sortBy = b.dataset.sort; render(); });
     $("#pub-years").addEventListener("click", (e) => { const b = e.target.closest(".chip[data-y]"); if (!b) return; $$("#pub-years .chip").forEach((c) => c.classList.remove("active")); b.classList.add("active"); year = b.dataset.y; render(); });
     render();
+  }
+  /* ---------- Citations · data/citations.js (summary) + data/cites/<num>.js (detail), built by sync/citations.py ---------- */
+  const CITES = window.NEEL_CITES || null;
+  const citeOf = (p) => (CITES && CITES.papers && p != null ? CITES.papers[String(typeof p === "object" ? p.num : p)] || null : null);
+  const fmtN = (n) => (n == null || n === "" ? "—" : Number(n).toLocaleString(LANG === "en" ? "en-US" : "ko-KR"));
+  const CY = new Date().getFullYear();
+  const jname = (p) => String(p.journal || "").replace(/[\s,]+(19|20)\d{2}\s*$/, ""); // some journal strings end with the year
+  const flagOf = (cc) => (/^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(...[...cc].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65)) : "🌐");
+  let REGION = null;
+  const countryName = (cc) => { try { if (!REGION || REGION.lang !== LANG) REGION = { lang: LANG, dn: new Intl.DisplayNames([LANG === "en" ? "en" : "ko"], { type: "region" }) }; return REGION.dn.of(cc) || cc; } catch (e) { return cc; } };
+  const FIELD_KO = { "Agricultural and Biological Sciences": "농업·생명과학", "Arts and Humanities": "예술·인문학", "Biochemistry, Genetics and Molecular Biology": "생화학·분자생물학",
+    "Business, Management and Accounting": "경영·회계", "Chemical Engineering": "화학공학", Chemistry: "화학", "Computer Science": "컴퓨터과학", "Decision Sciences": "의사결정과학",
+    Dentistry: "치의학", "Earth and Planetary Sciences": "지구·행성과학", "Economics, Econometrics and Finance": "경제·금융", Energy: "에너지", Engineering: "공학",
+    "Environmental Science": "환경과학", "Health Professions": "보건", "Immunology and Microbiology": "면역·미생물학", "Materials Science": "재료과학", Mathematics: "수학",
+    Medicine: "의학", Neuroscience: "신경과학", Nursing: "간호학", "Pharmacology, Toxicology and Pharmaceutics": "약학·독성학", "Physics and Astronomy": "물리·천문학",
+    Psychology: "심리학", "Social Sciences": "사회과학", Veterinary: "수의학" };
+  const fieldName = (f) => (LANG !== "en" && FIELD_KO[f]) || f;
+  // categorical slots in fixed order (validated default palette · dataviz skill); "other" folds into neutral gray
+  const CAT = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"], OTHER_C = "#c7c7cc";
+  const ROLES = [["background", "배경·선행 연구로 소개", "Background / prior work"], ["method", "방법·절차를 따라 씀", "Method followed"],
+    ["compare", "성능·결과를 비교", "Results compared"], ["mechanism", "메커니즘·원리의 근거", "Mechanism / rationale"]];
+  const roleName = (k) => { const r = ROLES.find((x) => x[0] === k); return r ? L2(r[1], r[2]) : k; };
+  const SECS = { intro: ["서론", "Introduction"], methods: ["실험·방법", "Methods"], results: ["결과·논의", "Results & discussion"], conclusion: ["결론·전망", "Conclusion & outlook"], body: ["본문(주제별 절)", "Body (topical sections)"] };
+  const secName = (k) => (SECS[k] ? L2(SECS[k][0], SECS[k][1]) : k);
+  const pct = (a, b) => (b ? Math.round(a / b * 100) : 0);
+  const ifLabel = (s) => (s && s.if != null ? `<span class="cv-if" title="${esc(L2("JCR Impact Factor (연구실 논문 목록 기준)", "JCR Impact Factor (from the lab's paper list)"))}">IF ${s.if}</span>`
+    : s && s.c2 != null ? `<span class="cv-if soft" title="${esc(L2("OpenAlex 2년 평균 피인용 수 — Impact Factor 와 같은 방식(최근 2년 논문의 평균 인용)으로 계산한 공개 지표입니다. JCR 값과는 다를 수 있습니다.", "OpenAlex 2-year mean citedness — an open metric computed like the Impact Factor (mean citations of the last two years' papers); it can differ from JCR."))}">2Y ${s.c2}</span>` : "");
+  const scholarUrl = (p) => (O.scholar && O.scholar.profile && !p ? O.scholar.profile : "https://scholar.google.com/scholar?q=" + encodeURIComponent('"' + (p ? p.title : "") + '"'));
+
+  /* small inline sparkline: last 8 years, current year in the accent */
+  function citeSpark(e) {
+    const m = new Map(e.y || []), vals = []; for (let y = CY - 7; y <= CY; y++) vals.push(m.get(y) || 0);
+    const mx = Math.max(1, ...vals);
+    return `<span class="pc-spark" aria-hidden="true">${vals.map((v, i) => `<i style="height:${v ? Math.max(14, Math.round(v / mx * 100)) : 6}%"${i === vals.length - 1 ? ' class="now"' : ""}></i>`).join("")}</span>`;
+  }
+  function citeBadge(p) {
+    const e = citeOf(p); if (!e || !e.c) return "";
+    return `<button class="pub-cite" type="button" data-cite="${p.num}" aria-label="${esc(L2(`${e.c}회 인용 — 인용 분석 열기`, `Cited ${e.c} times — open citation analysis`))}">
+      <span class="pc-n">${fmtN(e.c)}</span><span class="pc-l">${L2("인용", "citations")}</span>${citeSpark(e)}${e.top1 ? `<span class="pc-top">TOP 1%</span>` : e.top10 ? `<span class="pc-top t10">TOP 10%</span>` : ""}</button>`;
+  }
+
+  /* column chart: citations per year (single series → no legend; per-column tooltip; current year marked as in progress) */
+  function yearColumns(pairs, opts) {
+    opts = opts || {};
+    if (!pairs || !pairs.length) return "";
+    pairs = Object.entries(pairs.reduce((o, [y, n]) => { const k = Math.min(y, CY); o[k] = (o[k] || 0) + n; return o; }, {})).map(([y, n]) => [+y, n]); // issues dated next year count as this year
+    const m = new Map(pairs), y0 = Math.min(...pairs.map((x) => x[0])), y1 = Math.max(CY, ...pairs.map((x) => x[0]));
+    const ys = []; for (let y = y0; y <= y1; y++) ys.push([y, m.get(y) || 0]);
+    const mx = Math.max(1, ...ys.map((x) => x[1]));
+    const step = mx <= 5 ? 1 : Math.pow(10, Math.floor(Math.log10(mx / 2))) * ([1, 2, 2.5, 5, 10].find((k) => mx / (Math.pow(10, Math.floor(Math.log10(mx / 2))) * k) <= 4) || 10);
+    const top = Math.ceil(mx / step) * step, ticks = []; for (let v = 0; v <= top; v += step) ticks.push(v);
+    const every = ys.length > 14 ? (ys.length > 24 ? 5 : 2) : 1;
+    let total = 0;
+    return `<div class="cv-cols${opts.tall ? " tall" : ""}" role="img" aria-label="${esc(L2("연도별 인용 수", "Citations per year"))}: ${esc(ys.map(([y, n]) => `${y} ${n}`).join(", "))}">
+      <div class="cv-grid">${ticks.map((v) => `<div class="cv-gl" style="bottom:${v / top * 100}%"><span>${fmtN(v)}</span></div>`).join("")}</div>
+      <div class="cv-plot">${ys.map(([y, n], i) => { total += n; return `<div class="cv-col${y === CY ? " now" : ""}${y > CY ? " future" : ""}" data-tip="${esc(`<b>${y}</b> · ${fmtN(n)}${L2("회", "")}${y === CY ? ` <span>${L2("(진행 중)", "(in progress)")}</span>` : ""}<br><span>${L2("누적", "cumulative")} ${fmtN(total)}</span>`)}"><i style="height:${n ? Math.max(1.5, n / top * 100) : 0}%"></i><em>${i % every === 0 || i === ys.length - 1 ? `'${String(y).slice(2)}` : ""}</em></div>`; }).join("")}</div>
+    </div>`;
+  }
+  /* horizontal bar rows (single series). rows: [{label, n, sub, key, tip}] */
+  function hbars(rows, opts) {
+    opts = opts || {};
+    const mx = Math.max(1, ...rows.map((r) => r.n));
+    return `<div class="cv-hbars${opts.stack ? " stack" : ""}">${rows.map((r) => `<${r.key != null ? "button type=\"button\"" : "div"} class="cv-hb"${r.key != null ? ` data-filt="${esc(r.key)}"` : ""} data-tip="${esc(r.tip || `<b>${esc(r.label)}</b> · ${fmtN(r.n)}`)}">
+        <span class="lb">${r.pre || ""}<span class="nm">${esc(r.label)}</span>${r.sub || ""}</span>
+        <span class="tr"><i style="width:${Math.max(2.5, r.n / mx * 100)}%"></i></span><span class="n">${fmtN(r.n)}${opts.share ? `<small>${pct(r.n, opts.share)}%</small>` : ""}</span></${r.key != null ? "button" : "div"}>`).join("")}</div>`;
+  }
+  /* one whole split into parts (thin segmented bar + legend with values) */
+  function segBar(parts, total) {
+    const shown = parts.filter((p) => p.n > 0);
+    return `<div class="cv-seg" role="img" aria-label="${esc(shown.map((p) => `${p.label} ${pct(p.n, total)}%`).join(", "))}">${shown.map((p) => `<i style="flex:${p.n};background:${p.c}" data-tip="${esc(`<b>${esc(p.label)}</b> · ${fmtN(p.n)} (${pct(p.n, total)}%)`)}"></i>`).join("")}</div>
+      <div class="cv-legend">${shown.map((p) => `<span${p.key ? ` data-filt="${esc(p.key)}" role="button" tabindex="0"` : ""}><i style="background:${p.c}"></i>${esc(p.label)} <b>${pct(p.n, total)}%</b></span>`).join("")}</div>`;
+  }
+
+  /* ---------- overview on the Publications page ---------- */
+  function citeOverview() {
+    if (!CITES || !CITES.total) return "";
+    const C = CITES, papers = PUBS.filter((p) => citeOf(p) && citeOf(p).c).sort((a, b) => citeOf(b).c - citeOf(a).c);
+    const lastFull = (C.years || []).find((x) => x[0] === CY - 1), thisY = [CY, (C.years || []).filter((x) => x[0] >= CY).reduce((s, x) => s + x[1], 0)];
+    const tiles = [[L2("총 인용", "Citations"), fmtN(C.total), L2(`${fmtN(C.papers_with_data)}편 기준`, `across ${fmtN(C.papers_with_data)} papers`)],
+      ["h-index", C.h, L2(`${C.h}편이 ${C.h}회 이상 인용`, `${C.h} papers cited ≥ ${C.h}×`)], ["i10-index", C.i10, L2("10회 이상 인용된 논문", "papers cited ≥ 10×")],
+      [L2(`${CY}년 인용`, `Citations in ${CY}`), fmtN(thisY ? thisY[1] : 0), lastFull ? L2(`${CY - 1}년 ${fmtN(lastFull[1])}회`, `${fmtN(lastFull[1])} in ${CY - 1}`) : ""],
+      [L2("인용한 논문", "Citing papers"), fmtN(C.citing_unique), L2(`${fmtN(C.n_journals)}개 저널`, `in ${fmtN(C.n_journals)} journals`)],
+      [L2("인용 국가", "Countries"), fmtN(C.n_countries), (C.countries || []).slice(0, 5).map((x) => flagOf(x[0])).join(" ")]];
+    const fields = (C.fields || []), ftotal = fields.reduce((s, x) => s + x[1], 0);
+    const fparts = fields.slice(0, 6).map((f, i) => ({ label: fieldName(f[0]), n: f[1], c: CAT[i] }));
+    if (fields.length > 6) fparts.push({ label: L2("기타", "Other"), n: fields.slice(6).reduce((s, x) => s + x[1], 0), c: OTHER_C });
+    const upd = (C.updated || "").slice(0, 10);
+    return `<section class="sec tight cite-ov-sec"><div class="container">
+    <div class="lg cite-ov reveal" id="cite-overview">
+      <div class="cov-head"><div><p class="kicker">${L2("인용 지표", "Citation insights")}</p><h3 class="display">${L2("전 세계 연구자들이 NEEL의 논문을 이렇게 인용하고 있습니다.", "How researchers worldwide cite NEEL's work.")}</h3></div>
+        ${O.scholar && O.scholar.profile ? `<a class="link-arrow small" href="${esc(O.scholar.profile)}" target="_blank" rel="noopener">${L2("Google Scholar 프로필 ↗", "Google Scholar profile ↗")}</a>` : ""}</div>
+      <div class="cov-tiles">${tiles.map(([l, v, s]) => `<div class="cov-tile"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join("")}</div>
+      <div class="cov-grid">
+        <div class="cov-card wide"><p class="cov-k">${L2("연도별 인용", "Citations per year")}</p>${yearColumns(C.years, { tall: true })}</div>
+        <div class="cov-card"><p class="cov-k">${L2("가장 많이 인용된 논문", "Most-cited papers")}</p><ol class="cov-top">${papers.slice(0, 6).map((p, i) => { const e = citeOf(p); return `<li><button type="button" data-cite="${p.num}"><span class="rk">${i + 1}</span><span class="tt"><b>${esc(p.title)}</b><small>${esc(jname(p))} · ${p.year}${e.top1 ? ` · <em>TOP 1%</em>` : ""}</small></span><span class="cn">${fmtN(e.c)}</span></button></li>`; }).join("")}</ol></div>
+        <div class="cov-card"><p class="cov-k">${L2("가장 많이 인용한 저널", "Journals citing NEEL most")}</p>${hbars((C.journals || []).slice(0, 8).map((s) => ({ label: s.n, n: s.cnt, sub: ifLabel(s), tip: `<b>${esc(s.n)}</b><br>${fmtN(s.cnt)}${L2("편이 인용", " citing papers")}${s.if != null ? `<br>IF ${s.if}` : s.c2 != null ? `<br>2Y ${s.c2}` : ""}${s.pub ? `<br><span>${esc(s.pub)}</span>` : ""}` })), { stack: true })}</div>
+        <div class="cov-card"><p class="cov-k">${L2("인용한 나라", "Where citing authors are")}</p>${hbars((C.countries || []).slice(0, 8).map(([cc, n]) => ({ label: countryName(cc), pre: `<span class="fl">${flagOf(cc)}</span>`, n, tip: `<b>${flagOf(cc)} ${esc(countryName(cc))}</b><br>${fmtN(n)}${L2("편", " papers")}` })))}<p class="cov-note">${L2(`외 ${Math.max(0, C.n_countries - 8)}개국`, `+${Math.max(0, C.n_countries - 8)} more countries`)}</p></div>
+        <div class="cov-card wide"><p class="cov-k">${L2("인용한 연구 분야", "Fields of the citing papers")}</p>${segBar(fparts, ftotal)}
+          <div class="cov-topics">${(C.topics || []).slice(0, 8).map((tp) => `<span class="chip blue static" title="${esc(tp.sf + " · " + fieldName(tp.f))}">${esc(tp.t)} <b>${fmtN(tp.cnt)}</b></span>`).join("")}</div></div>
+      </div>
+      <p class="cov-src">${L2(`출처: ${esc(C.source)} · ${upd} 갱신. 논문을 누르면 누가·어디서·어떤 내용으로 인용했는지 볼 수 있습니다. 수치는 Google Scholar 와 조금 다를 수 있습니다(데이터베이스마다 수집 범위가 다름).`,
+        `Sources: ${esc(C.source)} · updated ${upd}. Click a paper to see who cites it, where and for what. Counts can differ slightly from Google Scholar (each database indexes differently).`)}</p>
+    </div></div></section>`;
+  }
+
+  /* ---------- per-paper detail panel ---------- */
+  const CITE_CACHE = new Map(), CITE_WAIT = new Map();
+  window.NEEL_CITE_PUT = (num, d) => { CITE_CACHE.set(String(num), d); const w = CITE_WAIT.get(String(num)); if (w) { w.forEach((f) => f(d)); CITE_WAIT.delete(String(num)); } };
+  function loadCite(num) {
+    num = String(num);
+    if (CITE_CACHE.has(num)) return Promise.resolve(CITE_CACHE.get(num));
+    return new Promise((res, rej) => {
+      const first = !CITE_WAIT.has(num); CITE_WAIT.set(num, (CITE_WAIT.get(num) || []).concat(res));
+      if (!first) return;
+      const s = document.createElement("script");
+      s.src = `data/cites/${num}.js?v=${encodeURIComponent((CITES && CITES.updated) || "")}`;
+      s.onerror = () => { CITE_WAIT.delete(num); rej(new Error("load")); };
+      document.head.appendChild(s);
+    });
+  }
+  let citeNum = null, CV = null;
+  function citeOrder() { return PUBS.filter((p) => citeOf(p) && citeOf(p).c).sort((a, b) => citeOf(b).c - citeOf(a).c); }
+  function citeSummary(d, p) {
+    const top = d.topics.slice(0, 2).map((x) => x.t), j = d.sources[0], peak = d.years.reduce((m, x) => (x[1] > m[1] ? x : m), [0, 0]);
+    const selfP = pct(d.self, d.listed), cc = d.countries.length, nj = d.sources.length;
+    return L2(`${d.listed > 1 ? `<b>${fmtN(d.listed)}편</b>의 논문이 <b>${cc}개국 · ${nj}개 저널</b>에서 이 논문을 인용했습니다. ` : ""}${top.length ? `주로 <b>${top.map(esc).join("</b>·<b>")}</b> 연구에서 인용되었고, ` : ""}${j ? `가장 많이 인용한 저널은 <b>${esc(j.n)}</b>(${fmtN(j.cnt)}회)입니다. ` : ""}${peak[1] ? `인용이 가장 많았던 해는 <b>${peak[0]}년</b>(${fmtN(peak[1])}회)${d.reviews ? `, 인용한 논문 중 <b>${fmtN(d.reviews)}편</b>은 리뷰 논문` : ""}입니다. ` : ""}${selfP ? `자기 인용(심욱 교수 공저)은 ${selfP}%입니다.` : "자기 인용은 없습니다."}`,
+      `${d.listed > 1 ? `<b>${fmtN(d.listed)} papers</b> in <b>${cc} countries and ${nj} journals</b> cite this work. ` : ""}${top.length ? `It is cited mostly in <b>${top.map(esc).join("</b> and <b>")}</b> research` : ""}${j ? `${top.length ? ", and the" : "The"} journal citing it most is <b>${esc(j.n)}</b> (${fmtN(j.cnt)}). ` : ". "}${peak[1] ? `Citations peaked in <b>${peak[0]}</b> (${fmtN(peak[1])})${d.reviews ? `; <b>${fmtN(d.reviews)}</b> of the citing papers are reviews` : ""}. ` : ""}${selfP ? `Self-citations (co-authored by Prof. Sim): ${selfP}%.` : "No self-citations."}`);
+  }
+  function markCite(s) { return esc(s).replace(/⟦([^⟧]*)⟧/g, '<mark>$1</mark>'); }
+  function ctxCard(d, c) {
+    const w = d.works[c.w] || {}, s = d.sources[(d.sources.findIndex((x) => x.k === w.s))] || {};
+    return `<figure class="cv-ctx"><blockquote>${markCite(c.s)}</blockquote>
+      <figcaption><span class="tags">${c.b ? `<span class="tag gray">${esc(secName(c.b))}${c.sec && c.b === "body" ? ` · ${esc(c.sec.slice(0, 40))}` : ""}</span>` : ""}<span class="tag" style="background:${CAT[ROLES.findIndex((r) => r[0] === c.r)]}1f;color:var(--ink)">${esc(roleName(c.r))}</span></span>
+      <a href="${w.d ? "https://doi.org/" + esc(w.d) : "https://openalex.org/" + esc(w.id)}" target="_blank" rel="noopener">${esc(w.t || "")}</a><span class="m">${esc(w.a || "")} · ${esc(s.n || "")} · ${w.y || ""}</span></figcaption></figure>`;
+  }
+  function workRow(d, w) {
+    const s = d.sources.find((x) => x.k === w.s) || {}, tp = d.topics.find((x) => x.k === w.tp);
+    return `<li class="cv-w"><div class="t"><a href="${w.d ? "https://doi.org/" + esc(w.d) : "https://openalex.org/" + esc(w.id)}" target="_blank" rel="noopener">${esc(w.t)}</a></div>
+      <div class="m"><span class="a">${esc(w.a)}</span>${s.n ? `<span class="j">${esc(s.n)}</span>${ifLabel(s)}` : ""}<span class="y">${w.y || ""}</span>${w.f.includes("R") ? `<span class="tag">${L2("리뷰", "Review")}</span>` : ""}${w.f.includes("S") ? `<span class="tag gray">${L2("자기 인용", "Self-cite")}</span>` : ""}${w.f.includes("O") ? `<span class="tag green">OA</span>` : ""}${w.cc && w.cc.length ? `<span class="fl" title="${esc(w.cc.map(countryName).join(", "))}">${w.cc.slice(0, 4).map(flagOf).join("")}</span>` : ""}${tp ? `<span class="tp">${esc(tp.t)}</span>` : ""}</div>
+      <div class="c" title="${esc(L2("이 논문이 받은 인용 수", "citations this paper has received"))}">${fmtN(w.c)}<small>${L2("인용", "cited")}</small></div></li>`;
+  }
+  function citeHTML(p, d) {
+    const e = citeOf(p) || {}, order = citeOrder(), k = order.indexOf(p), prev = order[(k - 1 + order.length) % order.length], next = order[(k + 1) % order.length];
+    const head = `<div class="pf-top"><button class="pf-nav" data-cite-go="${prev ? prev.num : ""}" aria-label="${L2("이전 논문", "Previous paper")}">‹</button>
+      <span class="mono muted small">#${String(p.num).padStart(3, "0")} · ${esc(jname(p))} ${p.year}${k >= 0 ? ` · ${L2(`인용 ${k + 1}위`, `#${k + 1} most cited`)}` : ""}</span>
+      <button class="pf-nav" data-cite-go="${next ? next.num : ""}" aria-label="${L2("다음 논문", "Next paper")}">›</button><button class="pf-close" id="cv-close" aria-label="${t("close")}">✕</button></div>`;
+    const badges = [e.top1 ? `<span class="cv-badge gold">${L2("상위 1% 피인용", "Top 1% cited")}</span>` : e.top10 ? `<span class="cv-badge">${L2("상위 10% 피인용", "Top 10% cited")}</span>` : "",
+      e.fwci != null ? `<span class="cv-badge soft" title="${esc(L2("Field-Weighted Citation Impact: 같은 해·같은 분야·같은 유형 논문의 평균 인용을 1로 둔 값", "Field-Weighted Citation Impact: 1 = the average of papers of the same year, field and type"))}">FWCI ${e.fwci}${e.fwci >= 1 ? L2(` · 분야 평균의 ${e.fwci}배`, ` · ${e.fwci}× field average`) : ""}</span>` : "",
+      e.pct != null ? `<span class="cv-badge soft" title="${esc(L2("같은 해·같은 분야 논문 중 피인용 백분위", "Citation percentile among papers of the same year and field"))}">${L2(`백분위 ${e.pct}`, `Percentile ${e.pct}`)}</span>` : ""].join("");
+    const others = [e.cr != null ? `Crossref ${fmtN(e.cr)}` : "", e.s2 != null ? `Semantic Scholar ${fmtN(e.s2)}` : ""].filter(Boolean).join(" · ");
+    const top = `<div class="cv-head"><div class="cv-id"><h3>${esc(p.title)}</h3><div class="pub-authors rich">${hl(p.authors)}</div>
+        <div class="pub-meta"><span class="journal">${esc(jname(p))}</span><span class="year">${p.year}</span>${p.impact ? `<span>${esc(p.impact)}</span>` : ""}${p.doi ? `<a href="${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}<a href="${esc(scholarUrl(p))}" target="_blank" rel="noopener">Google Scholar ↗</a>${e.oa ? `<a href="https://openalex.org/${esc(e.oa)}" target="_blank" rel="noopener">OpenAlex ↗</a>` : ""}</div></div>
+      <div class="cv-big"><div class="v">${fmtN(e.c)}</div><div class="l">${L2("회 인용", "citations")}</div>${others ? `<div class="o">${others}</div>` : ""}</div></div>
+      ${badges ? `<div class="cv-badges">${badges}</div>` : ""}`;
+    if (!d) return head + top + `<div class="cv-loading mm-wait"><span class="spin"></span>${L2("인용 데이터를 불러오는 중…", "Loading citation data…")}</div>`;
+    const nav = [["cv-years", L2("연도", "Years")], ["cv-where", L2("저널", "Journals")], ["cv-topics", L2("주제", "Topics")], ["cv-what", L2("인용 내용", "What is cited")], ["cv-who", L2("국가·기관", "Countries")], ["cv-list", L2("인용 논문", "Citing papers")]];
+    const fields = d.fields, ftot = fields.reduce((s, x) => s + x[1], 0);
+    const fparts = fields.slice(0, 5).map((f, i) => ({ label: fieldName(f[0]), n: f[1], c: CAT[i], key: "f:" + f[0] }));
+    if (fields.length > 5) fparts.push({ label: L2("기타", "Other"), n: fields.slice(5).reduce((s, x) => s + x[1], 0), c: OTHER_C });
+    const hiIF = d.sources.filter((s) => (s.if != null ? s.if : s.c2 != null ? s.c2 : 0) >= 10).reduce((s, x) => s + x.cnt, 0);
+    const roleTot = Object.values(d.roles || {}).reduce((s, x) => s + x, 0), secTot = Object.values(d.secs || {}).reduce((s, x) => s + x, 0);
+    const kwMax = Math.max(1, ...d.mykw.map((x) => x[1]));
+    const LIM = 5;
+    return head + top + mindHTML() + `
+      <p class="pf-summary">${citeSummary(d, p)}</p>
+      <div class="cv-nav">${nav.map(([id, l]) => `<button type="button" data-jump="${id}">${l}</button>`).join("")}</div>
+      <div class="pf-sec" id="cv-years"><p class="kicker">${L2("언제 인용되었나", "When it is cited")}</p>${yearColumns(d.years)}</div>
+      <div class="pf-sec" id="cv-where"><p class="kicker">${L2("어디에서 인용되었나 · 저널", "Where it is cited · journals")}</p>
+        ${hiIF ? `<p class="cv-lead">${L2(`IF(또는 2년 평균 피인용) 10 이상 저널에서 <b>${fmtN(hiIF)}회</b>(${pct(hiIF, d.listed)}%) 인용되었습니다.`, `<b>${fmtN(hiIF)}</b> citations (${pct(hiIF, d.listed)}%) come from journals with IF (or 2-year citedness) ≥ 10.`)}</p>` : ""}
+        ${hbars(d.sources.slice(0, 10).map((s) => ({ label: s.n || "—", n: s.cnt, key: "s:" + s.k, sub: ifLabel(s), tip: `<b>${esc(s.n)}</b><br>${fmtN(s.cnt)}${L2("회 인용", " citations")} (${pct(s.cnt, d.listed)}%)${s.if != null ? `<br>JCR IF ${s.if}` : ""}${s.c2 != null ? `<br>${L2("2년 평균 피인용", "2-yr mean citedness")} ${s.c2}` : ""}${s.h ? `<br>h-index ${s.h}` : ""}${s.pub ? `<br><span>${esc(s.pub)}</span>` : ""}<br><span>${L2("눌러서 이 저널의 인용 논문 보기", "click to list them")}</span>` })), { share: d.listed })}
+        <p class="pf-note">${L2("IF = JCR Impact Factor(연구실 논문 목록에 있는 저널) · 2Y = OpenAlex 2년 평균 피인용(IF와 같은 방식의 공개 지표)", "IF = JCR Impact Factor (journals in the lab's own list) · 2Y = OpenAlex 2-year mean citedness (an open metric computed like the IF)")}</p></div>
+      <div class="pf-sec" id="cv-topics"><p class="kicker">${L2("어떤 주제로 인용되었나", "In which research it is cited")}</p>
+        ${segBar(fparts, ftot)}
+        <div style="margin-top:16px">${hbars(d.topics.slice(0, 8).map((x) => ({ label: x.t, n: x.cnt, key: "t:" + x.k, tip: `<b>${esc(x.t)}</b><br>${esc(x.sf)} · ${esc(fieldName(x.f))}<br>${fmtN(x.cnt)}${L2("편", " papers")} (${pct(x.cnt, d.listed)}%)` })), { share: d.listed })}</div>
+        <p class="pf-note">${L2("인용한 논문마다 OpenAlex 가 붙인 대표 주제(topic) 기준입니다. 막대를 누르면 그 주제의 인용 논문만 보여 줍니다.", "Each citing paper's primary OpenAlex topic. Click a bar to list those papers.")}</p></div>
+      <div class="pf-sec" id="cv-what"><p class="kicker">${L2("어떤 내용이 인용되었나", "What is cited")}</p>
+        ${d.mykw.length ? `<p class="cv-sub">${L2("이 논문의 핵심어가 인용 논문의 제목·키워드에 나온 비율", "How often this paper's key terms appear in the citing papers")}</p>
+          <div class="pf-bars">${d.mykw.map(([kw, n]) => `<div class="pf-bar" data-tip="${esc(`<b>${esc(kw)}</b><br>${fmtN(n)} / ${fmtN(d.listed)}${L2("편", "")}`)}"><span class="lb">${esc(kw)}</span><span class="tr"><span style="width:${Math.max(3, Math.round(n / kwMax * 100))}%"></span></span><span class="n mono">${pct(n, d.listed)}%</span></div>`).join("")}</div>` : ""}
+        ${d.newkw.length ? `<p class="cv-sub" style="margin-top:18px">${L2("이 논문을 발판으로 인용 논문들이 다룬 새 주제", "New directions the citing papers took")}</p><div class="chips">${d.newkw.map(([kw, n]) => `<span class="chip static" title="${fmtN(n)}">${esc(kw)} <b>${fmtN(n)}</b></span>`).join("")}</div>` : ""}
+        ${d.nctx ? `<p class="cv-sub" style="margin-top:22px">${L2(`실제 인용 문장 ${fmtN(d.nctx)}개 — 공개 전문에서 이 논문을 인용한 문장`, `${fmtN(d.nctx)} real citing sentences — from open full texts`)}</p>
+          <div class="cv-two">${roleTot ? `<div><p class="cv-mini">${L2("어떻게 인용했나", "How it is used")}</p>${segBar(ROLES.map((r, i) => ({ label: L2(r[1], r[2]), n: (d.roles || {})[r[0]] || 0, c: CAT[i] })), roleTot)}</div>` : ""}
+            ${secTot ? `<div><p class="cv-mini">${L2("인용 논문의 어느 부분에서", "Where in the citing paper")}</p>${segBar(Object.keys(SECS).map((s, i) => ({ label: secName(s), n: (d.secs || {})[s] || 0, c: CAT[i] })), secTot)}</div>` : ""}</div>
+          <div class="cv-ctxs">${d.ctx.slice(0, LIM).map((c) => ctxCard(d, c)).join("")}</div>
+          ${d.ctx.length > LIM ? `<div class="cv-ctxs hidden" id="cv-ctx-more">${d.ctx.slice(LIM).map((c) => ctxCard(d, c)).join("")}</div><button class="btn btn-ghost pf-morebtn" id="cv-ctx-btn">${L2(`인용 문장 ${d.ctx.length - LIM}개 더 보기`, `Show ${d.ctx.length - LIM} more`)} ▾</button>` : ""}
+          <p class="pf-note">${L2("문장 분류(배경·방법·비교·메커니즘)는 문장 속 표현으로 자동 분류했습니다. 인용 문장은 Europe PMC 공개 전문과 Semantic Scholar 에서 가져옵니다(출판사가 전문을 공개한 논문만).", "Roles are auto-classified from wording. Sentences come from Europe PMC open full texts and Semantic Scholar (only where publishers share full text).")}</p>`
+          : `<p class="pf-note">${L2("공개 전문에서 인용 문장을 아직 찾지 못했습니다(대부분 출판사 비공개 전문). 위의 키워드·주제 분석과 아래 인용 논문 목록으로 확인할 수 있습니다.", "No citing sentences found in open full texts yet (most are behind publishers). See the key-term and topic analysis above and the list below.")}</p>`}
+        <div class="pf-actions" style="margin-top:14px"><button class="btn btn-ghost" id="cv-ai">✨ ${L2("AI에게 이 논문의 인용 흐름 요약 요청", "Ask AI to summarize how this paper is cited")}</button></div></div>
+      <div class="pf-sec" id="cv-who"><p class="kicker">${L2("누가 인용했나 · 국가와 기관", "Who cites it · countries & institutions")}</p>
+        <div class="cv-two"><div>${hbars(d.countries.slice(0, 10).map(([cc, n]) => ({ label: countryName(cc), pre: `<span class="fl">${flagOf(cc)}</span>`, n, key: "c:" + cc, tip: `<b>${flagOf(cc)} ${esc(countryName(cc))}</b><br>${fmtN(n)}${L2("편", " papers")} (${pct(n, d.listed)}%)` })), { share: d.listed })}${d.countries.length > 10 ? `<p class="cov-note">${L2(`외 ${d.countries.length - 10}개국`, `+${d.countries.length - 10} more`)}</p>` : ""}</div>
+          <div><ol class="cv-insts">${d.insts.slice(0, 10).map(([nm, cc, n]) => `<li><span class="fl">${flagOf(cc)}</span><span class="nm">${esc(nm)}</span><span class="n">${fmtN(n)}</span></li>`).join("")}</ol></div></div></div>
+      <div class="pf-sec" id="cv-list"><p class="kicker">${L2("인용한 논문", "Citing papers")} · ${fmtN(d.listed)}</p>
+        <div class="cv-filter"><div class="searchbar"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg><input id="cv-q" type="text" placeholder="${L2("제목·저자·저널 검색", "Search title, author, journal")}" autocomplete="off"></div>
+          <select id="cv-sort" aria-label="${L2("정렬", "Sort")}"><option value="c">${L2("많이 인용된 순", "Most cited")}</option><option value="y">${L2("최신순", "Newest")}</option></select>
+          <label class="chip" style="user-select:none"><input type="checkbox" id="cv-noself" style="margin:0"> ${L2("자기 인용 제외", "Hide self-citations")}</label></div>
+        <div id="cv-active"></div><ol class="cv-works" id="cv-works"></ol><button class="btn btn-ghost pf-morebtn hidden" id="cv-more"></button></div>
+      <p class="cov-src">${L2(`출처: OpenAlex (CC0) · Crossref · Semantic Scholar · Europe PMC · ${esc(((CITES && CITES.updated) || "").slice(0, 10))} 갱신. OpenAlex 가 찾은 인용 논문 ${fmtN(d.listed)}편을 분석했습니다.`, `Sources: OpenAlex (CC0) · Crossref · Semantic Scholar · Europe PMC · updated ${esc(((CITES && CITES.updated) || "").slice(0, 10))}. ${fmtN(d.listed)} citing papers found by OpenAlex were analysed.`)}</p>`;
+  }
+  /* ---------- citation mind map: the paper in the middle, six branches that unfold around it ---------- */
+  function mindBranches(d, lim) {
+    const B = [], roleTot = Object.values(d.roles || {}).reduce((s, x) => s + x, 0);
+    const srcOf = (w) => (d.sources.find((x) => x.k === w.s) || {}).n || "";
+    const add = (k, c, label, sub, leaves) => {
+      if (!leaves.length) return;
+      const m = Math.max(1, ...leaves.map((l) => l.n));
+      leaves.forEach((l) => { l.w = Math.max(4, Math.round(l.n / m * 100)); });
+      B.push({ k, c, label, sub, leaves });
+    };
+    add("topics", CAT[0], L2("연구 주제", "Topics"), L2(`${fmtN(d.topics.length)}개 주제`, `${fmtN(d.topics.length)} topics`),
+      d.topics.slice(0, lim).map((x) => ({ label: x.t, n: x.cnt, filt: "t:" + x.k, tip: `<b>${esc(x.t)}</b><br>${esc(x.sf)} · ${esc(fieldName(x.f))}<br>${fmtN(x.cnt)}${L2("편", " papers")} (${pct(x.cnt, d.listed)}%)<br><span>${L2("눌러서 이 주제의 인용 논문 보기", "click to list them")}</span>` })));
+    add("journals", CAT[1], L2("인용 저널", "Journals"), L2(`${fmtN(d.sources.length)}개 저널`, `${fmtN(d.sources.length)} journals`),
+      d.sources.slice(0, lim).map((s) => ({ label: s.n || "—", n: s.cnt, badge: s.if != null ? "IF " + s.if : s.c2 != null ? "2Y " + s.c2 : "", soft: s.if == null, filt: "s:" + s.k,
+        tip: `<b>${esc(s.n)}</b><br>${fmtN(s.cnt)}${L2("회 인용", " citations")}${s.if != null ? `<br>JCR IF ${s.if}` : s.c2 != null ? `<br>${L2("2년 평균 피인용", "2-yr mean citedness")} ${s.c2}` : ""}${s.pub ? `<br><span>${esc(s.pub)}</span>` : ""}` })));
+    add("countries", CAT[2], L2("인용 국가", "Countries"), L2(`${fmtN(d.countries.length)}개국`, `${fmtN(d.countries.length)} countries`),
+      d.countries.slice(0, lim).map(([cc, n]) => ({ pre: flagOf(cc), label: countryName(cc), n, filt: "c:" + cc, tip: `<b>${flagOf(cc)} ${esc(countryName(cc))}</b><br>${fmtN(n)}${L2("편", " papers")} (${pct(n, d.listed)}%)` })));
+    add("papers", CAT[3], L2("주요 인용 논문", "Citing papers"), L2(`${fmtN(d.listed)}편 중 · 피인용순`, `most cited of ${fmtN(d.listed)}`),
+      d.works.slice(0, lim).map((w) => ({ label: w.t, n: w.c || 0, href: w.d ? "https://doi.org/" + w.d : "https://openalex.org/" + w.id,
+        tip: `<b>${esc(w.t)}</b><br>${esc(w.a)} · ${esc(srcOf(w))} · ${w.y || ""}<br>${L2(`이 논문도 ${fmtN(w.c)}회 인용됨`, `itself cited ${fmtN(w.c)} times`)}` })));
+    if (roleTot >= 3) add("roles", CAT[4], L2("인용 방식", "How it is cited"), L2(`인용 문장 ${fmtN(d.nctx)}개`, `${fmtN(d.nctx)} sentences`),
+      ROLES.map((r) => ({ label: L2(r[1], r[2]), n: (d.roles || {})[r[0]] || 0, jump: "cv-what", tip: `<b>${esc(L2(r[1], r[2]))}</b><br>${fmtN((d.roles || {})[r[0]] || 0)}${L2("문장", " sentences")} (${pct((d.roles || {})[r[0]] || 0, roleTot)}%)` })).filter((l) => l.n).sort((a, b) => b.n - a.n).slice(0, lim));
+    else add("kw", CAT[4], L2("이어진 핵심어", "Key terms carried"), L2("인용 논문 속 비율", "share of citing papers"),
+      d.mykw.filter((x) => x[1]).sort((a, b) => b[1] - a[1]).slice(0, lim).map(([kw, n]) => ({ label: kw, n, nTxt: pct(n, d.listed) + "%", jump: "cv-what", tip: `<b>${esc(kw)}</b><br>${fmtN(n)} / ${fmtN(d.listed)}${L2("편의 제목·키워드에 등장", " citing papers mention it")}` })));
+    add("fields", CAT[5], L2("연구 분야", "Fields"), L2(`${fmtN(d.fields.length)}개 분야`, `${fmtN(d.fields.length)} fields`),
+      d.fields.slice(0, lim).map(([f, n]) => ({ label: fieldName(f), n, filt: "f:" + f, tip: `<b>${esc(fieldName(f))}</b><br>${fmtN(n)}${L2("편", " papers")}` })));
+    return B;
+  }
+  function mindHTML() {
+    return `<div class="mm" id="cv-mind"><div class="mm-bar"><p class="kicker">${L2("인용 마인드맵", "Citation mind map")}</p><button type="button" class="mm-replay">↻ ${L2("다시 펼치기", "Replay")}</button></div>
+      <div class="mm-stage" role="group" aria-label="${esc(L2("인용 마인드맵", "Citation mind map"))}"></div>
+      <p class="mm-hint">${L2("가지 이름을 누르면 접고 펼칠 수 있고, 항목을 누르면 아래 목록에 그 인용 논문만 모아 보여 줍니다.", "Tap a branch to fold it; tap an item to list just those citing papers below.")}</p></div>`;
+  }
+  function drawMind(p, d, still) {
+    const st = $("#cv-mind .mm-stage"); if (!st || !d) return;
+    const W = Math.floor(st.clientWidth); if (!W) return;
+    const wide = W >= 780, B = mindBranches(d, wide ? 4 : 3), e = citeOf(p) || {};
+    if (!B.length) { $("#cv-mind").remove(); return; }
+    const LH = 32, LG = 6, nodes = [], paths = [];
+    const tagOf = (l) => (l.href ? "a" : l.filt || l.jump ? "button" : "div");
+    const curve = (x0, y0, x1, y1) => { const mx = (x0 + x1) / 2; return `M${x0.toFixed(1)} ${y0.toFixed(1)} C${mx.toFixed(1)} ${y0.toFixed(1)} ${mx.toFixed(1)} ${y1.toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)}`; };
+    const path = (cls, i, delay, dd) => paths.push(`<path class="${cls}" data-b="${i}" pathLength="1" style="--d:${Math.round(delay)}ms;stroke:${B[i].c}" d="${dd}"/>`);
+    const pos = (x, y, w, h, delay, fx, fy) => `left:${Math.round(x)}px;top:${Math.round(y)}px;width:${Math.round(w)}px;height:${h}px;--d:${Math.round(delay)}ms;--fx:${Math.round(fx)}px;--fy:${Math.round(fy)}px`;
+    const center = (x, y, w, h, row) => `<div class="mm-node mm-center${row ? " row" : ""}" style="${pos(x, y, w, h, 0, 0, 0)}"><div class="v">${fmtN(e.c)}</div><div class="l">${L2("회 인용", "citations")}${e.top1 ? ` · <em>TOP 1%</em>` : e.top10 ? ` · <em>TOP 10%</em>` : ""}</div><div class="t">${esc(p.title)}</div><div class="j">${esc(jname(p))} · ${p.year}</div></div>`;
+    const branch = (b, i, x, y, w, delay, fx, fy) => `<button type="button" class="mm-node mm-branch" data-b="${i}" data-fold="${i}" aria-expanded="true" style="${pos(x, y, w, 46, delay, fx, fy)};--c:${b.c}"><span class="dot"></span><span class="tx"><b>${esc(b.label)}</b><small>${esc(b.sub)}</small></span><span class="fold-n">+${b.leaves.length}</span></button>`;
+    const leaf = (b, i, l, x, y, w, delay, fx, fy, left) => { const tg = tagOf(l);
+      return `<${tg}${tg === "button" ? ' type="button"' : ""} class="mm-node mm-leaf${left ? " left" : ""}" data-b="${i}"${l.href ? ` href="${esc(l.href)}" target="_blank" rel="noopener"` : ""}${l.filt ? ` data-filt="${esc(l.filt)}"` : ""}${l.jump ? ` data-jump="${l.jump}"` : ""} data-tip="${esc(l.tip || "")}" style="${pos(x, y, w, LH, delay, fx, fy)};--c:${b.c}">
+        <span class="r">${l.pre ? `<span class="pre">${l.pre}</span>` : ""}<span class="lb">${esc(l.label)}</span>${l.badge ? `<span class="cv-if${l.soft ? " soft" : ""}">${esc(l.badge)}</span>` : ""}<span class="n">${l.nTxt || fmtN(l.n)}</span></span><span class="bar"><i style="width:${l.w}%"></i></span></${tg}>`; };
+    let H;
+    if (wide) {
+      const cx = W / 2, CH = 156, CW = 164, BW = 132, BX = 102, LX = 258, LW = Math.min(300, W / 2 - LX - 2);
+      const half = Math.ceil(B.length / 2), sides = [B.slice(0, half), B.slice(half)];
+      const bandH = (b) => Math.max(46, b.leaves.length * (LH + LG) - LG);
+      const sideH = (bs) => bs.reduce((s, b) => s + bandH(b), 0) + 24 * Math.max(0, bs.length - 1);
+      H = Math.max(CH + 24, sideH(sides[0]), sideH(sides[1])) + 8;
+      const cy = H / 2;
+      let bi = 0;
+      sides.forEach((bs, si) => {
+        const dir = si === 0 ? 1 : -1; let y = cy - sideH(bs) / 2;
+        bs.forEach((b) => {
+          const i = B.indexOf(b), h = bandH(b), by = y + h / 2, bcx = cx + dir * (BX + BW / 2), t0 = bi * 80;
+          path("trunk", i, 140 + t0, curve(cx + dir * 40, cy, bcx, by));
+          nodes.push(branch(b, i, bcx - BW / 2, by - 23, BW, 240 + t0, (cx - bcx) * 0.55, (cy - by) * 0.55));
+          const top = by - (b.leaves.length * (LH + LG) - LG) / 2;
+          b.leaves.forEach((l, j) => {
+            const ly = top + j * (LH + LG) + LH / 2, lx = dir > 0 ? cx + LX : cx - LX - LW, t1 = 470 + t0 + j * 55;
+            path("twig", i, t1, curve(bcx + dir * 30, by, dir > 0 ? lx + 10 : lx + LW - 10, ly));
+            nodes.push(leaf(b, i, l, lx, ly - LH / 2, LW, t1 + 70, (bcx - (lx + LW / 2)) * 0.5, (by - ly) * 0.5, dir < 0));
+          });
+          y += h + 24; bi++;
+        });
+      });
+      nodes.unshift(center(cx - CW / 2, cy - CH / 2, CW, CH));
+    } else {
+      const CH = 104, SX = 20, BXn = 36, LXn = 70, BWn = Math.min(W - BXn, 240);
+      nodes.push(center(0, 0, W, CH, true));
+      let y = CH + 20;
+      B.forEach((b, i) => {
+        const by = y, t0 = i * 80;
+        path("trunk", i, 140 + t0, `M${SX} ${CH - 12} V${by + 23 - 12} Q${SX} ${by + 23} ${SX + 12} ${by + 23} H${BXn + 16}`);
+        nodes.push(branch(b, i, BXn, by, BWn, 240 + t0, -14, -Math.min(60, (by - CH) * 0.3)));
+        let ly = by + 46 + 8;
+        b.leaves.forEach((l, j) => {
+          const t1 = 470 + t0 + j * 55;
+          path("twig", i, t1, `M${BXn + 18} ${by + 40} V${ly + LH / 2 - 10} Q${BXn + 18} ${ly + LH / 2} ${BXn + 28} ${ly + LH / 2} H${LXn + 10}`);
+          nodes.push(leaf(b, i, l, LXn, ly, W - LXn, t1 + 70, -18, -Math.min(40, (ly - by) * 0.4), false));
+          ly += LH + 6;
+        });
+        y = ly + 14;
+      });
+      H = y - 6;
+    }
+    st.classList.toggle("still", !!still);
+    st.classList.toggle("narrow", !wide);
+    st.style.height = Math.ceil(H) + "px";
+    st.innerHTML = `<svg class="mm-svg" width="${W}" height="${Math.ceil(H)}" viewBox="0 0 ${W} ${Math.ceil(H)}" aria-hidden="true">${paths.join("")}</svg>${nodes.join("")}`;
+    st._hl = null;
+  }
+  function mountCiteList(d, p) {
+    CV = { d, p, filt: null, shown: 25 };
+    const q = $("#cv-q"), sort = $("#cv-sort"), noself = $("#cv-noself");
+    const label = (f) => { const [k, v] = [f.slice(0, 1), f.slice(2)];
+      if (k === "s") { const s = d.sources.find((x) => String(x.k) === v); return s ? s.n : v; }
+      if (k === "t") { const x = d.topics.find((y) => String(y.k) === v); return x ? x.t : v; }
+      if (k === "c") return flagOf(v) + " " + countryName(v);
+      if (k === "f") return fieldName(v);
+      return v; };
+    function list() {
+      const terms = (q.value || "").trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let ws = d.works.slice();
+      if (CV.filt) { const [k, v] = [CV.filt.slice(0, 1), CV.filt.slice(2)];
+        ws = ws.filter((w) => (k === "s" ? String(w.s) === v : k === "t" ? String(w.tp) === v : k === "c" ? (w.cc || []).includes(v) : k === "f" ? ((d.topics.find((x) => x.k === w.tp) || {}).f === v) : true)); }
+      if (noself.checked) ws = ws.filter((w) => !w.f.includes("S"));
+      if (terms.length) ws = ws.filter((w) => { const s = d.sources.find((x) => x.k === w.s) || {}; const hay = (w.t + " " + w.a + " " + (s.n || "") + " " + w.y).toLowerCase(); return terms.every((x) => hay.includes(x)); });
+      if (sort.value === "y") ws.sort((a, b) => (b.y || 0) - (a.y || 0) || (b.c || 0) - (a.c || 0));
+      return ws;
+    }
+    function draw() {
+      const ws = list();
+      $("#cv-active").innerHTML = CV.filt ? `<button class="chip active" id="cv-clear" type="button">${esc(label(CV.filt))} · ${fmtN(ws.length)} ✕</button>` : "";
+      $("#cv-works").innerHTML = ws.slice(0, CV.shown).map((w) => workRow(d, w)).join("") || `<li class="empty">${t("no_results")}</li>`;
+      const mb = $("#cv-more"); const left = ws.length - CV.shown;
+      mb.classList.toggle("hidden", left <= 0); mb.textContent = L2(`${fmtN(Math.min(50, left))}편 더 보기 (남은 ${fmtN(left)}편)`, `Show ${fmtN(Math.min(50, left))} more (${fmtN(left)} left)`) + " ▾";
+      const cl = $("#cv-clear"); if (cl) cl.onclick = () => { CV.filt = null; CV.shown = 25; draw(); };
+    }
+    CV.draw = draw;
+    CV.setFilter = (f) => { CV.filt = f; CV.shown = 25; draw(); const el = $("#cv-list"); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); };
+    q.addEventListener("input", () => { CV.shown = 25; draw(); }); sort.addEventListener("change", draw); noself.addEventListener("change", () => { CV.shown = 25; draw(); });
+    $("#cv-more").onclick = () => { CV.shown += 50; draw(); };
+    draw();
+  }
+  function openCite(num, opts) {
+    const p = PUBS.find((x) => String(x.num) === String(num)); if (!p || !citeOf(p)) return;
+    const panel = $("#cite-panel"), sheet = $("#cite-sheet"); if (!panel || !sheet) return;
+    citeNum = String(num);
+    const paint = (d) => {
+      if (citeNum !== String(num)) return;
+      sheet.innerHTML = citeHTML(p, d);
+      $("#cv-close").onclick = closeCite;
+      if (!d) return;
+      mountCiteList(d, p);
+      requestAnimationFrame(() => drawMind(p, d, opts && opts.keepScroll));
+      const mb = $("#cv-ctx-btn"); if (mb) mb.onclick = () => { $("#cv-ctx-more").classList.remove("hidden"); mb.remove(); };
+      $("#cv-ai").onclick = () => { closeCite(); askAbout("cite:" + num); };
+    };
+    paint(CITE_CACHE.get(String(num)) || null);
+    if (!(opts && opts.keepScroll)) sheet.scrollTop = 0;
+    panel.classList.add("show"); document.body.style.overflow = "hidden";
+    try { history.replaceState(null, "", location.hash.replace(/[?&]cite=\d+/, "").replace(/(#\/[^#?]*)(\?[^#]*)?/, (m, a, b) => a + (b ? b + "&" : "?") + "cite=" + num)); } catch (e) { /* file:// */ }
+    if (!CITE_CACHE.has(String(num))) loadCite(num).then(paint, () => { if (citeNum === String(num)) $(".cv-loading", sheet).innerHTML = L2("인용 상세 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.", "Could not load the citation details. Please try again later."); });
+  }
+  function closeCite() {
+    const panel = $("#cite-panel"); if (!panel || !panel.classList.contains("show")) return;
+    panel.classList.remove("show"); document.body.style.overflow = $("#profile-panel.show") ? "hidden" : ""; citeNum = null; hideTip();
+    try { history.replaceState(null, "", location.hash.replace(/([?&])cite=\d+&?/, "$1").replace(/[?&](?=#|$)/, "")); } catch (e) { /* file:// */ }
+  }
+  /* shared tooltip for every chart mark (hover + keyboard focus) */
+  let tipEl = null;
+  function showTip(el) {
+    const html = el.getAttribute("data-tip"); if (!html) return;
+    if (!tipEl) { tipEl = document.createElement("div"); tipEl.className = "cv-tip"; tipEl.setAttribute("role", "tooltip"); document.body.appendChild(tipEl); }
+    tipEl.innerHTML = html; tipEl.classList.add("show");
+    const r = el.getBoundingClientRect(), tr = tipEl.getBoundingClientRect();
+    let x = r.left + r.width / 2 - tr.width / 2, y = r.top - tr.height - 8;
+    if (y < 8) y = r.bottom + 8;
+    x = Math.max(8, Math.min(window.innerWidth - tr.width - 8, x));
+    tipEl.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
+  }
+  function hideTip() { if (tipEl) tipEl.classList.remove("show"); }
+  function bindCite() {
+    document.addEventListener("click", (e) => {
+      const go = e.target.closest("[data-cite-go]"); if (go) { e.preventDefault(); const n = go.getAttribute("data-cite-go"); if (n) openCite(n); return; }
+      const el = e.target.closest("[data-cite]"); if (el && !e.target.closest("a")) { e.preventDefault(); openCite(el.getAttribute("data-cite")); return; }
+      const jp = e.target.closest("[data-jump]"); if (jp) { const el2 = document.getElementById(jp.getAttribute("data-jump")); if (el2) el2.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+      const fo = e.target.closest("#cv-mind [data-fold]");
+      if (fo) { const st = $("#cv-mind .mm-stage"), b = fo.getAttribute("data-fold"), open = fo.getAttribute("aria-expanded") !== "true";
+        fo.setAttribute("aria-expanded", String(open)); fo.classList.toggle("folded", !open);
+        $$(`.mm-leaf[data-b="${b}"], path.twig[data-b="${b}"]`, st).forEach((x) => x.classList.toggle("folded", !open)); return; }
+      if (e.target.closest("#cv-mind .mm-replay")) { if (CV && CV.d) drawMind(CV.p, CV.d, false); return; }
+      const f = e.target.closest("#cite-panel [data-filt]"); if (f && CV && CV.setFilter) { CV.setFilter(f.getAttribute("data-filt")); }
+    });
+    // hovering a branch or one of its items lights that branch up and dims the rest
+    document.addEventListener("mouseover", (e) => {
+      const st = $("#cv-mind .mm-stage"); if (!st) return;
+      const n = e.target.closest && e.target.closest("#cv-mind [data-b]"), b = n ? n.getAttribute("data-b") : null;
+      if (st._hl === b) return; st._hl = b;
+      $$("[data-b]", st).forEach((x) => x.classList.toggle("dim", b != null && x.getAttribute("data-b") !== b));
+    });
+    let rsz = 0, lastW = 0;
+    window.addEventListener("resize", () => { clearTimeout(rsz); rsz = setTimeout(() => { const st = $("#cv-mind .mm-stage"); if (!st || !CV || !CV.d || !citeNum) return; const w = st.clientWidth; if (Math.abs(w - lastW) < 4) return; lastW = w; drawMind(CV.p, CV.d, true); }, 160); });
+    document.addEventListener("mouseover", (e) => { const el = e.target.closest && e.target.closest("[data-tip]"); if (el) showTip(el); });
+    document.addEventListener("mouseout", (e) => { const el = e.target.closest && e.target.closest("[data-tip]"); if (el && !(e.relatedTarget && el.contains(e.relatedTarget))) hideTip(); });
+    document.addEventListener("focusin", (e) => { const el = e.target.closest && e.target.closest("[data-tip]"); if (el) showTip(el); else hideTip(); });
+    window.addEventListener("scroll", hideTip, { passive: true, capture: true });
+    const bg = $("#cite-bg"); if (bg) bg.onclick = closeCite;
+    document.addEventListener("keydown", (e) => { if (citeNum && e.key === "Escape") closeCite(); if (citeNum && (e.key === "ArrowLeft" || e.key === "ArrowRight") && !/input|select|textarea/i.test((e.target.tagName || ""))) { const b = $(`#cite-sheet .pf-nav[aria-label="${e.key === "ArrowLeft" ? L2("이전 논문", "Previous paper") : L2("다음 논문", "Next paper")}"]`); if (b) b.click(); } });
   }
   function pageCovers() {
     return hero({ kicker: t("cover_articles"), title: `${COVERS.length} ${L2("개의 표지.", "Covers.")}`, lead: t("covers_lead"), photo: COVERS[0], b1: "bd", b2: "bb" }) +
@@ -1032,6 +1434,8 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     if (MOUNT[slug]) MOUNT[slug]();
     afterRender();
     if (profileSlug) openProfile(profileSlug); // language switch: redraw an open profile in the new language
+    if (citeNum) openCite(citeNum, { keepScroll: true });
+    else { const cm = location.hash.match(/[?&]cite=(\d+)/); if (cm) setTimeout(() => openCite(cm[1]), 150); } // shared link to a citation analysis
     setActiveNav(slug);
     setActiveTab(slug);
     if (keepY != null) {
@@ -1215,8 +1619,12 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     const byPerson = (name) => PUBS.filter((p) => txt(p.authors).toLowerCase().includes(name.toLowerCase())).slice(0, 5);
     switch (kind) {
       case "pub": { const p = PUBS.find((x) => String(x.num) === id); if (!p) return null;
-        return { kind, label: `#${p.num} ${p.title}`, href: `#/publication#pub-${p.num}`, q: L2(`논문 #${p.num} "${p.title}"에 대해 설명해줘`, `Tell me about paper #${p.num} "${p.title}"`), ctx: `[Paper #${p.num}] "${p.title}" — ${txt(p.authors)}. ${p.journal}, ${p.year}. ${p.impact || ""}${p.doi ? " DOI: " + p.doi : ""}${p.pdf ? " PDF: " + p.pdf : ""}${p.news && p.news.length ? " Press: " + p.news.map((n) => n.title).join(" / ") : ""}`,
+        return { kind, label: `#${p.num} ${p.title}`, href: `#/publication#pub-${p.num}`, q: L2(`논문 #${p.num} "${p.title}"에 대해 설명해줘`, `Tell me about paper #${p.num} "${p.title}"`), ctx: `[Paper #${p.num}] "${p.title}" — ${txt(p.authors)}. ${p.journal}, ${p.year}. ${p.impact || ""}${citeOf(p) ? ` Cited ${citeOf(p).c} times (OpenAlex).` : ""}${p.doi ? " DOI: " + p.doi : ""}${p.pdf ? " PDF: " + p.pdf : ""}${p.news && p.news.length ? " Press: " + p.news.map((n) => n.title).join(" / ") : ""}`,
           md: `### ${p.title}\n**${p.journal}** · ${p.year}${p.cover ? " · ★ Cover article" : ""}${p.accepted ? " · Accepted" : ""}\n\n${txt(p.authors)}\n\n${p.impact ? `- ${p.impact}\n` : ""}${p.publisher ? `- ${p.publisher}\n` : ""}${p.doi ? `- ${link(p.doi, "DOI · " + p.doi.replace("https://doi.org/", ""))}\n` : ""}${p.pdf ? `- ${link(p.pdf, L2("📥 PDF 받기", "📥 Get PDF"))}\n` : ""}${p.ack && p.ack.length ? `- Acknowledgment: ${p.ack.map(txt).join(" ")}\n` : ""}${p.news && p.news.length ? `\n${L2("언론 보도", "Press")}:\n${p.news.map((n) => `- ${link(n.url, n.title)}`).join("\n")}\n` : ""}` }; }
+      case "cite": { const p = PUBS.find((x) => String(x.num) === id), e = citeOf(p); if (!p || !e) return null; const d = CITE_CACHE.get(id);
+        const ctx = `[Citation analysis · paper #${p.num}] "${p.title}" (${p.journal}, ${p.year}). Cited ${e.c} times in OpenAlex${e.cr != null ? `, ${e.cr} in Crossref` : ""}${e.s2 != null ? `, ${e.s2} in Semantic Scholar` : ""}.${e.top1 ? " Top 1% most-cited for its field and year." : e.top10 ? " Top 10% most-cited for its field and year." : ""}${e.fwci != null ? ` FWCI ${e.fwci}.` : ""}` + (d ? ` Citations per year: ${d.years.map((x) => x.join(": ")).join(", ")}. Journals citing it most: ${d.sources.slice(0, 8).map((s) => `${s.n} ×${s.cnt}${s.if != null ? ` (IF ${s.if})` : s.c2 != null ? ` (2-yr citedness ${s.c2})` : ""}`).join("; ")}. Research topics of the citing papers: ${d.topics.slice(0, 8).map((x) => `${x.t} ×${x.cnt}`).join("; ")}. Fields: ${d.fields.slice(0, 5).map((x) => `${x[0]} ×${x[1]}`).join(", ")}. Countries: ${d.countries.slice(0, 8).map((x) => `${x[0]} ×${x[1]}`).join(", ")}. This paper's key terms found in citing papers: ${d.mykw.map((x) => `${x[0]} ${x[1]}/${d.listed}`).join(", ")}. New directions taken by citing papers: ${d.newkw.map((x) => x[0]).join(", ")}. ${d.reviews} of ${d.listed} citing papers are reviews; ${d.self} are self-citations. Real citing sentences (from open full texts): ${d.ctx.slice(0, 14).map((c) => `"${c.s.replace(/[\u27e6\u27e7]/g, "")}" [${c.sec || "—"}]`).join(" | ") || "none found"}. Most-cited citing papers: ${d.works.slice(0, 6).map((w) => `${w.t} (${w.y}, cited ${w.c})`).join("; ")}.` : "");
+        const md = `### ${L2("인용 분석", "Citation analysis")} · #${p.num}\n**${p.title}**\n\n- ${L2(`OpenAlex 기준 ${fmtN(e.c)}회 인용`, `Cited ${fmtN(e.c)} times (OpenAlex)`)}${e.top1 ? L2(" · 상위 1%", " · top 1%") : e.top10 ? L2(" · 상위 10%", " · top 10%") : ""}\n${d ? `- ${L2("많이 인용한 저널", "Top citing journals")}: ${d.sources.slice(0, 5).map((s) => `${s.n} (${s.cnt})`).join(", ")}\n- ${L2("주요 주제", "Main topics")}: ${d.topics.slice(0, 4).map((x) => x.t).join(", ")}\n- ${L2("주요 국가", "Main countries")}: ${d.countries.slice(0, 5).map((x) => flagOf(x[0]) + " " + countryName(x[0])).join(", ")}\n` : ""}\n[${L2("인용 분석 열기 →", "Open the citation analysis →")}](#/publication?cite=${p.num})`;
+        return { kind, label: `#${p.num} ${L2("인용 분석", "citations")}`, href: `#/publication?cite=${p.num}`, q: L2(`논문 #${p.num} "${p.title}"은 주로 어떤 내용으로, 어떤 분야·저널에서 인용되나요? 인용 데이터를 근거로 정리해줘`, `How and where is paper #${p.num} "${p.title}" cited? Summarize from the citation data`), ctx, md }; }
       case "research": { const tp = RES.ko_topics[+id]; if (!tp) return null; const tx = topicText(tp);
         return { kind, label: LANG === "en" ? tp.title_en : tp.title_ko, href: `#/research#topic-${+id + 1}`, q: L2(`"${tp.title_ko}" 연구에 대해 설명해줘`, `Explain the research topic "${tp.title_en}"`), ctx: `[Research topic ${+id + 1}] ${tp.title_ko} / ${tp.title_en}: ${tp.desc.map(txt).join(" ")} Directions: ${tp.bullets.map(txt).join("; ")}. Papers: ${tp.papers.map((p) => p.journal + (p.cover ? " (cover)" : "") + (p.url ? " " + p.url : "")).join("; ")}`,
           md: `### ${LANG === "en" ? tp.title_en || tp.title_ko : `${tp.title_ko}\n*${tp.title_en}*`}\n\n${tx.desc.map(txt).join("\n\n")}\n\n${tx.bullets.length ? tx.bullets.map((b) => `- ${txt(b)}`).join("\n") + "\n" : ""}${tp.papers.length ? `\n${L2("대표 논문", "Representative papers")}:\n${tp.papers.slice(0, 8).map((p) => `- ${p.url ? link(p.url, p.journal) : p.journal}${p.cover ? " ★cover" : ""}`).join("\n")}\n` : ""}` }; }
@@ -1437,6 +1845,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     return [
       `Lab: ${(O.brand || {}).full || "NEEL Laboratory"} (Nanomaterials for Energy & Environment Laboratory), ${C.affiliation_en || ""}. PI: ${profName()}, ${PROF.title || ""}. Email: ${C.email || ""}. Address: ${C.address_en || ""}. Website source: ${C.google_site || ""}.`,
       `Numbers: ${stats.pubs} peer-reviewed papers (latest #${PUBS[0] ? PUBS[0].num : ""}: "${PUBS[0] ? PUBS[0].title : ""}", ${PUBS[0] ? PUBS[0].journal + " " + PUBS[0].year : ""}), ${stats.covers} journal covers, ${stats.patsReg} registered + ${stats.patsApp} pending patents, ${stats.pres} presentations, ${stats.awards} awards/scholarships, ${stats.members} current members and ${stats.alumni} alumni, ${RES.ko_topics.length} research topics, ${PROJ.length} projects.`,
+      CITES && CITES.total ? `Citations (OpenAlex, ${(CITES.updated || "").slice(0, 10)}): ${CITES.total} in total, h-index ${CITES.h}, i10-index ${CITES.i10}; ${CITES.citing_unique} citing papers from ${CITES.n_countries} countries. Most-cited papers: ${PUBS.filter((p) => citeOf(p)).sort((a, b) => citeOf(b).c - citeOf(a).c).slice(0, 5).map((p) => `#${p.num} "${p.title}" (${p.journal} ${p.year}) ×${citeOf(p).c}`).join("; ")}.` : "",
       `Cover articles (journal covers, most recent first): ${PUBS.filter((p) => p.cover).slice(0, 6).map((p) => `#${p.num} "${p.title}" (${p.journal}, ${p.year}${p.doi ? ", " + p.doi : ""})`).join("; ")}.`,
       `Research topics: ${RES.ko_topics.map((tp, i) => `${i + 1}. ${tp.title_ko} (${tp.title_en})`).join("; ")}.`,
       `Current members: ${currentGroups.map((g) => g.title + ": " + g.members.map((m) => m.name_en + (m.name_ko ? "(" + m.name_ko + ")" : "")).join(", ")).join(" | ")}.`,
@@ -1589,6 +1998,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     ["contact", "address_ko", "Address (KO)"], ["contact", "address_en", "Address (EN)"],
     ["brand", "name", "Brand name"], ["brand", "org", "Organization"],
     ["professor", "title_ko", "교수 직함 (KO)"], ["professor", "affiliation_ko", "교수 소속 (KO)"], ["professor", "bio_ko", "교수 소개 (KO · 빈 줄로 문단 구분)", "ta"],
+    ["scholar", "profile", "Google Scholar 프로필 주소 (https://scholar.google.com/citations?user=… · 논문 인용 지표 옆 링크)"],
     ["ai", "endpoint", "AI proxy URL (shared with all visitors · deploy/ai-worker)"], ["ai", "model", "Model for a personal API key in ⚙︎ (claude-opus-5-5 / claude-sonnet-5-5 / claude-haiku-4-5)"],
   ];
   function openEditor() {
@@ -1636,9 +2046,9 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     document.addEventListener("mousemove", (e) => { const el = e.target.closest && e.target.closest(".lg, .card, .rc, .stat-card"); if (!el) return; const r = el.getBoundingClientRect(); el.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100) + "%"); el.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100) + "%"); });
     let pTick = false;
     window.addEventListener("scroll", () => { if (pTick) return; pTick = true; requestAnimationFrame(() => { const y = window.scrollY; $$(".page-hero .blob, .home-hero .blob").forEach((b, i) => { b.style.transform = `translate3d(0, ${y * (((i % 3) + 1) * 0.05)}px, 0)`; }); pTick = false; }); }, { passive: true });
-    bindLightbox(); bindChat(); bindProfile();
+    bindLightbox(); bindChat(); bindProfile(); bindCite();
     buildNav(); buildFooter(); buildChat(); buildTabbar();
-    window.addEventListener("hashchange", () => { closeProfile(); const { slug } = parseHash(); if (slug !== currentSlug) render(); else { scrollToHashAnchor(); setActiveNav(slug); } });
+    window.addEventListener("hashchange", () => { closeProfile(); closeCite(); const { slug } = parseHash(); if (slug !== currentSlug) render(); else { scrollToHashAnchor(); setActiveNav(slug); const m = location.hash.match(/[?&]cite=(\d+)/); if (m) openCite(m[1]); } });
     render();
     if (!LANG) { $("#lang-modal").classList.remove("hide"); $$(".lang-choice").forEach((b) => b.onclick = () => setLang(b.dataset.lang)); }
     else $("#lang-modal").style.display = "none";

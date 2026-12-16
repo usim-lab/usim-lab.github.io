@@ -3,6 +3,7 @@
 #   그 뒤 main 의 최신 커밋이 배포 완료 상태가 아니면 배포 전용 실행을 띄웁니다 (앞선 배포가 실패했을 때도 복구됩니다).
 # - main 에 직접 올리면(push): 동기화 없이 바로 배포합니다.
 # - 매주 일요일 새벽(03:30 KST): 사진까지 전부 다시 받아 "같은 자리에서 교체된 사진"도 반영합니다.
+# - 논문 인용 수·인용 분석은 하루 한 번 갱신합니다 (sync/citations.py, 무료 API · 선택: OPENALEX_API_KEY 시크릿).
 # - Actions 탭 → "Sync & Deploy" → Run workflow 로 즉시 동기화 + 배포할 수 있습니다 (full 체크 시 사진 전체 갱신).
 name: Sync & Deploy
 
@@ -52,12 +53,21 @@ jobs:
           I18N_TOKEN: ${{ secrets.I18N_TOKEN }}
         run: python3 sync/i18n.py --auto "${{ vars.AI_ENDPOINT }}/translate"
       - run: python3 sync/i18n.py --build
+      - name: Citations & missing DOIs (OpenAlex · Crossref · Semantic Scholar · Europe PMC)
+        # 논문별 인용 수·인용 분석(data/citations.js, data/cites/)을 하루 한 번 새로 받고, DOI 가 없는 새 논문은 매번 찾아 채웁니다.
+        # 무료 API 한도에 걸리거나 오류가 나도 기존 인용 데이터를 그대로 두고 동기화는 계속합니다.
+        continue-on-error: true
+        timeout-minutes: 50
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+        run: python3 sync/citations.py --max-age 20
       - name: Commit changes
         # GitHub 쪽 일시 오류로 push 가 거부되면 기다렸다가 다시 시도합니다. 끝내 안 되면 실패로 끝납니다.
         run: |
           git config user.name "neel-sync-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data assets/img
+          git add -A data assets/img sync/doi_map.json sync/cite_cache
           if git diff --cached --quiet; then
             echo "no changes"
             exit 0

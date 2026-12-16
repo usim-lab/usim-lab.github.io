@@ -903,6 +903,14 @@ def parse_members(lines):
     return groups
 
 
+try:  # DOIs found by sync/citations.py for papers that have none on the Google Site
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import doimap
+    DOI_MAP = doimap.load()
+except Exception:  # pragma: no cover - never let this break the sync
+    doimap, DOI_MAP = None, {}
+
+
 def parse_publications(lines, cover_dois):
     items, groups = [], []
     header = ""
@@ -982,6 +990,12 @@ def parse_publications(lines, cover_dois):
             dm = re.search(r"(10\.\d{4,9}/[^\s,)]+)", all_text)
             if dm:
                 it["doi"] = "https://doi.org/" + dm.group(1)
+        if not it["doi"] and it["title"]:
+            # 구글 사이트에 DOI 가 없는 논문: sync/citations.py 가 확인해 둔 DOI (sync/doi_map.json) 로 채움
+            e = DOI_MAP.get(doimap.tkey(it["title"])) if doimap else None
+            if e and e.get("doi"):
+                it["doi"] = "https://doi.org/" + e["doi"]
+                it["doi_auto"] = True
         it["pdf"] = next((u for u in urls if "drive.google.com" in u), "")
         it["links"] = [u for u in urls if u != it["doi"] and u != it["pdf"]]
         im = re.search(r"\((?:FWCI[^;]*;\s*)?Impact Factor[^)]*\)", all_text)

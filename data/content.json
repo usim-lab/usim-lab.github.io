@@ -10328,7 +10328,7 @@
        "blocks": [
         {
          "t": "p",
-         "html": "<b>2026 (28 In preparation, 30 Submitted, 164-141 Accepted)</b>"
+         "html": "<b>2026 (28 In preparation, 30 Submitted, 166-141 Accepted)</b>"
         }
        ]
       }
@@ -44170,11 +44170,11 @@
   }
  ],
  "publications": {
-  "header": "2026 (28 In preparation, 30 Submitted, 164-141 Accepted)",
+  "header": "2026 (28 In preparation, 30 Submitted, 166-141 Accepted)",
   "groups": [
    {
     "year": 2026,
-    "label": "2026 (28 In preparation, 30 Submitted, 164-141 Accepted)"
+    "label": "2026 (28 In preparation, 30 Submitted, 166-141 Accepted)"
    },
    {
     "year": 2025,
@@ -44247,7 +44247,8 @@
     "journal_text": "Advanced Functional Materials, 2026, Accepted",
     "journal": "Advanced Functional Materials",
     "year": 2026,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/adfm.80291",
+    "doi_auto": true,
     "pdf": "",
     "links": [],
     "impact": "Impact Factor 19.9, JCR 4.7% in PHYSICS, APPLIED 9/191",
@@ -44323,7 +44324,8 @@
     "journal_text": "Chemical Engineering Journal, 2026, Accepted",
     "journal": "Chemical Engineering Journal",
     "year": 2026,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.cej.2026.182663",
+    "doi_auto": true,
     "pdf": "",
     "links": [],
     "impact": "Impact Factor 12.5, JCR 4.5% in ENGINEERING, ENVIRONMENTAL 4/88",
@@ -45101,7 +45103,8 @@
     "journal_text": "Journal of Energy Storage 2025, 124, 116745",
     "journal": "Journal of Energy Storage 2025",
     "year": 2025,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.est.2025.116745",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1RrU3gnBlZJQE5ZXxAwKt8f38EkEGfFzm/view?usp=drive_link",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S2352152X25014586"
@@ -45127,7 +45130,8 @@
     "journal_text": "Korean Journal of Chemical Engineering 2025, 42, 2439-2453. (Impact Factor 3.2)",
     "journal": "Korean Journal of Chemical Engineering 2025",
     "year": 2025,
-    "doi": "",
+    "doi": "https://doi.org/10.1007/s11814-025-00507-z",
+    "doi_auto": true,
     "pdf": "",
     "links": [
      "https://link.springer.com/article/10.1007/s11814-025-00507-z"
@@ -45157,7 +45161,8 @@
     "journal_text": "Journal of Industrial and Engineering Chemistry 2025, 152, 443-448",
     "journal": "Journal of Industrial and Engineering Chemistry 2025",
     "year": 2025,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jiec.2025.05.013",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1y0UGcEOGUiCVyAHlAWkRpuAi9wZkEnC1/view?usp=drive_link",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S1226086X25003247"
@@ -45185,7 +45190,8 @@
     "journal_text": "Next Materials 9 (2025) 100930.",
     "journal": "Next Materials 9 (2025) 100930.",
     "year": 2025,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.nxmate.2025.100930",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1YTRnQ4fqTfXOQJZgaD-QXDYBj-m_-JDI/view?usp=drive_link",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S2949822825004484"
@@ -45280,7 +45286,8 @@
     "journal_text": "Current Photovoltaic Research, 2025, 13(2), 106-118.",
     "journal": "Current Photovoltaic Research",
     "year": 2025,
-    "doi": "",
+    "doi": "https://doi.org/10.21218/cpr.2025.13.2.106",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1Mw9S92gBp2vB2bljDYVnnwwdHsXqQbdq/view?usp=drive_link",
     "links": [
      "https://journal.kpvs.or.kr/articles/article/vRNy/"
@@ -45426,7 +45433,8 @@
     "journal_text": "Small, 2024, 20, 2406539.",
     "journal": "Small",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/smll.202406539",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1BDeFZQwRoEEafaxhByI4H_numoSiQcL2/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/smll.202406539"
@@ -45579,7 +45587,8 @@
     "journal_text": "Solar RRL, 2024, 2400386.",
     "journal": "Solar RRL",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/solr.202400386",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/136KrJ4pLWufWGXfyHZ0Uy0xPckHTNdeF/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/solr.202400386"
@@ -45670,7 +45679,8 @@
     "journal_text": "Journal of Energy Chemistry, 2024, 99, 475-483.",
     "journal": "Journal of Energy Chemistry",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jechem.2024.07.057",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/12wPS7zuPIPU9C0nwZ0rAjrictmmkABXa/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S2095495624005308",
@@ -45740,7 +45750,8 @@
     "journal_text": "Carbon Letters, 2024,  35, 365-371.",
     "journal": "Carbon Letters",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1007/s42823-024-00817-y",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/15Vq4eSEtbC9JXLa6VF7q6JP7lw71_PTL/view?usp=sharing",
     "links": [
      "https://link.springer.com/article/10.1007/s42823-024-00817-y"
@@ -45812,7 +45823,8 @@
     "journal_text": "Colloids and Surfaces A: Physicochemical and Engineering Aspects 2024, 695, 134191.",
     "journal": "Colloids and Surfaces A: Physicochemical and Engineering Aspects 2024",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.colsurfa.2024.134191",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1oZoDQD8_y3VhGVYDO3AlcmBZhST835g7/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0927775724010525"
@@ -45842,7 +45854,8 @@
     "journal_text": "Energy 2024, 298, 131329.",
     "journal": "Energy 2024",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.energy.2024.131329",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1jlikb93LpHv79XqWFfxU45kpA8gRlejc/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0360544224011022"
@@ -45965,7 +45978,8 @@
     "journal_text": "Journal of Colloid And Interface Science 2024, 663, 566-576.",
     "journal": "Journal of Colloid And Interface Science 2024",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jcis.2024.02.042",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1fIP4dSsdRSexVr3DgVOSyZCl02Hk8Yfh/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0021979724002807",
@@ -46067,7 +46081,8 @@
     "journal_text": "Chemosphere 2024, 352, 141233.",
     "journal": "Chemosphere 2024",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.chemosphere.2024.141233",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1d3J0jFwAth3CGfaYyldDJFnUnIZCFfFl/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0045653524001267",
@@ -46099,7 +46114,8 @@
     "journal_text": "Journal of the Korean Ceramic Society 2024, Volume 61, pages 445–457",
     "journal": "Journal of the Korean Ceramic Society 2024",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1007/s43207-024-00367-z",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1HGQGswOs-Q5xziKweHZVKI4Ak-wWrQ5X/view?usp=sharing",
     "links": [
      "https://link.springer.com/article/10.1007/s43207-024-00367-z",
@@ -46131,7 +46147,8 @@
     "journal_text": "International Journal of Hydrogen Energy 2024, 54, 1552-1562.",
     "journal": "International Journal of Hydrogen Energy 2024",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.ijhydene.2023.11.307",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1Sf3HQy223TRugfL1WqrZIngRDq_ofsBM/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0360319923061463",
@@ -46165,7 +46182,8 @@
     "journal_text": "Journal of Electroanalytical Chemistry 2024, 952, 117947.",
     "journal": "Journal of Electroanalytical Chemistry 2024",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jelechem.2023.117947",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1x0Nq8UdKpmRt81MWDOn8gvVv0ox_lwW8/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S157266572300807X",
@@ -46201,7 +46219,8 @@
     "journal_text": "Materials Letters 2024, 356, 135593.",
     "journal": "Materials Letters 2024",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.matlet.2023.135593",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1hMkkXcQKx-4RNU2QwBqCMhh0kZ9lv0II/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0167577X23017780",
@@ -46237,7 +46256,8 @@
     "journal_text": "Energy Materials, 2024, 4:400003.",
     "journal": "Energy Materials",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.20517/energymater.2023.66",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1J_hY5B2VZ0f-LKMeNonDC03nW_nt3v-C/view?usp=sharing",
     "links": [
      "https://www.oaepublish.com/articles/energymater.2023.66"
@@ -46265,7 +46285,8 @@
     "journal_text": "Journal of Energy Storage 2023, 3, 109041. (Impact factor 9.4, JCR 16.1% in Energy&fuels 19/115)",
     "journal": "Journal of Energy Storage 2023",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.est.2023.109041",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1ll5PEIh2LVrTJ0MU3hEOzii5jvB-EcVN/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S2352152X23024398"
@@ -46400,7 +46421,8 @@
     "journal_text": "ACS Applied Materials & Interfaces 2023, 15, 45, 52342–52357. (Impact factor 9.5, JCR 12.74% in materials science, multidisciplinary 54/420)",
     "journal": "ACS Applied Materials & Interfaces 2023",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1021/acsami.3c07947",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1M_Bsn668XHLa6kNSith1RXkYFQvdgiK7/view?usp=sharing",
     "links": [
      "https://pubs.acs.org/doi/10.1021/acsami.3c07947",
@@ -46438,7 +46460,8 @@
     "journal_text": "Journal of Energy Chemistry 2024, 88, 71-81. (FWCI - 3.64; Impact factor 13.1, JCR 2.1% in Chemistry, Applied 2/72)",
     "journal": "Journal of Energy Chemistry 2024",
     "year": 2024,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jechem.2023.09.007",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1HUejtZ3CHarnn-FwFWWuR9B3GLLJhA3E/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S2095495623005120"
@@ -46468,7 +46491,8 @@
     "journal_text": "Advanced Energy Materials 2023, 13, 2301918. (Impact factor 27.8, JCR 2.62% in Chemistry, Physical 5/172)",
     "journal": "Advanced Energy Materials 2023",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/aenm.202301918",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1Ur18BH_wHE3jua25FytCWbB4cScxg0gY/view?usp=sharing",
     "links": [
      "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202301918",
@@ -46505,7 +46529,8 @@
     "journal_text": "Materials Chemistry Frontiers 2023, 7, 5843-5857. (Impact factor 7.00, JCR 22.7% in Materials Science, Multidisciplinary 78/372)",
     "journal": "Materials Chemistry Frontiers 2023",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/d3qm00291h",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1XIkIZWibQbKXpyH-Z_2forK3poi413lM/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2023/qm/d3qm00291h"
@@ -46535,7 +46560,8 @@
     "journal_text": "Journal of Colloid And Interface Science 2023, 650, 1406. (FWCI - 1.10; Impact factor 9.965, JCR 14.08% in Chemistry, Physical Category 25/174)",
     "journal": "Journal of Colloid And Interface Science 2023",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jcis.2023.06.184",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1rm5ivd9y-Xornxl2-I_0gkVUKki7JgWu/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0021979723012109",
@@ -46617,7 +46643,8 @@
     "journal_text": "Carbon Neutralization, 2023, 2: 510–524.",
     "journal": "Carbon Neutralization",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/cnl2.78",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1ULopk1RwGAuZwKvF8oFovFieAGRjLGIK/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/full/10.1002/cnl2.78",
@@ -46653,7 +46680,8 @@
     "journal_text": "ChemNanoMat, 2023, 9, e202300092. (Impact factor 3.820, JCR 45.53% in Chemistry, Multidisciplinary Category 82/179).",
     "journal": "ChemNanoMat",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/cnma.202300092",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/13QxgL0qD0rs2diiRvTQFzfA7A_C_pD4h/view?usp=sharing",
     "links": [
      "https://aces.onlinelibrary.wiley.com/doi/abs/10.1002/cnma.202300092",
@@ -46694,7 +46722,8 @@
     "journal_text": "Journal of Power Sources 2023, 580, 233291. (Impact factor 9.794, JCR 10.71% in Electrochemistry Category 5/42).",
     "journal": "Journal of Power Sources 2023",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jpowsour.2023.233291",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1OOWswQuuHwe9AB4WsOzPCR-X84a3d9d9/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0378775323006675",
@@ -46768,7 +46797,8 @@
     "journal_text": "Electrochimica Acta 2023, 453, 142363 (Impact factor 7.336, JCR 16.7% in Electrochemistry Category 7/42)",
     "journal": "Electrochimica Acta 2023",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.electacta.2023.142363",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1pfUkpVeJ6pQJ0xlJJvsUqrjA2Abw_FsU/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0013468623005418",
@@ -46809,7 +46839,8 @@
     "journal_text": "Current Opinion in Electrochemistry 2023, 7, 101293 (Impact factor 8.5, JCR 15% in Electrochemistry Category 5/30)",
     "journal": "Current Opinion in Electrochemistry 2023",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.coelec.2023.101293",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1pL3TAVsP-V2xcC5nB6kcNbieBDSo2pzC/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S2451910323000868",
@@ -46850,7 +46881,8 @@
     "journal_text": "Chemical Engineering Journal 2023,  463, 142314 (Impact factor 16.7, JCR 3.7% in Engineering, Environmental Category 2/54)",
     "journal": "Chemical Engineering Journal 2023",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.cej.2023.142314",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1gIiPmsZDJna4D3GHwL2BcParP3omPSB6/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S1385894723010458",
@@ -46888,7 +46920,8 @@
     "journal_text": "Renewable and Sustainable Energy Reviews, 2023, 177, 113227. (Impact Factor 16.8, JCR 1.06% in Green & Sustainable Science & Technology Category 1/47)",
     "journal": "Renewable and Sustainable Energy Reviews",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.rser.2023.113227",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1founuy-VZ9jDSQzaz8AoNRcLvSJYaKHu/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S1364032123000837",
@@ -46924,7 +46957,8 @@
     "journal_text": "Applied Catalysis B: Environmental, 2023, 328, 122485. (Impact Factor 22.1, JCR 0.93% in Engineering, Environmental Category 1/54)",
     "journal": "Applied Catalysis B: Environmental",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.apcatb.2023.122485",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1sc7mWoEiDf4XF-9wK0pU6Rg7Nmjjx6El/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0926337323001285",
@@ -46968,7 +47002,8 @@
     "journal_text": "Frontiers in Chemistry, 2023, 11:1122150. (Impact Factor 5.545, JCR 32.68% in Chemistry, Multidisciplinary Category 59/179)",
     "journal": "Frontiers in Chemistry",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.3389/fchem.2023.1122150",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1yz6O4fFiTshzEJqVRlMNnFyZcCW13erz/view?usp=sharing",
     "links": [
      "https://www.frontiersin.org/articles/10.3389/fchem.2023.1122150/full",
@@ -47033,7 +47068,8 @@
     "journal_text": "Powder Technology, 2023, 415, 118198, (Impact Factor 5.64, JCR 22.03% in Engineering, Chemical Category 32/143)",
     "journal": "Powder Technology",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.powtec.2022.118198",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1QpR7q1Vyf6KDPYIdWig0N2GdPKRZGdRy/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0032591022010798"
@@ -47061,7 +47097,8 @@
     "journal_text": "Journal of Colloid And Interface Science, 2023, 633, 53-59,  (Impact factor 9.965, JCR 14.08% in Chemistry, Physical Category 25/174)",
     "journal": "Journal of Colloid And Interface Science",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jcis.2022.11.052",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1nqUbbx7xMp8VFl45O2TylqR8QsDicpFa/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0021979722020045"
@@ -47119,7 +47156,8 @@
     "journal_text": "Advanced Materials Technologies, 2022, 2200882. (Impact Factor 8.856, JCR 17.97% in Materials Science, Multidisciplinary Category 62/345)",
     "journal": "Advanced Materials Technologies",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/admt.202200882",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1nnOoe3P6KKllfMVle7Ar8X5gNSZzwR0U/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/admt.202200882"
@@ -47215,7 +47253,8 @@
     "journal_text": "Advanced Materials Technologies, 2023, 2200572. (Impact Factor 8.856, JCR 17.97% in Materials Science, Multidisciplinary Category 62/345)",
     "journal": "Advanced Materials Technologies",
     "year": 2023,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/admt.202200572",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1jp5IMc0s0Y9Q2x2ax6WvSMeV4TQHyXM5/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/admt.202200572",
@@ -47253,7 +47292,8 @@
     "journal_text": "Chemical Engineering Journal 2022, 450(1), 137789, (Impact factor 16.7, JCR 3.7% in Engineering, Environmental Category 2/54)",
     "journal": "Chemical Engineering Journal 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.cej.2022.137789",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1KVzRLlYoBfDiAU5fBBhC03fcji_JCv4Y/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S1385894722032764",
@@ -47292,7 +47332,8 @@
     "journal_text": "ACS Applied Materials & Interfaces 2022, 14, 31889-31899, (Impact factor 10.383, JCR 14.2% in Materials Science, Multidisciplinary Category 49/345)",
     "journal": "ACS Applied Materials & Interfaces 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1021/acsami.2c05653",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1ik4XwzX9-vjYNH_nrbzJ7mf1e3N7aqYG/view?usp=sharing",
     "links": [
      "https://pubs.acs.org/doi/10.1021/acsami.2c05653?cookieSet=1",
@@ -47329,7 +47370,8 @@
     "journal_text": "Journal of Materials Chemistry A 2022, 10, 14655-14673, (Impact Factor 14.511, JCR 7.5% in Materials Science, Multidisciplinary Category 26/345)",
     "journal": "Journal of Materials Chemistry A 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/d2ta02584a",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1FHOkuTnzCfcUCMjEqrFAGs_ExWB12uQT/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2022/ta/d2ta02584a/unauth",
@@ -47366,7 +47408,8 @@
     "journal_text": "ACS Catalysis  2022, 12, 12, 7317–7325, (Impact factor 13.7, JCR 11.04% in Chemistry, Physical Category 18/163)",
     "journal": "ACS Catalysis  2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1021/acscatal.2c01618",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/146A6kM_rk8IP8vYGA59dEj8L5DRpbesm/view?usp=sharing",
     "links": [
      "https://pubs.acs.org/doi/10.1021/acscatal.2c01618"
@@ -47397,7 +47440,8 @@
     "journal_text": "Materials Advances 2022, 3, 4813-4823.",
     "journal": "Materials Advances 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/d1ma01220g",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1wmDKryGUQrMi_pRzMpqvEFC6w7HmieKa/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2022/ma/d1ma01220g",
@@ -47436,7 +47480,8 @@
     "journal_text": "Carbon Energy 2022, 4, 491-505, (FWCI - 6.17; Impact factor 21.556, JCR 4.05% in Materials Science, Multidisciplinary Category 14/345)",
     "journal": "Carbon Energy 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/cey2.207",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1eV8K9y-TsxXdhrkK4QqwIInwOtfjM5vo/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/full/10.1002/cey2.207",
@@ -47476,7 +47521,8 @@
     "journal_text": "Chemical Engineering Journal 2022, 438, 135503,  (Impact factor 16.7, JCR 3.7% in Engineering, Environmental Category 2/54)",
     "journal": "Chemical Engineering Journal 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.cej.2022.135503",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1A3jQmezCANLjqiErnaQ63cFu9YaImsZ0/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S1385894722010051",
@@ -47514,7 +47560,8 @@
     "journal_text": "Materials Letters 2022, 314, 131808, Published 1 May 2022 (Impact factor 3.574, JCR 35.4% in Physics, Applied Category 57/161)",
     "journal": "Materials Letters 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.matlet.2022.131808",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/17foJTmVkoimgBBi-3pTA8GTw-1mlgIkm/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0167577X22001616",
@@ -47580,7 +47627,8 @@
     "journal_text": "International Journal of Energy Research 2022, 46, 4119-4129,  (Impact factor 5.164, JCR 2.44% in Nuclear science & Technology 1/34)",
     "journal": "International Journal of Energy Research 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/er.7414",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1p_iwlFzBeO3_8bcNL89EoPZna7kd5cTg/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/action/doSearch?ContribAuthorRaw=Lim%2C+Jaehyoung",
@@ -47615,7 +47663,8 @@
     "journal_text": "ACS Sustainable Chemistry & Engineering 2022, 10, 1182-1194, (Impact factor 9.224, JCR 9.15% in Engineering, Chemical Category 13/142)",
     "journal": "ACS Sustainable Chemistry & Engineering 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1021/acssuschemeng.1c06514",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1RhdOknC17Dt5WeOSFwB7B60hpJmL3iaR/view?usp=sharing",
     "links": [
      "https://pubs.acs.org/doi/abs/10.1021/acssuschemeng.1c06514",
@@ -47647,7 +47696,8 @@
     "journal_text": "Journal of the Korean Ceramic Society 2022, 59, 338-349, (Impact factor 2.506, JCR 31.03% in Materials Science, Ceramics Category 9/29) 2021/10/01",
     "journal": "Journal of the Korean Ceramic Society 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1007/s43207-021-00177-7",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1_AuUGZGkxkUz9G7GB2qPhN5tBxMT3WOo/view?usp=sharing",
     "links": [
      "https://link.springer.com/article/10.1007%2Fs43207-021-00177-7"
@@ -47676,7 +47726,8 @@
     "journal_text": "Chemical Engineering Journal 2022, 428, 132086,  (Impact factor 16.7, JCR 3.7% in Engineering, Environmental Category 2/54), 2022-01-15",
     "journal": "Chemical Engineering Journal 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.cej.2021.132086",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1buzdPs3puIo6toAFfjvzOw5iXotgYGYZ/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S1385894721036652",
@@ -47744,7 +47795,8 @@
     "journal_text": "Materials Chemistry and Physics 2022, 279, 125613, (Impact Factor 4.778, JCR 36.23% in Materials  Science, Multidisciplinary Category 125/345)",
     "journal": "Materials Chemistry and Physics 2022",
     "year": 2022,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.matchemphys.2021.125613",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1Wl5zG7s5dz0pa2_mmGKvCp4pPYkwHmaK/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S0254058421013961"
@@ -47772,7 +47824,8 @@
     "journal_text": "Vaccines 2021, 9 (12), 1507 (Impact Factor 4.961, JCR 47.8% in Immunology Category 77/161) 2021-12-20",
     "journal": "Vaccines 2021",
     "year": 2021,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/vaccines9121507",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1hpLiB9BkYkiPJHpdXtR20Y2ZwD9cq8Uu/view?usp=sharing",
     "links": [
      "https://www.mdpi.com/2076-393X/9/12/1507",
@@ -47805,7 +47858,8 @@
     "journal_text": "Environmental Science: Nano 2021, 8 (11), 3110-3121 (Impact factor  9.478, JCR 10.39% in Environmental Sciences 29/279)",
     "journal": "Environmental Science: Nano 2021",
     "year": 2021,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/d1en00529d",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1yddds6fhywEpxw_ELWK26HGYS6TVjLHF/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2021/en/d1en00529d/unauth",
@@ -47837,7 +47891,8 @@
     "journal_text": "Journal of the Korean Ceramic Society 2021, 58 (6), 679-687 (Impact factor 2.506, JCR 31.03% in Materials Science, Ceramics Category 9/29) 2021/10/01",
     "journal": "Journal of the Korean Ceramic Society 2021",
     "year": 2021,
-    "doi": "",
+    "doi": "https://doi.org/10.1007/s43207-021-00142-4",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1nSo6kRZvxryTEvZRxJGQNu-FSfwdeGoD/view?usp=sharing",
     "links": [
      "https://link.springer.com/article/10.1007/s43207-021-00142-4?wt_mc=Internal.Event.1.SEM.ArticleAuthorOnlineFirst&amp;utm_source=ArticleAuthorOnlineFirst&amp;utm_medium=email&amp;utm_content=AA_en_06082018&amp;ArticleAuthorOnlineFirst_20211002"
@@ -47866,7 +47921,8 @@
     "journal_text": "Small 2021, 17 (47), 2103613 (1-16) (Impact factor 15.153, JCR 7.24% in Materials Science, Multidisciplinary Category 25/345)",
     "journal": "Small 2021",
     "year": 2021,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/smll.202103613",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1Gfjyj9hzSi-5WxIVnjfwFdJPb8r8HSku/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/10.1002/smll.202103613",
@@ -47901,7 +47957,8 @@
     "journal_text": "Nanoscale 2021,13, 14426-14434 (Impact factor 8.307, JCR 14.28% in Physics, Applied Category 23/161), 2021-08-12",
     "journal": "Nanoscale 2021",
     "year": 2021,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/d1nr03999g",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1gd552AzreRPmphzqbmyodthE0g4ibEcU/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2021/nr/d1nr03999g"
@@ -47931,7 +47988,8 @@
     "journal_text": "Applied Physics Letters 2021, 118, 194101 (Impact Factor 3.971, JCR 23.03% in Physics, Applied 41/178)",
     "journal": "Applied Physics Letters 2021",
     "year": 2021,
-    "doi": "",
+    "doi": "https://doi.org/10.1063/5.0049160",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/13E4AoVCW07zzmmNayKDIDQ4wPlRmudzr/view?usp=sharing",
     "links": [
      "https://aip.scitation.org/doi/10.1063/5.0049160"
@@ -47959,7 +48017,8 @@
     "journal_text": "Ceramics International 2021, 47 (3), 3972-3977 (Impact Factor 5.532, JCR 8.62% in Materials Science, Ceramics Category 3/29), 2021-02-01",
     "journal": "Ceramics International 2021",
     "year": 2021,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.ceramint.2020.09.261",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1_fxRVuk5z-bPY_6fb_PBE_cZjcU9xK7g/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S0272884220329801"
@@ -47987,7 +48046,8 @@
     "journal_text": "Journal of the Electrochemical Society 2020, 167 164503, (Impact Factor 4.386, JCR 31.57% in Materials Science, Coatings & Films 6/19)",
     "journal": "Journal of the Electrochemical Society 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.1149/1945-7111/abc593",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1YwXy8JhOPMXjSZW_ptGcNY--lxGA2HjZ/view?usp=sharing",
     "links": [
      "https://iopscience.iop.org/article/10.1149/1945-7111/abc593"
@@ -48015,7 +48075,8 @@
     "journal_text": "ACS Applied Materials & Interfaces 2020, 12(40), 44912-44918, (Impact factor 10.383, JCR 14.2% in Materials Science, Multidisciplinary Category 49/345), 2020-09-11",
     "journal": "ACS Applied Materials & Interfaces 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.1021/acsami.0c11086",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/14zY3O6IDvEG6VLokTLhmapqNVjZJ2oyQ/view?usp=sharing",
     "links": [
      "https://pubs.acs.org/doi/10.1021/acsami.0c11086"
@@ -48045,7 +48106,8 @@
     "journal_text": "MRS Bulletin 2020, 45:7, 539-547 (Impact Factor 4.882, JCR 25.46% in Physics, Applied Category 41/161)",
     "journal": "MRS Bulletin 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.1557/mrs.2020.166",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1UX7tqSWNgbvWsyXqeflCnP9hg7Y7DglL/view?usp=sharing",
     "links": [
      "https://www.cambridge.org/core/journals/mrs-bulletin/article/recent-advances-in-rational-design-of-efficient-electrocatalyst-for-full-water-splitting-across-all-ph-conditions/A6FBE5DAA38FE4E5897B3D7E32DCE5FE"
@@ -48073,7 +48135,8 @@
     "journal_text": "Journal of Alloys and Compounds  2020, 846, 156389  (Impact Factor 6.371, JCR 6.32% in Metallurgy & Metallurgical Engineering Category 5/79), 2020-12-15",
     "journal": "Journal of Alloys and Compounds  2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jallcom.2020.156389",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1tXIBhaasYddpignRC3Ddpm0HAOSD8Vg0/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S0925838820327535"
@@ -48101,7 +48164,8 @@
     "journal_text": "Journal of Catalysis 2020, 389, 328-336 (Impact Factor 8.047, JCR 12.67% in Engineering, Chemical Category 18/142) , 2020-09",
     "journal": "Journal of Catalysis 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.jcat.2020.06.012",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1wnGgTb_eI_7tG5VZ27jl1z9Ji7upYhaJ/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S0021951720302426?via%3Dihub"
@@ -48129,7 +48193,8 @@
     "journal_text": "Applied Sciences 2020, 10(9), 3165-3186 (Impact Factor 2.838, JCR 35.4% in Engineering, Multidisciplinary Category 62/175)",
     "journal": "Applied Sciences 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/app10093165",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1nkG7gocTn5pa3QegCcYvt7yHLaE1Ben1/view?usp=sharing",
     "links": [
      "https://www.mdpi.com/2076-3417/10/9/3165",
@@ -48160,7 +48225,8 @@
     "journal_text": "Polymers 2020, 12(4), 912-923 (Impact Factor 4.967, JCR 17.89% in Polymer Science Category 17/95)",
     "journal": "Polymers 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/polym12040912",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1tOfdzha6QSqp8MQJ9GImOA4BRV4jCsZ6/view?usp=sharing",
     "links": [
      "https://www.mdpi.com/2073-4360/12/4/912"
@@ -48190,7 +48256,8 @@
     "journal_text": "Sensors and Actuators B: Chemical 2020, 308 (1), 127748 (Impact Factor 9.221, JCR 3.94% in Instrument & Instrumentation Category 3/76)",
     "journal": "Sensors and Actuators B: Chemical 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.snb.2020.127748",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/11fzPbi0Q4mB_vu_RpgJJNHHHiiu3NucV/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0925400520300952"
@@ -48218,7 +48285,8 @@
     "journal_text": "Applied Surface Science 2020, 511, 145424-145432 (Impact Factor 7.392, JCR 4.54%, 1st Rank in Materials Science, Coatings & Films Category 1/22)",
     "journal": "Applied Surface Science 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.apsusc.2020.145424",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1WxTEPFzD-UanGjigeTA9Yt1d8-4IIVc_/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S016943322030180X"
@@ -48248,7 +48316,8 @@
     "journal_text": "Materials 2020, 13(1), 210 (Impact Factor 3.748, JCR 30.37% in Physics, Condensed matter 24/79)",
     "journal": "Materials 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/ma13010210",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1JQXYZifiYEMpirfeKdDqYByJtmNTJnCl/view?usp=sharing",
     "links": [
      "https://www.mdpi.com/1996-1944/13/1/210",
@@ -48280,7 +48349,8 @@
     "journal_text": "Materials 2020, 13(1), 114  (Impact Factor 3.748, JCR 30.37% in Physics, Condensed matter 24/79)",
     "journal": "Materials 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/ma13010114",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1GSrKVnCv6M5NTZFJm_h0BPTnn-ttb9qN/view?usp=sharing",
     "links": [
      "https://www.mdpi.com/1996-1944/13/1/114",
@@ -48311,7 +48381,8 @@
     "journal_text": "Applied Surface Science 2020, 507(30), 145157 (Impact Factor 7.392, JCR 4.54%, 1st Rank in Materials Science, Coatings & Films Category 1/22)",
     "journal": "Applied Surface Science 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.apsusc.2019.145157",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1gyLcCZHHWJ6MPbjcVoX4V5FfXDaZ9jvC/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0169433219339741"
@@ -48341,7 +48412,8 @@
     "journal_text": "Materials 2020, 13(1), 12 (Impact Factor 3.748, JCR 30.37% in Physics, Condensed matter Category 24/79)",
     "journal": "Materials 2020",
     "year": 2020,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/ma13010012",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/13ImdQem6GpioKKeANb_xo36ft4Z7-WXv/view?usp=sharing",
     "links": [
      "https://www.mdpi.com/1996-1944/13/1/12",
@@ -48370,7 +48442,8 @@
     "journal_text": "Applied Sciences 2019, 9 (16), 3259-3268 (Impact Factor 2.838, JCR 35.42% in Engineering, Multidisciplinary Category 62/175)",
     "journal": "Applied Sciences 2019",
     "year": 2019,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/app9163259",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1duXAYmoHQx_bydnzhqsYy4Tn5uKrsALG/view?usp=sharing",
     "links": [
      "https://www.mdpi.com/2076-3417/9/16/3259"
@@ -48400,7 +48473,8 @@
     "journal_text": "Applied Surface Science 2019, 494 (15), 916-928 (Impact Factor 7.392, JCR 4.54%, 1st Rank in Materials Science, Coatings & Films Category 1/22)",
     "journal": "Applied Surface Science 2019",
     "year": 2019,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.apsusc.2019.07.162",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1WUOO4uILxn8hCv9Wn1ArP5XyEGtPmt2r/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S0169433219321981"
@@ -48428,7 +48502,8 @@
     "journal_text": "Composites Part B-Engineering 2019, 175 (15), 107071-107077 (Impact Factor 11.322, JCR 2.28% in Engineering, Multidisciplinary Category 4/175)",
     "journal": "Composites Part B-Engineering 2019",
     "year": 2019,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.compositesb.2019.107071",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1Gb3C4oiRzXcEyerrcdpSaoonkq8WIFyd/view?usp=sharing",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S1359836819326022"
@@ -48458,7 +48533,8 @@
     "journal_text": "Sustainable Energy & Fuels 2019, 3, 2435-2446 (Impact Factor 6.813, JCR 28.48% in Chemistry, Physical Category 49/172)",
     "journal": "Sustainable Energy & Fuels 2019",
     "year": 2019,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c9se00265k",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/15Ir8zmn7fWu6pab1OG5NNk6Zb0k4_Z_I/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2019/se/c9se00265k#!divAbstract"
@@ -48486,7 +48562,8 @@
     "journal_text": "Journal of Materials Chemistry A 2019, 7, 10651-10661  (Impact Factor 14.511, JCR 7.5% in Materials Science, Multidisciplinary Category 26/345)",
     "journal": "Journal of Materials Chemistry A 2019",
     "year": 2019,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c9ta02405k",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1bsV53sJdIZ2MXcBaI5ehJ0w91jTPL0xF/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2019/ta/c9ta02405k#!divAbstract",
@@ -48544,7 +48621,8 @@
     "journal_text": "Nano Convergence 2019, 6: 15 (Impact Factor 10.038, JCR 23.03% in Physics, Applied Category 41/178)",
     "journal": "Nano Convergence 2019",
     "year": 2019,
-    "doi": "",
+    "doi": "https://doi.org/10.1186/s40580-019-0182-5",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1PDLLIDZWLjuY-UhDwMTcimTrTP3ASlxO/view?usp=sharing",
     "links": [
      "https://nanoconvergencejournal.springeropen.com/articles/10.1186/s40580-019-0182-5"
@@ -48598,7 +48676,8 @@
     "journal_text": "Journal of the Korean Electrochemical Society 2019, 22 (1), 1-12",
     "journal": "Journal of the Korean Electrochemical Society 2019",
     "year": 2019,
-    "doi": "",
+    "doi": "https://doi.org/10.5229/jkes.2019.22.1.1",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/11hP0XkkK_5vWIV_GJjwVkA_9yggrYTLY/view?usp=sharing",
     "links": [
      "http://koreascience.or.kr/article/JAKO201912262462530.page"
@@ -48626,7 +48705,8 @@
     "journal_text": "Applied Sciences 2019, 9 (1), 16-27 (Impact Factor 2.838, JCR 35.42% in Engineering, Multidisciplinary Category 62/175)",
     "journal": "Applied Sciences 2019",
     "year": 2019,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/app9010016",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1vcVRYsK1kHvaI-f6_c5NwZzVjbH-cGix/view?usp=sharing",
     "links": [
      "https://www.mdpi.com/2076-3417/9/1/16"
@@ -48654,7 +48734,8 @@
     "journal_text": "ChemistrySelect 2018, 3 (43), 12303-12313 (Impact Factor 2.307, JCR 55.8% in Chemistry, Multidisciplinary Category 125/224)",
     "journal": "ChemistrySelect 2018",
     "year": 2018,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/slct.201802709",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1fbiT4MR_eigX79qH09yK0uv48Qon0qvv/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/10.1002/slct.201802709"
@@ -48682,7 +48763,8 @@
     "journal_text": "Applied Sciences 2018, 8 (11), 2046-2057 (Impact Factor 2.838, JCR 35.42% in Engineering, Multidisciplinary Category 62/175)",
     "journal": "Applied Sciences 2018",
     "year": 2018,
-    "doi": "",
+    "doi": "https://doi.org/10.3390/app8112046",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1jMssdpq4U7yP-_kXYdk5eLzWDqFGTjoY/view?usp=sharing",
     "links": [
      "https://www.mdpi.com/2076-3417/8/11/2046/htm"
@@ -48710,7 +48792,8 @@
     "journal_text": "Chemistry A European Journal 2018, 24, 1-11 (Impact Factor 5.020, JCR 35.55% in Chemistry, Multidisciplinary Category 64/180)",
     "journal": "Chemistry A European Journal 2018",
     "year": 2018,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/chem.201803615",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1POJIeln8Cqkp8B5WZMW8DMlJJFcAemco/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/chem.201803615",
@@ -48741,7 +48824,8 @@
     "journal_text": "Nanoscale 2018, 10 (29), 13936-13941 (Impact factor 8.307, JCR 14.28% in Physics, Applied Category 23/161), 2021-08-12",
     "journal": "Nanoscale 2018",
     "year": 2018,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c8nr02262c",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1VzXfkxrgRFg3X7fVsKppJkGf8tlQYMPt/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2018/nr/c8nr02262c#!divAbstract"
@@ -48771,7 +48855,8 @@
     "journal_text": "Bulletin of the Korean Chemical Society 2018, 39 (3), 356-362. (Impact Factor 1.241, JCR 68.75% in Chemistry, Multidisciplinary Category 154/224)",
     "journal": "Bulletin of the Korean Chemical Society 2018",
     "year": 2018,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/bkcs.11394",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1satnplPyVOqcGaVudJdizQulFv_BzmSY/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/bkcs.11394",
@@ -48804,7 +48889,8 @@
     "journal_text": "Small 2017, 13 (17), 1603893 (1-9) (Impact factor 15.153, JCR 7.24% in Materials Science, Multidisciplinary Category 25/345)",
     "journal": "Small 2017",
     "year": 2017,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/smll.201603893",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1z5O_XS-NspwGOmHdakKgcaB5onm87gei/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/smll.201603893"
@@ -48834,7 +48920,8 @@
     "journal_text": "ACS Applied Materials & Interfaces 2017, 9 (4), 3570-3580 (Impact factor 10.383, JCR 14.2% in Materials Science, Multidisciplinary Category 49/345)",
     "journal": "ACS Applied Materials & Interfaces 2017",
     "year": 2017,
-    "doi": "",
+    "doi": "https://doi.org/10.1021/acsami.6b11750",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1WZNaMcBJxPAYukladP2HD8QQaDrl0-ph/view?usp=sharing",
     "links": [
      "https://pubs.acs.org/doi/abs/10.1021/acsami.6b11750"
@@ -48864,7 +48951,8 @@
     "journal_text": "Advanced Materials 2017, 29 (12), 1605327 (1-9) (Impact Factor 32.086, JCR 0.8% in Chemistry, Multidisciplinary Category 2/224)",
     "journal": "Advanced Materials 2017",
     "year": 2017,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/adma.201605327",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1f4hfCuJugqL2XDJZHzMKqKyAEeUjgTya/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/adma.201605327"
@@ -48894,7 +48982,8 @@
     "journal_text": "Advanced Functional Materials 2016, 26 (2), 233-242 (Impact Factor 19.924, JCR 3.14% in Materials Science, Multidisciplinary Category 13/414)",
     "journal": "Advanced Functional Materials 2016",
     "year": 2016,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/adfm.201502751",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1aI9PYeW5WL2erJJNY-kalHqHiMhY74IG/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/adfm.201502751"
@@ -48976,7 +49065,8 @@
     "journal_text": "Handbook of Clean Energy System, John Wiley & Sons, NJ, USA 2015, 5, 1-42",
     "journal": "Handbook of Clean Energy System",
     "year": 2015,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/9781118991978.hces223",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1v1xml3-vrXd0jhq7yU_si-3reU5-r3uT/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/10.1002/9781118991978.hces223"
@@ -49004,7 +49094,8 @@
     "journal_text": "Energy & Environmental Science 2015, 8 (4), 1329-1338 (Impact Factor 39.714, JCR 0.308%, 1st Rank in Environmental Sciences Category 1/324)",
     "journal": "Energy & Environmental Science 2015",
     "year": 2015,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c4ee03607g",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1bqw89mzCUn8GQjxc53jqlBC1bn5BkICo/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2015/ee/c4ee03607g#!divAbstract"
@@ -49032,7 +49123,8 @@
     "journal_text": "Scientific Reports 2015, 5:10279 (1-11) (Impact Factor 4.996, JCR 14.17% in Multidisciplinary Sciences Category 19/134)",
     "journal": "Scientific Reports 2015",
     "year": 2015,
-    "doi": "",
+    "doi": "https://doi.org/10.1038/srep10279",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1z81jR0XQeYmNgE039Yoy7T-Kc7rfj0hJ/view?usp=sharing",
     "links": [
      "https://www.nature.com/articles/srep10279"
@@ -49062,7 +49154,8 @@
     "journal_text": "Advanced Materials 2014, 26 (21), 3501-3505 (Impact Factor 32.086, JCR 0.8% in Chemistry, Multidisciplinary Category 2/224)",
     "journal": "Advanced Materials 2014",
     "year": 2014,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/adma.201306287",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1DG5Ra3anM3UbPoaOFBlMkIxsU9DiAsqy/view?usp=sharing",
     "links": [
      "https://onlinelibrary.wiley.com/doi/abs/10.1002/adma.201306287"
@@ -49092,7 +49185,8 @@
     "journal_text": "Journal of the American Chemical Society 2014, 136 (20), 7435-7443 (Impact Factor 16.383, JCR 4.46% in Chemistry, Multidisciplinary Category 10/224)",
     "journal": "Journal of the American Chemical Society 2014",
     "year": 2014,
-    "doi": "",
+    "doi": "https://doi.org/10.1021/ja5026529",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1nSfyW1Rdrb0J39hgkQthPhdt_vtvZznd/view?usp=sharing",
     "links": [
      "https://pubs.acs.org/doi/10.1021/ja5026529"
@@ -49120,7 +49214,8 @@
     "journal_text": "Journal of Materials Chemistry A 2014, 2 (7), 2297-2305 (Impact Factor 14.511, JCR 7.5% in Materials Science, Multidisciplinary Category 26/345)",
     "journal": "Journal of Materials Chemistry A 2014",
     "year": 2014,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c3ta13830e",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1k_mWnBOIV9n7KE0Z50HgV3gvQJhvfPXP/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2014/ta/c3ta13830e#!divAbstract"
@@ -49150,7 +49245,8 @@
     "journal_text": "Energy & Environmental Science 2013, 6 (12), 3658-3664 (Impact Factor 39.714, JCR 0.308%, 1st Rank in Environmental Sciences Category 1/324)",
     "journal": "Energy & Environmental Science 2013",
     "year": 2013,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c3ee42106f",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1C3ofsZ-WUJMLT-AXBri5H4IQ7S206Sys/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2013/ee/c3ee42106f#!divAbstract",
@@ -49182,7 +49278,8 @@
     "journal_text": "Journal of Materials Chemistry A 2013, 1 (17), 5414-5422 (Impact Factor 14.511, JCR 7.5% in Materials Science, Multidisciplinary Category 26/345)",
     "journal": "Journal of Materials Chemistry A 2013",
     "year": 2013,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c3ta00048f",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1nKBIuIAYJJW1lh2UggEZdFqfaFkUUKfE/view?usp=sharing",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2013/ta/c3ta00048f#!divAbstract"
@@ -49210,7 +49307,8 @@
     "journal_text": "Physical Chemistry Chemical Physics 2013, 15 (6), 2117-2124 (Impact Factor 3.945, JCR 28.2% in Physics, Atomic, Molecular & chemical Category 11/39)",
     "journal": "Physical Chemistry Chemical Physics 2013",
     "year": 2013,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c2cp44352j",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1ERukVVKdnAFW103Z7YiATRExayuAJ4oL/view?usp=sharing",
     "links": [
      "http://pubs.rsc.org/en/content/articlelanding/2013/cp/c2cp44352j#!divAbstract"
@@ -49240,7 +49338,8 @@
     "journal_text": "Chemical Communications 2012, 48 (84), 10452-10454 (Impact Factor 6.065, JCR 21.87% in Chemistry, Multidisciplinary Category 49/224)",
     "journal": "Chemical Communications 2012",
     "year": 2012,
-    "doi": "",
+    "doi": "https://doi.org/10.1039/c2cc36216c",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1SlC7j-N68-4JMOgeEItQQdAKEKfql1OQ/view?usp=drive_link",
     "links": [
      "https://pubs.rsc.org/en/content/articlelanding/2012/cc/c2cc36216c#!divAbstract"
@@ -49270,7 +49369,8 @@
     "journal_text": "Journal of Applied Physics 2011, 110, 044302, 1-6 (Impact Factor 2.877, JCR 43.82% in Physics, Applied Category 78/178)",
     "journal": "Journal of Applied Physics 2011",
     "year": 2011,
-    "doi": "",
+    "doi": "https://doi.org/10.1063/1.3624665",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1_WWuHZ_Z-T6_NfJgp5aPEBmSNXijDUYM/view?usp=sharing",
     "links": [
      "https://aip.scitation.org/doi/abs/10.1063/1.3624665"
@@ -49298,7 +49398,8 @@
     "journal_text": "Thin Solid Films, 2010, 518, 6361-6364 (Impact Factor 2.358, JCR 58.42% in Physics, Applied Category 104/178)",
     "journal": "Thin Solid Films",
     "year": 2010,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.tsf.2010.03.156",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1HiCFf1epJoyzoMCz14e8JhjsFYjdIAgs/view?usp=drive_link",
     "links": [
      "https://www.sciencedirect.com/science/article/pii/S0040609010004852"
@@ -49326,7 +49427,8 @@
     "journal_text": "Thin Solid Films, 2009, 517, 3963-3966 (Impact Factor 2.358, JCR 58.42% in Physics, Applied Category 104/178)",
     "journal": "Thin Solid Films",
     "year": 2009,
-    "doi": "",
+    "doi": "https://doi.org/10.1016/j.tsf.2009.01.170",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1gij3rr9PU6gYEsT5P7qUFzGJRXayDIec/view?usp=drive_link",
     "links": [
      "https://www.sciencedirect.com/science/article/abs/pii/S0040609009001837"
@@ -49354,7 +49456,8 @@
     "journal_text": "Journal of the Korean Physical Society, 2008, 52, S34-S37",
     "journal": "Journal of the Korean Physical Society",
     "year": 2008,
-    "doi": "",
+    "doi": "https://doi.org/10.3938/jkps.52.34",
+    "doi_auto": true,
     "pdf": "https://drive.google.com/file/d/1aSR0zs3wIUUL1dpB2aLtCR35UTwYlS-7/view?usp=drive_link",
     "links": [
      "https://www.jkps.or.kr/journal/view.html?volume=52&amp;number=1%281%29&amp;spage=34"

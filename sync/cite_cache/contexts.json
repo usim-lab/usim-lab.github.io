@@ -1,0 +1,318 @@
+{
+"W7211882674": {
+"pmc": "PMC13550419",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1039/d6ob00016a",
+"s": "Incorporating nitrogen atoms into these rings enables the compounds to participate in essential hydrogen bonding and π-accumulating interactions with protein binding sites results in significant enhancements in binding affinity, metabolic stability, and pharmacokinetic characteristics of synthetic drugs⟦21⟧,22.",
+"sec": "Introduction"
+}
+]
+},
+"W7222964438": {
+"pmc": "PMC13679218",
+"ok": true,
+"at": "2026-12-17",
+"ctx": []
+},
+"W7171863529": {
+"pmc": "PMC13452213",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1007/s43207-026-00598-2",
+"s": "A key challenge of PEC systems is electrode lifetime; stability targets reported for solar fuel and electrolysis systems span from >103 h in laboratory demonstrations to >104–105 h for practical devices, corresponding to approximately year-scale operation (∼1–2 years) for early commercial viability,⟦217⟧,218 whereas the Haber-Bosch process has highly stable reactors designed for long-term continuous operation.",
+"sec": "Economic prospects and industrial challenges in urea photoelectrosynthesis"
+}
+]
+},
+"W7223313007": {
+"pmc": "PMC13764581",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1007/s43207-026-00598-2",
+"s": "In practical systems, the performance of electrolyzers and fuel cells is strongly governed by the catalytic activity of electrode materials, ionic conductivity of electrolytes, interfacial charge-transfer characteristics, thermal and chemical stability, corrosion resistance, and long-term degradation behavior under realistic operating conditions [⟦56⟧].",
+"sec": "4. Advanced Materials for Hydrogen Energy and Fuel Cells"
+},
+{
+"d": "10.1007/s43207-026-00598-2",
+"s": "Protective coatings have emerged as highly effective approaches for suppressing catalyst dissolution, corrosion, and chemical instability [⟦56⟧].",
+"sec": "6. Performance, Durability, and Degradation Mechanisms"
+}
+]
+},
+"W7171964639": {
+"pmc": "PMC13453004",
+"ok": true,
+"at": "2026-12-17",
+"ctx": []
+},
+"W7161583129": {
+"pmc": "PMC13208155",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1016/j.est.2026.120970",
+"s": "Owing to its high ionic conductivity and excellent chemical stability, PFSA has found a wide variety of applications, especially in making proton exchange membranes (PEMs) for various electrochemical devices such as fuel cells [1,2,3,4], water electrolyzers [5,6,7], and flow batteries [8,⟦9⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W7163000126": {
+"pmc": "PMC13226751",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1016/j.ijhydene.2025.153017",
+"s": "Currently, various nitrides [16, ⟦17⟧], oxides [18, ⟦19⟧], phosphides [20], and sulfides [21] have been reported for seawater electrolysis.",
+"sec": "Introduction"
+},
+{
+"d": "10.1016/j.apsusc.2025.162352",
+"s": "Currently, various nitrides [16, ⟦17⟧], oxides [18, ⟦19⟧], phosphides [20], and sulfides [21] have been reported for seawater electrolysis.",
+"sec": "Introduction"
+},
+{
+"d": "10.1016/j.enchem.2025.100173",
+"s": "These anodes normally undergo phase-transformative reconstructions, during which create surface defects that provide opportunities for chlorine (Cl−) attacks [22, ⟦23⟧].",
+"sec": "Introduction"
+}
+]
+},
+"W7160502278": {
+"pmc": "PMC13399053",
+"ok": true,
+"at": "2026-12-17",
+"ctx": []
+},
+"W7161049297": {
+"pmc": "PMC13168369",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1007/s43979-025-00150-x",
+"s": "However, PEC C—N coupling remains at an early stage of development, and its practical implementation is still constrained by limited light utilization, rapid electron–hole recombination, modest current density, and the persistent trade‐off between activity and long‐term stability [⟦58⟧].",
+"sec": "Reaction Mechanisms on Organonitrogen Compound Production"
+}
+]
+},
+"W7163197429": {
+"pmc": "PMC13392698",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W7171735488": {
+"pmc": "PMC13555671",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W7216563721": {
+"pmc": "PMC13772217",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1002/adfm.202521020",
+"s": "The overall performance of the MoS2:essRu‐based AEMWE also surpasses that of other reported AEMWE electrolyzers (Figure 4e) [46, 47, 48, ⟦49⟧, 50].",
+"sec": "Results and Discussion"
+}
+]
+},
+"W7165658376": {
+"pmc": "PMC13304385",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1016/j.matre.2026.100404",
+"s": "In parallel, the rapid growth of portable and wearable electronics has created increasing demand for lightweight, high-performance, and mechanically adaptable energy storage devices [3,⟦4⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W7169532084": {
+"pmc": "PMC13376224",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W7221313015": {
+"pmc": "PMC13688566",
+"ok": true,
+"at": "2026-12-17",
+"ctx": []
+},
+"W7162451653": {
+"pmc": "PMC13257641",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1039/d5im00116a",
+"s": "Two-dimensional materials, including transition-metal dichalcogenides (TMDs), MXenes, and emerging metal borides (MBenes), have attracted considerable attention for HER and OER catalysis due to their high surface area and abundance of exposed active sites [123,⟦138⟧].",
+"sec": "3. Results and Discussion"
+},
+{
+"d": "10.1039/d5im00116a",
+"s": "The electronic properties of 2D catalysts can be tuned through defect engineering, heteroatom doping, and heterostructure formation, enabling optimization of hydrogen adsorption energy and charge-transfer kinetics [136,⟦138⟧].",
+"sec": "3. Results and Discussion"
+},
+{
+"d": "10.1039/d5im00116a",
+"s": "Approaches such as defect engineering, interface design, and compositional tuning have demonstrated significant improvements in catalytic performance; however, their effectiveness is strongly dependent on operating conditions, including electrolyte composition, temperature, and current density [136,⟦138⟧,140,143].",
+"sec": "3. Results and Discussion"
+}
+]
+},
+"W4416620655": {
+"pmc": "PMC12645443",
+"ok": true,
+"at": "2026-12-17",
+"ctx": []
+},
+"W7208771112": {
+"pmc": "PMC13566011",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1016/j.nxmate.2025.100930",
+"s": "These materials exhibit an inverted perovskite-type face-centred cubic crystal lattice, in which metal ions are connected by cyanide groups, forming a highly porous and well-ordered three-dimensional framework [39,⟦40⟧,41,42,43].",
+"sec": "3. General Characteristics of PBAs"
+}
+]
+},
+"W7203926386": {
+"pmc": "PMC13693283",
+"ok": true,
+"at": "2026-12-17",
+"ctx": []
+},
+"W4415643844": {
+"pmc": "PMC12609656",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1039/d5cp01408e",
+"s": "In acidic electrolytes, the oxygen evolution reaction (OER) and hydrogen evolution reaction (HER) are expressed by the following equations, with the standard equilibrium electrode potentials (at 25 °C and 1 atm) of 1.23 V and 0 V, respectively [⟦22⟧]:",
+"sec": "1. Introduction"
+}
+]
+},
+"W7131789651": {
+"pmc": "PMC12948745",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1002/cey2.70006",
+"s": "Similar strategies have been adopted for catalytic applications, where Bayesian genetic algorithms guide the selection of transition-metal-incorporated carbon quantum dots for hydrogen evolution, with experimental validation confirming ML-guided predictions [⟦63⟧].",
+"sec": "ML applications in QD"
+}
+]
+},
+"W4413745118": {
+"pmc": "PMC12415901",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W7163076592": {
+"pmc": "PMC13480837",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W7213393705": {
+"pmc": "PMC13583560",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.1002/cey2.70006",
+"s": "In another report, using machine learning (ML), Baeck et al. reported an effective and facile catalyst design strategy for Ni SAs-incorporated CQDs.⟦81⟧ The CQDs induce doping of the TM into the defect via coordination of the TM to the fumaronitrile monomer and insertion of the TM into the carbon network.",
+"sec": "Arc discharge route"
+}
+]
+},
+"W4411242176": {
+"pmc": "PMC12203462",
+"ok": true,
+"at": "2026-12-17",
+"ctx": [
+{
+"d": "10.3389/fchem.2023.1122150",
+"s": "Electrochemical ammonia synthesis from nitrogen (eNRR) is an innovative approach aimed at producing ammonia gas as an alternative CO2 free hydrogen carrier.⟦*⟧ Unlike the traditional Haber–Bosch process, which emits about 1.6 to 2.0 tons of CO2 per ton of ammonia, the eNRR process utilizes water and renewable resources to chemically store energy.* Nevertheless, the very high activation energy barrier of N2 required to cleave NN bond (940 kJ mol–1), very low aqueous solubility of N2, and poor …",
+"sec": "Introduction"
+},
+{
+"d": "10.1002/adfm.202422585",
+"s": "⟦*⟧,* The high solubility of nitrate ions in water, 880 g L–1 at 20 °C compare to 20 mg L–1 of N2, makes them more reactive and accessible than N2 gas.",
+"sec": "Introduction"
+},
+{
+"d": "10.1007/s42114-024-00960-0",
+"s": "The O 1s spectra (Figure d) can be well fitted into three peaks at 529.91, 531.09, and 532.64 eV corresponding to the oxygen lattice (OL), oxygen vacancies (OVs), and adsorbed oxygen (Oads) identified above and supported in previous reported reference. *,*−* ⟦*⟧ Thus, combined XRD, Raman, XPS, and EDS analysis evidence the synthesis of CeFeO3/CeO2 composite catalyst.",
+"sec": "Results and Discussion"
+}
+]
+},
+"W7163403142": {
+"pmc": "PMC13427138",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W4411698689": {
+"pmc": "PMC12208212",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W4413201831": {
+"pmc": "PMC12376872",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W7164988038": {
+"pmc": "PMC13306083",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W7162261730": {
+"pmc": "PMC13258686",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+},
+"W4413839265": {
+"pmc": "PMC12398558",
+"ok": false,
+"err": true,
+"at": "2026-12-17",
+"tries": 1
+}
+}
