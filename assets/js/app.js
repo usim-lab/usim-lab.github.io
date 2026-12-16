@@ -855,6 +855,31 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
       <div class="cv-legend">${shown.map((p) => `<span${p.key ? ` data-filt="${esc(p.key)}" role="button" tabindex="0"` : ""}><i style="background:${p.c}"></i>${esc(p.label)} <b>${pct(p.n, total)}%</b></span>`).join("")}</div>`;
   }
 
+
+  /* what the citation count includes / leaves out (sync/citations.py: ent.k kinds, ent.x excluded types) */
+  const KINDS = [["p", "학술지·학회 논문", "journal & conference papers"], ["t", "학위논문", "theses"], ["b", "책·책 챕터", "books & chapters"], ["r", "프리프린트", "preprints"], ["o", "기타 문서", "other documents"]];
+  const XTYPES = { "supplementary-materials": ["논문 보충자료 파일", "supplementary files"], dataset: ["데이터셋", "datasets"], "peer-review": ["심사평", "peer reviews"], paratext: ["표지·목차 등", "front matter"], erratum: ["정오표", "errata"] };
+  function sumKinds(list, key) { const o = {}; list.forEach((e) => Object.entries((e && e[key]) || {}).forEach(([k, n]) => { o[k] = (o[k] || 0) + n; })); return o; }
+  function countBasis(total, k, x) {
+    const parts = KINDS.filter(([key]) => (k || {})[key]).map(([key, ko, en]) => `${L2(ko, en)} <b>${fmtN(k[key])}</b>`);
+    const xs = Object.entries(x || {}).filter(([, n]) => n);
+    return `<div class="cv-basis"><p class="eq"><b>${fmtN(total)}</b>${L2("회", "")} = ${parts.join(" + ") || "—"}</p>
+      ${xs.length ? `<p class="ex">${L2("제외", "Left out")}: ${xs.map(([tp, n]) => `${esc(L2((XTYPES[tp] || [tp])[0], (XTYPES[tp] || [tp, tp])[1]))} ${fmtN(n)}`).join(" · ")}</p>` : ""}
+      <details class="cv-rule"><summary>${L2("어떤 것을 세고, 어떤 것을 빼나요?", "What is counted and what is left out?")}</summary>
+        <div class="cv-rule-grid"><div><p class="h in">${L2("포함", "Counted")}</p><ul>
+          <li>${L2("학술지 논문 (연구 논문·리뷰·레터·사설)", "Journal papers (articles, reviews, letters, editorials)")}</li>
+          <li>${L2("학회 논문", "Conference papers")}</li>
+          <li>${L2("책·책 챕터", "Books and book chapters")}</li>
+          <li>${L2("학위논문 (대학 저장소에 올라간 석·박사 논문)", "Theses (master's and PhD theses in university repositories)")}</li>
+          <li>${L2("프리프린트 (arXiv·ChemRxiv 등)", "Preprints (arXiv, ChemRxiv, …)")}</li>
+          <li>${L2("자기 인용 (심욱 교수님이 공저자인 논문) — 목록에 '자기 인용'으로 표시되고, 목록에서 뺄 수 있습니다", "Self-citations (papers co-authored by Prof. Sim) — marked in the list and can be hidden")}</li></ul></div>
+        <div><p class="h out">${L2("미포함", "Not counted")}</p><ul>
+          <li>${L2("논문 보충자료(Supporting Information) 파일 — 그 논문 본문이 이미 한 번 세어지므로 중복", "Supplementary (SI) files — the paper itself is already counted once")}</li>
+          <li>${L2("데이터셋 · 심사평 · 정오표 · 표지·목차", "Datasets, peer reviews, errata, front matter")}</li>
+          <li>${L2("OpenAlex 에 없는 문서: 특허, 강의자료, 보고서·일반 웹문서 등 — Google Scholar 는 이런 것도 세기 때문에 보통 숫자가 조금 더 큽니다", "Documents not in OpenAlex: patents, slides, reports and web pages — Google Scholar counts some of these, so its numbers are usually a little higher")}</li></ul></div></div>
+        <p class="note">${L2("기준 데이터베이스: OpenAlex (하루 한 번 갱신). 함께 표시한 Crossref·Semantic Scholar 숫자는 각 데이터베이스 자체 집계라 수록 범위에 따라 다릅니다. 연도·저널·주제·국가 분석과 아래 목록은 모두 위 인용 문서로 집계합니다. 단, 국가·기관은 공동저자 나라·기관마다 1편씩 세고, 주제는 분류된 문서만, 저널은 학위논문을 빼고 셉니다. OpenAlex 가 논문 정보에 따로 적어 두는 인용 수는 갱신이 하루~며칠 늦거나 보충자료 파일까지 세어 1~2 차이가 날 수 있어, 이 사이트는 실제로 확인한 인용 문서 수를 보여 줍니다.", "Database: OpenAlex (refreshed daily). Crossref and Semantic Scholar numbers are those databases' own counts. The year, journal, topic and country analyses and the list below are all counted from these citing documents; countries and institutions count each co-author's country once, topics only classified documents, journals exclude theses. OpenAlex's own per-paper count can lag by a day or more or include SI files, so it may differ by 1–2; this site shows the citing documents actually found.")}</p>
+      </details></div>`;
+  }
   /* ---------- overview on the Publications page ---------- */
   function citeOverview() {
     if (!CITES || !CITES.total) return "";
@@ -874,6 +899,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
       <div class="cov-head"><div><p class="kicker">${L2("인용 지표", "Citation insights")}</p><h3 class="display">${L2("전 세계 연구자들이 NEEL의 논문을 이렇게 인용하고 있습니다.", "How researchers worldwide cite NEEL's work.")}</h3></div>
         ${O.scholar && O.scholar.profile ? `<a class="link-arrow small" href="${esc(O.scholar.profile)}" target="_blank" rel="noopener">${L2("Google Scholar 프로필 ↗", "Google Scholar profile ↗")}</a>` : ""}</div>
       <div class="cov-tiles">${tiles.map(([l, v, s]) => `<div class="cov-tile"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join("")}</div>
+      ${countBasis(C.total, sumKinds(Object.values(C.papers || {}), "k"), sumKinds(Object.values(C.papers || {}), "x"))}
       <div class="cov-grid">
         <div class="cov-card wide"><p class="cov-k">${L2("연도별 인용", "Citations per year")}</p>${yearColumns(C.years, { tall: true })}</div>
         <div class="cov-card"><p class="cov-k">${L2("가장 많이 인용된 논문", "Most-cited papers")}</p><ol class="cov-top">${papers.slice(0, 6).map((p, i) => { const e = citeOf(p); return `<li><button type="button" data-cite="${p.num}"><span class="rk">${i + 1}</span><span class="tt"><b>${esc(p.title)}</b><small>${esc(jname(p))} · ${p.year}${e.top1 ? ` · <em>TOP 1%</em>` : ""}</small></span><span class="cn">${fmtN(e.c)}</span></button></li>`; }).join("")}</ol></div>
@@ -920,7 +946,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
   function workRow(d, w) {
     const s = d.sources.find((x) => x.k === w.s) || {}, tp = d.topics.find((x) => x.k === w.tp);
     return `<li class="cv-w"><div class="t"><a href="${w.d ? "https://doi.org/" + esc(w.d) : "https://openalex.org/" + esc(w.id)}" target="_blank" rel="noopener">${esc(w.t)}</a></div>
-      <div class="m"><span class="a">${esc(w.a)}</span>${s.n ? `<span class="j">${esc(s.n)}</span>${ifLabel(s)}` : ""}<span class="y">${w.y || ""}</span>${w.f.includes("R") ? `<span class="tag">${L2("리뷰", "Review")}</span>` : ""}${w.f.includes("S") ? `<span class="tag gray">${L2("자기 인용", "Self-cite")}</span>` : ""}${w.f.includes("O") ? `<span class="tag green">OA</span>` : ""}${w.cc && w.cc.length ? `<span class="fl" title="${esc(w.cc.map(countryName).join(", "))}">${w.cc.slice(0, 4).map(flagOf).join("")}</span>` : ""}${tp ? `<span class="tp">${esc(tp.t)}</span>` : ""}</div>
+      <div class="m"><span class="a">${esc(w.a)}</span>${s.n ? `<span class="j">${esc(s.n)}</span>${ifLabel(s)}` : ""}<span class="y">${w.y || ""}</span>${w.f.includes("T") ? `<span class="tag">${L2("학위논문", "Thesis")}</span>` : ""}${w.f.includes("R") ? `<span class="tag">${L2("리뷰", "Review")}</span>` : ""}${w.f.includes("S") ? `<span class="tag gray">${L2("자기 인용", "Self-cite")}</span>` : ""}${w.f.includes("O") ? `<span class="tag green">OA</span>` : ""}${w.cc && w.cc.length ? `<span class="fl" title="${esc(w.cc.map(countryName).join(", "))}">${w.cc.slice(0, 4).map(flagOf).join("")}</span>` : ""}${tp ? `<span class="tp">${esc(tp.t)}</span>` : ""}</div>
       <div class="c" title="${esc(L2("이 논문이 받은 인용 수", "citations this paper has received"))}">${fmtN(w.c)}<small>${L2("인용", "cited")}</small></div></li>`;
   }
   function citeHTML(p, d) {
@@ -934,8 +960,8 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     const others = [e.cr != null ? `Crossref ${fmtN(e.cr)}` : "", e.s2 != null ? `Semantic Scholar ${fmtN(e.s2)}` : ""].filter(Boolean).join(" · ");
     const top = `<div class="cv-head"><div class="cv-id"><h3>${esc(p.title)}</h3><div class="pub-authors rich">${hl(p.authors)}</div>
         <div class="pub-meta"><span class="journal">${esc(jname(p))}</span><span class="year">${p.year}</span>${p.impact ? `<span>${esc(p.impact)}</span>` : ""}${p.doi ? `<a href="${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}<a href="${esc(scholarUrl(p))}" target="_blank" rel="noopener">Google Scholar ↗</a>${e.oa ? `<a href="https://openalex.org/${esc(e.oa)}" target="_blank" rel="noopener">OpenAlex ↗</a>` : ""}</div></div>
-      <div class="cv-big"><div class="v">${fmtN(e.c)}</div><div class="l">${L2("회 인용", "citations")}</div>${others ? `<div class="o">${others}</div>` : ""}</div></div>
-      ${badges ? `<div class="cv-badges">${badges}</div>` : ""}`;
+      <div class="cv-big" title="${esc(L2("인용 수 = 이 창에서 분석한 인용 문서 수(학술지·학회 논문, 책, 학위논문 · OpenAlex 기준). 아래 연도·저널·주제·목록이 모두 이 문서들로 집계됩니다.", "Citations = the citing documents analysed in this panel (journal and conference papers, books, theses · OpenAlex). The years, journals, topics and list below are all counted from them."))}"><div class="v">${fmtN(e.c)}</div><div class="l">${L2("회 인용", "citations")}</div>${others ? `<div class="o" title="${esc(L2("다른 데이터베이스의 집계입니다. 수록하는 학술지·학위논문 범위가 달라 숫자가 조금씩 다릅니다.", "Counts in other databases; each indexes a different set of journals and theses, so the numbers differ a little."))}">${L2("다른 DB", "Other DBs")}: ${others}</div>` : ""}</div></div>
+      ${badges ? `<div class="cv-badges">${badges}</div>` : ""}${e.k ? countBasis(e.c, e.k, e.x) : ""}`;
     if (!d) return head + top + `<div class="cv-loading mm-wait"><span class="spin"></span>${L2("인용 데이터를 불러오는 중…", "Loading citation data…")}</div>`;
     const nav = [["cv-years", L2("연도", "Years")], ["cv-where", L2("저널", "Journals")], ["cv-topics", L2("주제", "Topics")], ["cv-what", L2("인용 내용", "What is cited")], ["cv-who", L2("국가·기관", "Countries")], ["cv-list", L2("인용 논문", "Citing papers")]];
     const fields = d.fields, ftot = fields.reduce((s, x) => s + x[1], 0);
@@ -948,15 +974,15 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     return head + top + mindHTML() + `
       <p class="pf-summary">${citeSummary(d, p)}</p>
       <div class="cv-nav">${nav.map(([id, l]) => `<button type="button" data-jump="${id}">${l}</button>`).join("")}</div>
-      <div class="pf-sec" id="cv-years"><p class="kicker">${L2("언제 인용되었나", "When it is cited")}</p>${yearColumns(d.years)}</div>
+      <div class="pf-sec" id="cv-years"><p class="kicker">${L2("언제 인용되었나", "When it is cited")}</p>${yearColumns(d.years)}${(() => { const u = (e.c || 0) - d.years.reduce((sum, x) => sum + x[1], 0); return u > 0 ? `<p class="pf-note">${L2(`발행 연도 정보가 없는 인용 문서 ${u}편은 막대에서 빠졌습니다(인용 수에는 포함).`, `${u} citing document(s) without a publication year are not in the bars (they are in the count).`)}</p>` : ""; })()}</div>
       <div class="pf-sec" id="cv-where"><p class="kicker">${L2("어디에서 인용되었나 · 저널", "Where it is cited · journals")}</p>
         ${hiIF ? `<p class="cv-lead">${L2(`IF(또는 2년 평균 피인용) 10 이상 저널에서 <b>${fmtN(hiIF)}회</b>(${pct(hiIF, d.listed)}%) 인용되었습니다.`, `<b>${fmtN(hiIF)}</b> citations (${pct(hiIF, d.listed)}%) come from journals with IF (or 2-year citedness) ≥ 10.`)}</p>` : ""}
         ${hbars(d.sources.slice(0, 10).map((s) => ({ label: s.n || "—", n: s.cnt, key: "s:" + s.k, sub: ifLabel(s), tip: `<b>${esc(s.n)}</b><br>${fmtN(s.cnt)}${L2("회 인용", " citations")} (${pct(s.cnt, d.listed)}%)${s.if != null ? `<br>JCR IF ${s.if}` : ""}${s.c2 != null ? `<br>${L2("2년 평균 피인용", "2-yr mean citedness")} ${s.c2}` : ""}${s.h ? `<br>h-index ${s.h}` : ""}${s.pub ? `<br><span>${esc(s.pub)}</span>` : ""}<br><span>${L2("눌러서 이 저널의 인용 논문 보기", "click to list them")}</span>` })), { share: d.listed })}
-        <p class="pf-note">${L2("IF = JCR Impact Factor(연구실 논문 목록에 있는 저널) · 2Y = OpenAlex 2년 평균 피인용(IF와 같은 방식의 공개 지표)", "IF = JCR Impact Factor (journals in the lab's own list) · 2Y = OpenAlex 2-year mean citedness (an open metric computed like the IF)")}</p></div>
+        <p class="pf-note">${L2("IF = JCR Impact Factor(연구실 논문 목록에 있는 저널) · 2Y = OpenAlex 2년 평균 피인용(IF와 같은 방식의 공개 지표). 학위논문은 저널이 아니어서 저널 집계에서 뺐습니다.", "IF = JCR Impact Factor (journals in the lab's own list) · 2Y = OpenAlex 2-year mean citedness (an open metric computed like the IF). Theses are not journals and are left out here.")}</p></div>
       <div class="pf-sec" id="cv-topics"><p class="kicker">${L2("어떤 주제로 인용되었나", "In which research it is cited")}</p>
         ${segBar(fparts, ftot)}
         <div style="margin-top:16px">${hbars(d.topics.slice(0, 8).map((x) => ({ label: x.t, n: x.cnt, key: "t:" + x.k, tip: `<b>${esc(x.t)}</b><br>${esc(x.sf)} · ${esc(fieldName(x.f))}<br>${fmtN(x.cnt)}${L2("편", " papers")} (${pct(x.cnt, d.listed)}%)` })), { share: d.listed })}</div>
-        <p class="pf-note">${L2("인용한 논문마다 OpenAlex 가 붙인 대표 주제(topic) 기준입니다. 막대를 누르면 그 주제의 인용 논문만 보여 줍니다.", "Each citing paper's primary OpenAlex topic. Click a bar to list those papers.")}</p></div>
+        <p class="pf-note">${L2("인용한 논문마다 OpenAlex 가 붙인 대표 주제(topic) 하나씩 기준이며, 주제가 분류되지 않은 문서는 빠집니다. 막대를 누르면 그 주제의 인용 논문만 보여 줍니다.", "Each citing paper's one primary OpenAlex topic; documents without a topic are left out. Click a bar to list those papers.")}</p></div>
       <div class="pf-sec" id="cv-what"><p class="kicker">${L2("어떤 내용이 인용되었나", "What is cited")}</p>
         ${d.mykw.length ? `<p class="cv-sub">${L2("이 논문의 핵심어가 인용 논문의 제목·키워드에 나온 비율", "How often this paper's key terms appear in the citing papers")}</p>
           <div class="pf-bars">${d.mykw.map(([kw, n]) => `<div class="pf-bar" data-tip="${esc(`<b>${esc(kw)}</b><br>${fmtN(n)} / ${fmtN(d.listed)}${L2("편", "")}`)}"><span class="lb">${esc(kw)}</span><span class="tr"><span style="width:${Math.max(3, Math.round(n / kwMax * 100))}%"></span></span><span class="n mono">${pct(n, d.listed)}%</span></div>`).join("")}</div>` : ""}
@@ -970,7 +996,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
           : `<p class="pf-note">${L2("공개 전문에서 인용 문장을 아직 찾지 못했습니다(대부분 출판사 비공개 전문). 위의 키워드·주제 분석과 아래 인용 논문 목록으로 확인할 수 있습니다.", "No citing sentences found in open full texts yet (most are behind publishers). See the key-term and topic analysis above and the list below.")}</p>`}
         <div class="pf-actions" style="margin-top:14px"><button class="btn btn-ghost" id="cv-ai">✨ ${L2("AI에게 이 논문의 인용 흐름 요약 요청", "Ask AI to summarize how this paper is cited")}</button></div></div>
       <div class="pf-sec" id="cv-who"><p class="kicker">${L2("누가 인용했나 · 국가와 기관", "Who cites it · countries & institutions")}</p>
-        <div class="cv-two"><div>${hbars(d.countries.slice(0, 10).map(([cc, n]) => ({ label: countryName(cc), pre: `<span class="fl">${flagOf(cc)}</span>`, n, key: "c:" + cc, tip: `<b>${flagOf(cc)} ${esc(countryName(cc))}</b><br>${fmtN(n)}${L2("편", " papers")} (${pct(n, d.listed)}%)` })), { share: d.listed })}${d.countries.length > 10 ? `<p class="cov-note">${L2(`외 ${d.countries.length - 10}개국`, `+${d.countries.length - 10} more`)}</p>` : ""}</div>
+        <div class="cv-two"><div>${hbars(d.countries.slice(0, 10).map(([cc, n]) => ({ label: countryName(cc), pre: `<span class="fl">${flagOf(cc)}</span>`, n, key: "c:" + cc, tip: `<b>${flagOf(cc)} ${esc(countryName(cc))}</b><br>${fmtN(n)}${L2("편", " papers")} (${pct(n, d.listed)}%)` })), { share: d.listed })}${d.countries.length > 10 ? `<p class="cov-note">${L2(`외 ${d.countries.length - 10}개국`, `+${d.countries.length - 10} more`)}</p>` : ""}<p class="pf-note">${L2("한 논문에 여러 나라·기관 저자가 있으면 나라·기관마다 1편씩 셉니다. 그래서 합계가 인용 수보다 클 수 있습니다.", "A paper with authors in several countries or institutions counts once for each, so the totals can exceed the citation count.")}</p></div>
           <div><ol class="cv-insts">${d.insts.slice(0, 10).map(([nm, cc, n]) => `<li><span class="fl">${flagOf(cc)}</span><span class="nm">${esc(nm)}</span><span class="n">${fmtN(n)}</span></li>`).join("")}</ol></div></div></div>
       <div class="pf-sec" id="cv-list"><p class="kicker">${L2("인용한 논문", "Citing papers")} · ${fmtN(d.listed)}</p>
         <div class="cv-filter"><div class="searchbar"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg><input id="cv-q" type="text" placeholder="${L2("제목·저자·저널 검색", "Search title, author, journal")}" autocomplete="off"></div>

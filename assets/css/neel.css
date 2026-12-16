@@ -1233,3 +1233,23 @@ a.mm-leaf:hover, button.mm-leaf:hover, a.mm-leaf:focus-visible, button.mm-leaf:f
 .cv-hbars.stack .cv-hb .lb { grid-column: 1; grid-row: 1; }
 .cv-hbars.stack .cv-hb .n { grid-column: 2; grid-row: 1; }
 .cv-hbars.stack .cv-hb .tr { grid-column: 1 / -1; grid-row: 2; height: 8px; }
+
+/* ---- what the citation count includes ---- */
+.cv-basis { margin: 14px 0 0; padding: 12px 16px; border-radius: 16px; background: rgba(0,0,0,.035); font-size: 13px; color: var(--ink-2); line-height: 1.6; }
+.cv-basis .eq { margin: 0; color: var(--ink); }
+.cv-basis .eq b { font-weight: 700; color: var(--ink); }
+.cv-basis .ex { margin: 2px 0 0; font-size: 12.5px; color: var(--ink-3); }
+.cv-rule { margin-top: 6px; }
+.cv-rule summary { cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--blue); list-style: none; display: inline-flex; align-items: center; gap: 4px; }
+.cv-rule summary::-webkit-details-marker { display: none; }
+.cv-rule summary::after { content: "▾"; font-size: 10px; transition: transform .2s; }
+.cv-rule[open] summary::after { transform: rotate(180deg); }
+.cv-rule-grid { display: grid; grid-template-columns: 1fr; gap: 10px 22px; margin-top: 10px; }
+@media (min-width: 760px) { .cv-rule-grid { grid-template-columns: 1fr 1fr; } }
+.cv-rule .h { margin: 0 0 4px; font-size: 12px; font-weight: 700; }
+.cv-rule .h.in { color: #008a17; }
+.cv-rule .h.out { color: #c0392b; }
+.cv-rule ul { margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-2); }
+.cv-rule li { margin: 2px 0; }
+.cv-rule .note { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); }
+.cite-ov .cv-basis { margin-top: 12px; background: rgba(255,255,255,.75); border: .5px solid var(--line); }

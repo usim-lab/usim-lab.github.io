@@ -382,15 +382,41 @@ def oa_works_by_doi(dois):
     return out
 
 
+# 인용 문서로 보지 않는 유형: 논문의 보충자료 파일(본문 논문과 중복), 데이터셋, 심사평 등
+SKIP_TYPES = {"supplementary-materials", "dataset", "peer-review", "paratext", "erratum"}
+SKIPPED = defaultdict(Counter)  # OpenAlex work id → {제외한 유형: 개수}
+
+
+def kind_of(t):
+    """인용 문서 유형 → 화면 분류: p 학술지·학회 논문, t 학위논문, b 책, r 프리프린트, o 기타."""
+    t = t or ""
+    if t in ("article", "review", "letter", "editorial", "proceedings-article"):
+        return "p"
+    if t == "dissertation":
+        return "t"
+    if t in ("book", "book-chapter", "reference-entry"):
+        return "b"
+    if t == "preprint":
+        return "r"
+    return "o"
+
+
 def oa_citing(wid, expected):
+    """논문을 인용한 문서 전부. include_xpac=true: OpenAlex 는 학위논문 등 '확장 수록분'을 인용 수(cited_by_count)에는
+    세지만 목록 조회에서는 기본으로 빼므로, 켜야 인용 수와 목록이 맞음. 보충자료 같은 중복 유형은 뺌."""
     res, page = [], 1
     while True:
-        d = oa("works", {"filter": "cites:" + wid, "per-page": "200", "page": str(page), "select": CITING_SEL})
+        d = oa("works", {"filter": "cites:" + wid, "per-page": "200", "page": str(page), "select": CITING_SEL, "include_xpac": "true"})
         if d is None:
             raise RuntimeError("OpenAlex citing list failed for " + wid)
         r = d.get("results") or []
-        res += r
-        if not r or len(res) >= (d.get("meta") or {}).get("count", 0) or page >= 50:
+        seen = page * 200 - 200 + len(r)
+        for x in r:
+            if (x.get("type") or "") in SKIP_TYPES:
+                SKIPPED[wid][x.get("type")] += 1
+            else:
+                res.append(x)
+        if not r or seen >= (d.get("meta") or {}).get("count", 0) or page >= 50:
             break
         page += 1
     return res
@@ -801,7 +827,7 @@ def main():
     try:
         for num, d in sorted(doi_of.items(), key=lambda kv: -kv[0]):
             w = works.get(d)
-            if not w or not w.get("cited_by_count"):
+            if not w:
                 continue
             for cw in oa_citing(oa_short(w["id"]), w["cited_by_count"]):
                 cid = oa_short(cw["id"])
@@ -939,10 +965,11 @@ def main():
         ids = list(dict.fromkeys(cites_of.get(num, [])))
         cw = [citing[i] for i in ids]
         years = Counter(c.get("publication_year") for c in cw if c.get("publication_year"))
-        cnt = w.get("cited_by_count") or 0
+        cnt = len(ids)  # 화면의 인용 수 = 아래에서 분석하는 인용 문서 수 (OpenAlex 자체 집계는 oac 로 따로 보관)
         pct = w.get("citation_normalized_percentile") or {}
         s2r = s2.get(d) or {}
-        ent = {"c": cnt, "doi": d, "oa": oa_short(w["id"]),
+        ent = {"c": cnt, "oac": w.get("cited_by_count") or 0, "doi": d, "oa": oa_short(w["id"]),
+               "k": dict(Counter(kind_of(c.get("type")) for c in cw)), "x": dict(SKIPPED.get(oa_short(w["id"]), {})),
                "y": sorted([[y, n] for y, n in years.items()]),
                "cr": cr_counts.get(num), "s2": s2r.get("citationCount"), "s2i": s2r.get("influentialCitationCount"),
                "fwci": round(w["fwci"], 2) if w.get("fwci") is not None else None,
@@ -961,6 +988,8 @@ def main():
         for c in cw:
             cid = oa_short(c["id"])
             sid = oa_short(((c.get("primary_location") or {}).get("source") or {}).get("id"))
+            if sid and (sources.get(sid) or {}).get("type") == "repository":
+                sid = ""  # 학위논문이 올라간 대학 저장소는 '저널'로 세지 않음
             if sid:
                 src_c[sid] += 1
             ccs = countries_of(c)
@@ -992,7 +1021,7 @@ def main():
                 src_idx[sid] = len(src_idx)
             wl.append({"id": cid, "t": plain(c.get("title"))[:260], "y": c.get("publication_year"), "s": src_idx.get(sid, -1),
                        "d": clean_doi(c.get("doi")), "c": c.get("cited_by_count") or 0, "tp": topic_idx.get(tp, -1) if tp else -1,
-                       "cc": ccs[:6], "a": first_author(c)[:60], "f": ("S" if selfc else "") + ("R" if rv else "") + ("O" if isoa else "")})
+                       "cc": ccs[:6], "a": first_author(c)[:60], "f": ("S" if selfc else "") + ("R" if rv else "") + ("O" if isoa else "") + ("T" if (c.get("type") or "") == "dissertation" else "")})
             if cid not in uniq_seen:
                 uniq_seen.add(cid)
                 for x in ccs:
