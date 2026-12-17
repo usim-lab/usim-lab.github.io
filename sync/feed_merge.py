@@ -152,7 +152,7 @@ def _merge_presentations(data, feed, ko2en, log):
         if not text.startswith("Uk Sim"):
             text = "Uk Sim, %s, %s" % (text, t["date"])
         it = {"num": 0, "type": t.get("type") or "Invited Seminar", "html": html.escape(text, quote=False), "text": text,
-              "invited": True, "year": y, "src": "calendar", "fmt": "", "date": t["date"]}
+              "invited": bool(t.get("invited", True)), "year": y, "src": "calendar", "fmt": "", "date": t["date"]}
         if t.get("text_ko"):
             it["text_ko"] = t["text_ko"]
         added.append(it)
@@ -184,6 +184,8 @@ def _merge_presentations(data, feed, ko2en, log):
     # session chair / judge roles
     roles, seen = [], set()
     for r in (feed.get("calendar") or {}).get("roles", []):
+        if r.get("skip") or not r.get("date"):
+            continue
         ev = r.get("event") or re.sub(r"(^|\s)(욱|심욱)(\s|$)", " ", r.get("raw", "")).strip()
         roles.append({"date": r["date"], "year": int(r["year"]), "who": r.get("who", "Uk Sim"), "role": r.get("role", "Session Chair"), "event": ev, "src": r.get("src", "calendar")})
         seen.add((r["year"], _norm(ev)[:20]))

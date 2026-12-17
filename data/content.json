@@ -21,10 +21,10 @@
   ],
   "generator": "sync_site.py",
   "feed": {
-   "updated": "2026-12-17T04:59Z",
+   "updated": "2026-12-17T06:22Z",
    "sources": {
     "sheet": "ok",
-    "calendar": "seed (no NEEL_CALENDAR_ICS secret)",
+    "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
     "saint": "ok"
    }
   }
@@ -50561,10 +50561,27 @@
  "presentations": {
   "years": [
    {
+    "year": 2027,
+    "items": [
+     {
+      "num": 440,
+      "type": "Invited Seminar",
+      "html": "Uk Sim, Technical Seminar, SK hynix, 2027.02.10",
+      "text": "Uk Sim, Technical Seminar, SK hynix, 2027.02.10",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.02.10",
+      "text_ko": "SK하이닉스 기술세미나"
+     }
+    ]
+   },
+   {
     "year": 2026,
     "items": [
      {
-      "num": 426,
+      "num": 439,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, Invited Talk, ISEED 2026, 2026.12.06-08, Taiwan",
       "text": "Uk Sim, Invited Talk, ISEED 2026, 2026.12.06-08, Taiwan",
@@ -50576,7 +50593,43 @@
       "text_ko": "대만 ISEED 2026 초청강연"
      },
      {
-      "num": 425,
+      "num": 438,
+      "type": "Invited Seminar",
+      "html": "Uk Sim, Invited Seminar, Advanced Institutes of Convergence Technology (AICT), Seoul National University, 2026.12.02",
+      "text": "Uk Sim, Invited Seminar, Advanced Institutes of Convergence Technology (AICT), Seoul National University, 2026.12.02",
+      "invited": true,
+      "year": 2026,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2026.12.02",
+      "text_ko": "서울대 차세대융합기술연구원 발표"
+     },
+     {
+      "num": 437,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, Invited Lecture, UNIST, Ulsan, 2026.11.12",
+      "text": "Uk Sim, Invited Lecture, UNIST, Ulsan, 2026.11.12",
+      "invited": true,
+      "year": 2026,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2026.11.12",
+      "text_ko": "UNIST 초청강의 (울산)"
+     },
+     {
+      "num": 436,
+      "type": "Invited Seminar",
+      "html": "Uk Sim, Invited Seminar, KENTECH, 2026.11.05",
+      "text": "Uk Sim, Invited Seminar, KENTECH, 2026.11.05",
+      "invited": true,
+      "year": 2026,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2026.11.05",
+      "text_ko": "KENTECH 초청 발표"
+     },
+     {
+      "num": 435,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Gyoung Hwa Jeong, Uk Sim*, \"BINDER-FREE MICROCUBIC NICKEL COBALT OXIDE ELECTROCATALYST FOR SOLAR-ASSISTED NITRATE REDUCTION TO AMMONIA\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
       "text": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Gyoung Hwa Jeong, Uk Sim*, \"BINDER-FREE MICROCUBIC NICKEL COBALT OXIDE ELECTROCATALYST FOR SOLAR-ASSISTED NITRATE REDUCTION TO AMMONIA\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
@@ -50587,7 +50640,7 @@
       "date": "2026.11"
      },
      {
-      "num": 424,
+      "num": 434,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Dongin Choi, Subramani Surendran, Uk Sim*, \"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting: Toward Solar-Assisted Green Hydrogen Production\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
       "text": "Seonghyeon Park, Dongin Choi, Subramani Surendran, Uk Sim*, \"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting: Toward Solar-Assisted Green Hydrogen Production\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
@@ -50598,7 +50651,7 @@
       "date": "2026.11"
      },
      {
-      "num": 423,
+      "num": 433,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Tae-Yong An, Yoongu Lim, Uk Sim*, \"Electrochemical Ammonia Production via Nitrogen Reduction Using a Wadsley–Roth Structured Catalyst\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
       "text": "Seonghyeon Park, Tae-Yong An, Yoongu Lim, Uk Sim*, \"Electrochemical Ammonia Production via Nitrogen Reduction Using a Wadsley–Roth Structured Catalyst\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
@@ -50609,7 +50662,7 @@
       "date": "2026.11"
      },
      {
-      "num": 422,
+      "num": 432,
       "type": "Conference Presentation",
       "html": "Junho Shim, \"Machine Learning-Guided Design of Li-Rich NiFe/MnO2 Catalysts for Selective Nitrate-to-Ammonia Conversion\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
       "text": "Junho Shim, \"Machine Learning-Guided Design of Li-Rich NiFe/MnO2 Catalysts for Selective Nitrate-to-Ammonia Conversion\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
@@ -50620,7 +50673,7 @@
       "date": "2026.11"
      },
      {
-      "num": 421,
+      "num": 431,
       "type": "Conference Presentation",
       "html": "Junho Shim, \"Single-Atom Cu Sites Promoting Fast Iodine Conversion for High-Performance Zn–I2 Batteries\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
       "text": "Junho Shim, \"Single-Atom Cu Sites Promoting Fast Iodine Conversion for High-Performance Zn–I2 Batteries\", 2026.11, WCPEC-9 / GPVC 2026, Rep. of Korea",
@@ -50631,7 +50684,7 @@
       "date": "2026.11"
      },
      {
-      "num": 420,
+      "num": 430,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Uk Sim*, \"CoNiCuRu Multimetal Catalyst on MWCNT for Efficient Electrochemical Nitrate-to-Ammonia Conversion\", 2026.11, ENGE 2026, Rep. of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Uk Sim*, \"CoNiCuRu Multimetal Catalyst on MWCNT for Efficient Electrochemical Nitrate-to-Ammonia Conversion\", 2026.11, ENGE 2026, Rep. of Korea",
@@ -50642,7 +50695,7 @@
       "date": "2026.11"
      },
      {
-      "num": 419,
+      "num": 429,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Uk Sim*, \"High-Entropy Dichalcogenide for Efficient Urea Oxidation-Assisted Hydrogen Production through Anion Vacancy Engineering\", 2026.11, ENGE 2026, Rep. of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Uk Sim*, \"High-Entropy Dichalcogenide for Efficient Urea Oxidation-Assisted Hydrogen Production through Anion Vacancy Engineering\", 2026.11, ENGE 2026, Rep. of Korea",
@@ -50653,7 +50706,7 @@
       "date": "2026.11"
      },
      {
-      "num": 418,
+      "num": 428,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"High-Entropy AlFeCoNiCu Catalysts for Efficient Nitrate-to-Ammonia Conversion and Oxygen Evolution\", 2026.11, ENGE 2026, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"High-Entropy AlFeCoNiCu Catalysts for Efficient Nitrate-to-Ammonia Conversion and Oxygen Evolution\", 2026.11, ENGE 2026, Rep. of Korea",
@@ -50664,7 +50717,7 @@
       "date": "2026.11"
      },
      {
-      "num": 417,
+      "num": 427,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, TaeYong An, Kiho Bae, Uk Sim*, \"Surface Thiocyanate Reduction Generates Active Carbon Sites on Nickel Sulfide for Ammonia Electrosynthesis\", 2026.11, ENGE 2026, Rep. of Korea",
       "text": "Jinuk Choi, TaeYong An, Kiho Bae, Uk Sim*, \"Surface Thiocyanate Reduction Generates Active Carbon Sites on Nickel Sulfide for Ammonia Electrosynthesis\", 2026.11, ENGE 2026, Rep. of Korea",
@@ -50675,7 +50728,7 @@
       "date": "2026.11"
      },
      {
-      "num": 416,
+      "num": 426,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Uk Sim*, \"High-Entropy NiCuFeCoSn Electrocatalysts for Ammonia Oxidation Reaction\", 2026.11, ENGE 2026, Rep. of Korea",
       "text": "Jinuk Choi, Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Uk Sim*, \"High-Entropy NiCuFeCoSn Electrocatalysts for Ammonia Oxidation Reaction\", 2026.11, ENGE 2026, Rep. of Korea",
@@ -50686,7 +50739,7 @@
       "date": "2026.11"
      },
      {
-      "num": 415,
+      "num": 425,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Seonghyeon Park, Jinuk Choi, Uk Sim, \"Composition-Dependent NiCoO2 Microcube Electrodes for Energy-Efficient Electrochemical Nitrate-to-Ammonia Conversion\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Hyojung Lim, Seonghyeon Park, Jinuk Choi, Uk Sim, \"Composition-Dependent NiCoO2 Microcube Electrodes for Energy-Efficient Electrochemical Nitrate-to-Ammonia Conversion\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -50697,7 +50750,7 @@
       "date": "2026.11"
      },
      {
-      "num": 414,
+      "num": 424,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Seonghyeon Park, Uk Sim, \"Chalcogen Engineering of Mo-Based Dichalcogenides for Selective Nitrate-to-Ammonia Electrosynthesis\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Seonghyeon Park, Uk Sim, \"Chalcogen Engineering of Mo-Based Dichalcogenides for Selective Nitrate-to-Ammonia Electrosynthesis\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -50708,7 +50761,7 @@
       "date": "2026.11"
      },
      {
-      "num": 413,
+      "num": 423,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Seonghyeon Park, Uk Sim, \"High-Entropy Spinel Oxide as a Bifunctional Electrocatalyst for Nitrate-to-Ammonia Conversion\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Seonghyeon Park, Uk Sim, \"High-Entropy Spinel Oxide as a Bifunctional Electrocatalyst for Nitrate-to-Ammonia Conversion\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -50719,7 +50772,7 @@
       "date": "2026.11"
      },
      {
-      "num": 412,
+      "num": 422,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim, \"Multimetallic CoNiCuRu/MWCNT Catalysts for Electrochemical Ammonia Synthesis via Nitrate Reduction\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim, \"Multimetallic CoNiCuRu/MWCNT Catalysts for Electrochemical Ammonia Synthesis via Nitrate Reduction\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -50730,7 +50783,7 @@
       "date": "2026.11"
      },
      {
-      "num": 411,
+      "num": 421,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim, \"Anion-Vacancy-Rich High-Entropy Dichalcogenide as an Efficient Urea Oxidation Electrocatalyst for Hydrogen Production\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim, \"Anion-Vacancy-Rich High-Entropy Dichalcogenide as an Efficient Urea Oxidation Electrocatalyst for Hydrogen Production\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -50741,7 +50794,7 @@
       "date": "2026.11"
      },
      {
-      "num": 410,
+      "num": 420,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"Chalcogen-Modulated Mo-Based Catalysts for Electrochemical Nitrate Reduction to Ammonia\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"Chalcogen-Modulated Mo-Based Catalysts for Electrochemical Nitrate Reduction to Ammonia\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
@@ -50752,7 +50805,7 @@
       "date": "2026.10"
      },
      {
-      "num": 409,
+      "num": 419,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Gyoung Hwa Jeong, Uk Sim*, \"Composition-Dependent NiCoO2 Microcubes for Nitrate Reduction to Ammonia\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
       "text": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Gyoung Hwa Jeong, Uk Sim*, \"Composition-Dependent NiCoO2 Microcubes for Nitrate Reduction to Ammonia\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
@@ -50763,7 +50816,7 @@
       "date": "2026.10"
      },
      {
-      "num": 408,
+      "num": 418,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Uk Sim*, \"Anion-Vacancy-Rich High-Entropy Dichalcogenide for Accelerated Urea Oxidation and Energy-Efficient Hydrogen Production\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Uk Sim*, \"Anion-Vacancy-Rich High-Entropy Dichalcogenide for Accelerated Urea Oxidation and Energy-Efficient Hydrogen Production\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
@@ -50774,7 +50827,7 @@
       "date": "2026.10"
      },
      {
-      "num": 407,
+      "num": 417,
       "type": "Conference Presentation",
       "html": "Tae-Yong An, Uk Sim, \"Thiourea as a False-Positive and Promoter for Electrochemical Nitrogen Reduction on Nickel Sulfide\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
       "text": "Tae-Yong An, Uk Sim, \"Thiourea as a False-Positive and Promoter for Electrochemical Nitrogen Reduction on Nickel Sulfide\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
@@ -50785,7 +50838,7 @@
       "date": "2026.10"
      },
      {
-      "num": 406,
+      "num": 416,
       "type": "Conference Presentation",
       "html": "Junho Shim, Uk Sim*, \"Toward Electrocatalyst Screening for Electrosynthesis: Standalone Materials AI via Representation Transfer\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
       "text": "Junho Shim, Uk Sim*, \"Toward Electrocatalyst Screening for Electrosynthesis: Standalone Materials AI via Representation Transfer\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
@@ -50796,7 +50849,7 @@
       "date": "2026.10"
      },
      {
-      "num": 405,
+      "num": 415,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Uk Sim*, \"Single Atomic Cu Sites Enable Accelerated Iodine Conversion for High-Performance Zinc–Iodine Batteries\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
       "text": "Yoongu Lim, Uk Sim*, \"Single Atomic Cu Sites Enable Accelerated Iodine Conversion for High-Performance Zinc–Iodine Batteries\", 2026.10, Electrosynthesis Workshop 2026, Rep. of Korea",
@@ -50807,7 +50860,7 @@
       "date": "2026.10"
      },
      {
-      "num": 404,
+      "num": 414,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Tae-Yong An, Uk Sim, \"조성 제어 기반 마이크로큐브형 니켈-코발트 산화물 전극의 물질전달 향상을 통한 고효율 전기화학적 질산염-암모니아 전환\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
       "text": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Tae-Yong An, Uk Sim, \"조성 제어 기반 마이크로큐브형 니켈-코발트 산화물 전극의 물질전달 향상을 통한 고효율 전기화학적 질산염-암모니아 전환\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
@@ -50818,7 +50871,7 @@
       "date": "2026.10"
      },
      {
-      "num": 403,
+      "num": 413,
       "type": "Conference Presentation",
       "html": "Junho Shim, Seonghyeon Park, Tae-Yong An, Uk Sim, \"그린 수소 생산을 위한 선택적 전기화학적 질산염-암모니아 전환용 망간 산화물 상 리튬 부화 니켈-철 나노 합금의 데이터 주도형 기계학습 유도 설계\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
       "text": "Junho Shim, Seonghyeon Park, Tae-Yong An, Uk Sim, \"그린 수소 생산을 위한 선택적 전기화학적 질산염-암모니아 전환용 망간 산화물 상 리튬 부화 니켈-철 나노 합금의 데이터 주도형 기계학습 유도 설계\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
@@ -50829,7 +50882,7 @@
       "date": "2026.10"
      },
      {
-      "num": 402,
+      "num": 412,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Tae-Yong An, Uk Sim, \"Bifunctional MoSSe Electrocatalyst for Nitrate-to-Ammonia Conversion and Oxygen Evolution in a Zero-Gap System\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Tae-Yong An, Uk Sim, \"Bifunctional MoSSe Electrocatalyst for Nitrate-to-Ammonia Conversion and Oxygen Evolution in a Zero-Gap System\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
@@ -50840,7 +50893,7 @@
       "date": "2026.10"
      },
      {
-      "num": 401,
+      "num": 411,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Tae-Yong An, Uk Sim, \"Multimetallic CoNiCuRu/MWCNT Electrocatalysts for Efficient Nitrate-to-Ammonia Conversion under Ambient Conditions\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Tae-Yong An, Uk Sim, \"Multimetallic CoNiCuRu/MWCNT Electrocatalysts for Efficient Nitrate-to-Ammonia Conversion under Ambient Conditions\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
@@ -50851,7 +50904,7 @@
       "date": "2026.10"
      },
      {
-      "num": 400,
+      "num": 410,
       "type": "Conference Presentation",
       "html": "Tae-Yong An, Uk Sim, \"Hydration-Mediated Electronic Coupling Enables Tunable Narrow-Band Emission from Zeolite-Confined Lead Halide Quantum Dots\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
       "text": "Tae-Yong An, Uk Sim, \"Hydration-Mediated Electronic Coupling Enables Tunable Narrow-Band Emission from Zeolite-Confined Lead Halide Quantum Dots\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
@@ -50862,7 +50915,7 @@
       "date": "2026.10"
      },
      {
-      "num": 399,
+      "num": 409,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"탄소중립을 위한 폐질산염 활용 전기화학적 암모니아 생산 고엔트로피 촉매 개발\", 2026.10, Korean Institute of Metals and Materials (KIM) 2026 Fall Meeting, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"탄소중립을 위한 폐질산염 활용 전기화학적 암모니아 생산 고엔트로피 촉매 개발\", 2026.10, Korean Institute of Metals and Materials (KIM) 2026 Fall Meeting, Rep. of Korea",
@@ -50873,7 +50926,7 @@
       "date": "2026.10"
      },
      {
-      "num": 398,
+      "num": 408,
       "type": "Conference Presentation",
       "html": "Uk Sim, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production and System Integration\", 2026.10, Korean Institute of Metals and Materials (KIM) 2026 Fall Meeting, Rep. of Korea",
       "text": "Uk Sim, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production and System Integration\", 2026.10, Korean Institute of Metals and Materials (KIM) 2026 Fall Meeting, Rep. of Korea",
@@ -50884,7 +50937,7 @@
       "date": "2026.10"
      },
      {
-      "num": 397,
+      "num": 407,
       "type": "Invited Lecture",
       "html": "Uk Sim, Invited Lecture, Hanbat National University, 2026.09.17, Daejeon, Rep. of Korea",
       "text": "Uk Sim, Invited Lecture, Hanbat National University, 2026.09.17, Daejeon, Rep. of Korea",
@@ -50896,7 +50949,7 @@
       "text_ko": "한밭대학교 초청강의"
      },
      {
-      "num": 396,
+      "num": 406,
       "type": "Invited Lecture",
       "html": "Uk Sim, Lecture on Water Electrolysis, Hyundai Steel, 2026.09.11, Rep. of Korea",
       "text": "Uk Sim, Lecture on Water Electrolysis, Hyundai Steel, 2026.09.11, Rep. of Korea",
@@ -50908,7 +50961,7 @@
       "text_ko": "현대제철 수전해 강의"
      },
      {
-      "num": 395,
+      "num": 405,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production\", 2026.08.05, International Symposium of Hydrogen Energy Innovative Technology, Hong Kong",
       "text": "Uk Sim, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production\", 2026.08.05, International Symposium of Hydrogen Energy Innovative Technology, Hong Kong",
@@ -50919,7 +50972,7 @@
       "date": "2026.08.05"
      },
      {
-      "num": 394,
+      "num": 404,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production\", 2026.08.02-04, The 1st China-Korea Frontier Conference on Nano-Bio-Energy, China",
       "text": "Uk Sim, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production\", 2026.08.02-04, The 1st China-Korea Frontier Conference on Nano-Bio-Energy, China",
@@ -50930,7 +50983,7 @@
       "date": "2026.08.02-04"
      },
      {
-      "num": 393,
+      "num": 403,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Dong-Kyu Lee, Gyoung Hwa Jeong*, Uk Sim*, \"Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries\", 2026.08, PRICM 12, Australia",
       "text": "Yoongu Lim, Dong-Kyu Lee, Gyoung Hwa Jeong*, Uk Sim*, \"Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries\", 2026.08, PRICM 12, Australia",
@@ -50941,7 +50994,7 @@
       "date": "2026.08"
      },
      {
-      "num": 392,
+      "num": 402,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production\", 2026.07.06-08, Reconnecting and Exploring Collaboration between NANOTEC (Thailand) and SKKU/SAINT, Thailand",
       "text": "Uk Sim, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production\", 2026.07.06-08, Reconnecting and Exploring Collaboration between NANOTEC (Thailand) and SKKU/SAINT, Thailand",
@@ -50952,7 +51005,7 @@
       "date": "2026.07.06-08"
      },
      {
-      "num": 391,
+      "num": 401,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Uk Sim*, \"Microcube NiCoO2 Binder-Free Electrode with Enhanced Electrolyte Diffusion for Energy-Efficient Electroreduction of Nitrate to Ammonia\", 2026.07, NANO KOREA 2026, Rep. of Korea",
       "text": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Uk Sim*, \"Microcube NiCoO2 Binder-Free Electrode with Enhanced Electrolyte Diffusion for Energy-Efficient Electroreduction of Nitrate to Ammonia\", 2026.07, NANO KOREA 2026, Rep. of Korea",
@@ -50963,7 +51016,7 @@
       "date": "2026.07"
      },
      {
-      "num": 390,
+      "num": 400,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Kiho Bae, Uk Sim, \"Enhanced Electrochemical Ammonia Oxidation Using NiCu-Based Multimetallic Catalysts\", 2026.07, NANO KOREA 2026, Rep. of Korea",
       "text": "Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Kiho Bae, Uk Sim, \"Enhanced Electrochemical Ammonia Oxidation Using NiCu-Based Multimetallic Catalysts\", 2026.07, NANO KOREA 2026, Rep. of Korea",
@@ -50974,7 +51027,7 @@
       "date": "2026.07"
      },
      {
-      "num": 389,
+      "num": 399,
       "type": "Conference Presentation",
       "html": "Junho Shim, Seonghyeon Park, Uk Sim, \"Data Driven Machine Learning–Guided Design of Li-Rich NiFe Nano Alloys on Manganese Oxide for Selective Electrochemical Nitrate-to-Ammonia Conversion Towards Green Hydrogen Production\", 2026.07, NANO KOREA 2026, Rep. of Korea",
       "text": "Junho Shim, Seonghyeon Park, Uk Sim, \"Data Driven Machine Learning–Guided Design of Li-Rich NiFe Nano Alloys on Manganese Oxide for Selective Electrochemical Nitrate-to-Ammonia Conversion Towards Green Hydrogen Production\", 2026.07, NANO KOREA 2026, Rep. of Korea",
@@ -50985,7 +51038,19 @@
       "date": "2026.07"
      },
      {
-      "num": 388,
+      "num": 398,
+      "type": "Invited Seminar",
+      "html": "Uk Sim, Seminar, Military Logistics School, Daejeon Convention Center, 2026.06.09",
+      "text": "Uk Sim, Seminar, Military Logistics School, Daejeon Convention Center, 2026.06.09",
+      "invited": true,
+      "year": 2026,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2026.06.09",
+      "text_ko": "군수학교 전체 세미나 (대전컨벤션센터)"
+     },
+     {
+      "num": 397,
       "type": "Conference Presentation",
       "html": "Tae-Yong An, Kiho Bae, and Uk Sim*, \"Wadsley-Roth TiNb2O7@C Microsphere Electrocatalysts for Electrochemical Ammonia Synthesis\", 2026.05.31-06.04, GCIM 2026, Jeju, Rep of Korea",
       "text": "Tae-Yong An, Kiho Bae, and Uk Sim*, \"Wadsley-Roth TiNb2O7@C Microsphere Electrocatalysts for Electrochemical Ammonia Synthesis\", 2026.05.31-06.04, GCIM 2026, Jeju, Rep of Korea",
@@ -50993,7 +51058,19 @@
       "year": 2026
      },
      {
-      "num": 387,
+      "num": 396,
+      "type": "Invited Seminar",
+      "html": "Uk Sim, Invited Seminar, Konkuk University, online, 2026.05.27",
+      "text": "Uk Sim, Invited Seminar, Konkuk University, online, 2026.05.27",
+      "invited": true,
+      "year": 2026,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2026.05.27",
+      "text_ko": "건국대학교 초청 세미나 (온라인)"
+     },
+     {
+      "num": 395,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Gyoung Hwa Jeong, Kiho Bae, Uk Sim, \"MXene-Integrated Electrodes for Enhanced Stability in Non-Flammable Zinc-Halide Energy Storage\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "Yoongu Lim, Gyoung Hwa Jeong, Kiho Bae, Uk Sim, \"MXene-Integrated Electrodes for Enhanced Stability in Non-Flammable Zinc-Halide Energy Storage\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51004,7 +51081,7 @@
       "date": "2026.05"
      },
      {
-      "num": 386,
+      "num": 394,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Junho Shim, Kiho Bae, Uk Sim*, \"ML-Guided Design of Li-Rich NiFe/MnO2 Catalysts for Selective Nitrate-to-Ammonia Conversion\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "Yoongu Lim, Junho Shim, Kiho Bae, Uk Sim*, \"ML-Guided Design of Li-Rich NiFe/MnO2 Catalysts for Selective Nitrate-to-Ammonia Conversion\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51015,7 +51092,7 @@
       "date": "2026.05"
      },
      {
-      "num": 385,
+      "num": 393,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Gyoung Hwa Jeong, Uk Sim, \"Single-Atom Cu Catalysts Accelerating Iodine Redox Kinetics in Aqueous Zn–I2 Batteries\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "Yoongu Lim, Gyoung Hwa Jeong, Uk Sim, \"Single-Atom Cu Catalysts Accelerating Iodine Redox Kinetics in Aqueous Zn–I2 Batteries\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51026,7 +51103,7 @@
       "date": "2026.05"
      },
      {
-      "num": 384,
+      "num": 392,
       "type": "Conference Presentation",
       "html": "TaeYong An, Chanmin Jo, Jinho Hyun, Jinuk Choi, Hyojung Lim, Dongin Choi, Seonghyeon Park, Junho Shim, Yujin Jeong, Yujin Sim, Yu Rim Cho, Uk Sim, \"Ligand-Mediated Activation of Nickel Sulfide Electrocatalysts for Efficient Nitrogen Reduction\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "TaeYong An, Chanmin Jo, Jinho Hyun, Jinuk Choi, Hyojung Lim, Dongin Choi, Seonghyeon Park, Junho Shim, Yujin Jeong, Yujin Sim, Yu Rim Cho, Uk Sim, \"Ligand-Mediated Activation of Nickel Sulfide Electrocatalysts for Efficient Nitrogen Reduction\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51037,7 +51114,7 @@
       "date": "2026.05"
      },
      {
-      "num": 383,
+      "num": 391,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, TaeYong An, Uk Sim, \"Enhanced Electrochemical Ammonia Oxidation Using NiCu-based Multimetallic Catalysts\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "Minseo Jeon, TaeYong An, Uk Sim, \"Enhanced Electrochemical Ammonia Oxidation Using NiCu-based Multimetallic Catalysts\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51048,7 +51125,7 @@
       "date": "2026.05"
      },
      {
-      "num": 382,
+      "num": 390,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Uk Sim, \"Binder-Free NiCoO₂ Microcube Electrode for Enhanced Electrolyte Transport and Energy-Efficient Nitrate-to-Ammonia Electrosynthesis\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Uk Sim, \"Binder-Free NiCoO₂ Microcube Electrode for Enhanced Electrolyte Transport and Energy-Efficient Nitrate-to-Ammonia Electrosynthesis\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51059,7 +51136,7 @@
       "date": "2026.05"
      },
      {
-      "num": 381,
+      "num": 389,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, Uk Sim, \"AlFeCoNiCu High-Entropy Catalysts for Efficient Nitrate Reduction and Oxygen Evolution Reactions\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, Uk Sim, \"AlFeCoNiCu High-Entropy Catalysts for Efficient Nitrate Reduction and Oxygen Evolution Reactions\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51070,7 +51147,7 @@
       "date": "2026.05"
      },
      {
-      "num": 380,
+      "num": 388,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, Kiho Bae, Uk Sim, \"Design of Multimetal CoNiCuRu on MWCNTs for Electrochemical Ammonia Synthesis from Nitrate\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, Kiho Bae, Uk Sim, \"Design of Multimetal CoNiCuRu on MWCNTs for Electrochemical Ammonia Synthesis from Nitrate\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51081,7 +51158,7 @@
       "date": "2026.05"
      },
      {
-      "num": 379,
+      "num": 387,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, Uk Sim*, \"MoSSe with 1T Phase as an Efficient Catalyst for Electrochemical Nitrate-to-Ammonia Conversion\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, Uk Sim*, \"MoSSe with 1T Phase as an Efficient Catalyst for Electrochemical Nitrate-to-Ammonia Conversion\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51092,7 +51169,7 @@
       "date": "2026.05"
      },
      {
-      "num": 378,
+      "num": 386,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"High-Entropy MoCrSnSSe as an Electrocatalyst for Urea Oxidation Reaction\", 2026.05, GCIM 2026, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"High-Entropy MoCrSnSSe as an Electrocatalyst for Urea Oxidation Reaction\", 2026.05, GCIM 2026, Rep. of Korea",
@@ -51103,7 +51180,7 @@
       "date": "2026.05"
      },
      {
-      "num": 377,
+      "num": 385,
       "type": "Conference Presentation",
       "html": "TaeYong An, Dongin Choi, Kiho Bae*, Uk Sim*, \"Activation of N2 on Carbon-Substituted Sulfur Vacancies in Nickel Sulfide Electrocatalysts for Nitrogen Fixation\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
       "text": "TaeYong An, Dongin Choi, Kiho Bae*, Uk Sim*, \"Activation of N2 on Carbon-Substituted Sulfur Vacancies in Nickel Sulfide Electrocatalysts for Nitrogen Fixation\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
@@ -51114,7 +51191,7 @@
       "date": "2026.04"
      },
      {
-      "num": 376,
+      "num": 384,
       "type": "Conference Presentation",
       "html": "Junho Shim, Dongin Choi, Kiho Bae*, Uk Sim*, \"Machine Learning–Guided Design of Electrocatalyst for Selective Electrochemical Nitrate-to-Ammonia Conversion\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
       "text": "Junho Shim, Dongin Choi, Kiho Bae*, Uk Sim*, \"Machine Learning–Guided Design of Electrocatalyst for Selective Electrochemical Nitrate-to-Ammonia Conversion\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
@@ -51125,7 +51202,7 @@
       "date": "2026.04"
      },
      {
-      "num": 375,
+      "num": 383,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Dongin Choi, Kiho Bae*, Uk Sim*, \"Single-Atom Cu Sites for Accelerated Iodine Redox in Zn–I₂Batteries\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
       "text": "Yoongu Lim, Dongin Choi, Kiho Bae*, Uk Sim*, \"Single-Atom Cu Sites for Accelerated Iodine Redox in Zn–I₂Batteries\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
@@ -51136,7 +51213,7 @@
       "date": "2026.04"
      },
      {
-      "num": 374,
+      "num": 382,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Dongin Choi, Kiho Bae*, Uk Sim*, \"NiCu-based Multimetallic Catalysts for Electrochemical Ammonia Oxidation Reaction\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
       "text": "Minseo Jeon, Dongin Choi, Kiho Bae*, Uk Sim*, \"NiCu-based Multimetallic Catalysts for Electrochemical Ammonia Oxidation Reaction\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
@@ -51147,7 +51224,7 @@
       "date": "2026.04"
      },
      {
-      "num": 373,
+      "num": 381,
       "type": "Conference Presentation",
       "html": "Dongin Choi, Subramani Surendran, Uk Sim*, \"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting: Toward Solar-Assisted Green Hydrogen Production\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
       "text": "Dongin Choi, Subramani Surendran, Uk Sim*, \"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting: Toward Solar-Assisted Green Hydrogen Production\", 2026.04, Korean Solar Energy Society (KSES) 2026 Spring Meeting, Rep. of Korea",
@@ -51158,7 +51235,7 @@
       "date": "2026.04"
      },
      {
-      "num": 372,
+      "num": 380,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, Invited Talk (Taiwan–Korea), 2026.03.30",
       "text": "Uk Sim, Invited Talk (Taiwan–Korea), 2026.03.30",
@@ -51170,7 +51247,7 @@
       "text_ko": "대만–한국 초청발표"
      },
      {
-      "num": 371,
+      "num": 379,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Junho Shim, Hyojung Lim, Seonghyeon Park, Kiho Bae*, and Uk Sim*, \"Machine Learning–Guided Design of Li-Rich NiFe Nano-Alloys on Manganese Oxide for Selective Electrochemical Nitrate-to-Ammonia Conversion towards the solar-assisted green hydrogen production\", 2026.03.26~27, Korea Photovoltaic Society 2026, Pusan, Rep of Korea",
       "text": "Jinuk Choi, Junho Shim, Hyojung Lim, Seonghyeon Park, Kiho Bae*, and Uk Sim*, \"Machine Learning–Guided Design of Li-Rich NiFe Nano-Alloys on Manganese Oxide for Selective Electrochemical Nitrate-to-Ammonia Conversion towards the solar-assisted green hydrogen production\", 2026.03.26~27, Korea Photovoltaic Society 2026, Pusan, Rep of Korea",
@@ -51178,7 +51255,7 @@
       "year": 2026
      },
      {
-      "num": 370,
+      "num": 378,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Seonghyeon Park, Hyojung Lim, Gyoung Hwa Jeong, Junho Shim, Kiho Bae*, and Uk Sim*, \"Microcubic Shaped Nickel Cobalt Oxide as a Binder-Free Electrocatalyst for Solar-Assisted Nitrate Reduction to Ammonia\", 2026.03.26~27, Korea Photovoltaic Society 2026, Pusan, Rep of Korea",
       "text": "Jinuk Choi, Seonghyeon Park, Hyojung Lim, Gyoung Hwa Jeong, Junho Shim, Kiho Bae*, and Uk Sim*, \"Microcubic Shaped Nickel Cobalt Oxide as a Binder-Free Electrocatalyst for Solar-Assisted Nitrate Reduction to Ammonia\", 2026.03.26~27, Korea Photovoltaic Society 2026, Pusan, Rep of Korea",
@@ -51186,7 +51263,7 @@
       "year": 2026
      },
      {
-      "num": 369,
+      "num": 377,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Kiho Bae*, and Uk Sim*, \"Mo-Based Catalyst for Solar-Assisted Electrochemical Nitrate-to-Ammonia Conversion\", 2026.03.26~27, Korea Photovoltaic Society 2026, Pusan, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Kiho Bae*, and Uk Sim*, \"Mo-Based Catalyst for Solar-Assisted Electrochemical Nitrate-to-Ammonia Conversion\", 2026.03.26~27, Korea Photovoltaic Society 2026, Pusan, Rep of Korea",
@@ -51194,7 +51271,7 @@
       "year": 2026
      },
      {
-      "num": 368,
+      "num": 376,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, Kiho Bae*, and Uk Sim*, \"Design of a CoNiCuRu Multimetal Catalyst on MWCNTs for Solar-Assisted Electrochemical Ammonia Production\", 2026.03.26~27, Korea Photovoltaic Society 2026, Pusan, Rep of Korea",
       "text": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, Kiho Bae*, and Uk Sim*, \"Design of a CoNiCuRu Multimetal Catalyst on MWCNTs for Solar-Assisted Electrochemical Ammonia Production\", 2026.03.26~27, Korea Photovoltaic Society 2026, Pusan, Rep of Korea",
@@ -51202,7 +51279,7 @@
       "year": 2026
      },
      {
-      "num": 367,
+      "num": 375,
       "type": "Conference Presentation",
       "html": "Dongin Choi, Subramani Surendran, Kiho Bae*, Uk Sim*, \"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting: Toward Solar-Assisted Green Hydrogen Production\", 2026.03, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, Rep. of Korea",
       "text": "Dongin Choi, Subramani Surendran, Kiho Bae*, Uk Sim*, \"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting: Toward Solar-Assisted Green Hydrogen Production\", 2026.03, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, Rep. of Korea",
@@ -51213,7 +51290,7 @@
       "date": "2026.03"
      },
      {
-      "num": 366,
+      "num": 374,
       "type": "Conference Presentation",
       "html": "TaeYong An, Dongin Choi, Kiho Bae, Uk Sim, \"Electrochemical Reduction of Thiourea Creates Electron-Deficient Carbon Sites on Nickel Sulfide for Nitrogen Reduction toward Solar-Assisted Ammonia Synthesis\", 2026.03, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, Rep. of Korea",
       "text": "TaeYong An, Dongin Choi, Kiho Bae, Uk Sim, \"Electrochemical Reduction of Thiourea Creates Electron-Deficient Carbon Sites on Nickel Sulfide for Nitrogen Reduction toward Solar-Assisted Ammonia Synthesis\", 2026.03, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, Rep. of Korea",
@@ -51224,7 +51301,7 @@
       "date": "2026.03"
      },
      {
-      "num": 365,
+      "num": 373,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Dongin Choi, Dae Jun Moon, Dongjin Lee, Kiho Bae*, Gyoung Hwa Jeong*, Uk Sim*, \"Ultralong-Cycle Life Zinc–Iodine Batteries Enabled by Copper Single Atom Catalysts with Accelerated Iodine Redox Kinetics\", 2026.03, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, Rep. of Korea",
       "text": "Yoongu Lim, Dongin Choi, Dae Jun Moon, Dongjin Lee, Kiho Bae*, Gyoung Hwa Jeong*, Uk Sim*, \"Ultralong-Cycle Life Zinc–Iodine Batteries Enabled by Copper Single Atom Catalysts with Accelerated Iodine Redox Kinetics\", 2026.03, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, Rep. of Korea",
@@ -51235,7 +51312,7 @@
       "date": "2026.03"
      },
      {
-      "num": 364,
+      "num": 372,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Kiho Bae*, Uk Sim*, \"Sn-Containing High-Entropy Catalyst FeCoNiCuSn for Enhanced Electrochemical Ammonia Oxidation toward Solar-Assisted Green Hydrogen Production\", 2026.03, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, Rep. of Korea",
       "text": "Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Kiho Bae*, Uk Sim*, \"Sn-Containing High-Entropy Catalyst FeCoNiCuSn for Enhanced Electrochemical Ammonia Oxidation toward Solar-Assisted Green Hydrogen Production\", 2026.03, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, Rep. of Korea",
@@ -51246,7 +51323,7 @@
       "date": "2026.03"
      },
      {
-      "num": 363,
+      "num": 371,
       "type": "Conference Presentation",
       "html": "Tae-Yong An, Uk Sim, \" Ligand-Mediated Activation of Nickel Sulfide Electrocatalysts for Efficient Nitrogen Reduction \", 2026.02.05~06, Nano Convergence Conference 2026, Gwangju,  Gyeonggi-do, Rep of Korea",
       "text": "Tae-Yong An, Uk Sim, \" Ligand-Mediated Activation of Nickel Sulfide Electrocatalysts for Efficient Nitrogen Reduction \", 2026.02.05~06, Nano Convergence Conference 2026, Gwangju,  Gyeonggi-do, Rep of Korea",
@@ -51254,7 +51331,7 @@
       "year": 2026
      },
      {
-      "num": 362,
+      "num": 370,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Uk Sim, \"Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries\", 2026.02.05~06, Nano Convergence Conference 2026, Gwangju,  Gyeonggi-do, Rep of Korea",
       "text": "Yoongu Lim, Uk Sim, \"Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries\", 2026.02.05~06, Nano Convergence Conference 2026, Gwangju,  Gyeonggi-do, Rep of Korea",
@@ -51267,7 +51344,19 @@
     "year": 2025,
     "items": [
      {
-      "num": 361,
+      "num": 369,
+      "type": "Invited Talk",
+      "html": "Uk Sim, Invited Talk, Vexel, Gonjiam, 2025.12.02",
+      "text": "Uk Sim, Invited Talk, Vexel, Gonjiam, 2025.12.02",
+      "invited": true,
+      "year": 2025,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2025.12.02",
+      "text_ko": "벡셀 초청 발표 (곤지암)"
+     },
+     {
+      "num": 368,
       "type": "Conference Presentation",
       "html": "Tae-Yong An, Subramani Surendran, Uk Sim*, \"Efficient Electrochemical Nitrogen Reduction Utilizing the Wadsley-Roth Structures of TNO@C Microspheres at Ambient Conditions\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
       "text": "Tae-Yong An, Subramani Surendran, Uk Sim*, \"Efficient Electrochemical Nitrogen Reduction Utilizing the Wadsley-Roth Structures of TNO@C Microspheres at Ambient Conditions\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
@@ -51275,7 +51364,7 @@
       "year": 2025
      },
      {
-      "num": 360,
+      "num": 367,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"Embedding Single-Atom Catalysts in Activated Carbon for Enhancing Zn-I2 Battery Capacity\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"Embedding Single-Atom Catalysts in Activated Carbon for Enhancing Zn-I2 Battery Capacity\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
@@ -51283,7 +51372,7 @@
       "year": 2025
      },
      {
-      "num": 359,
+      "num": 366,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim*, \"MXene-based Electrode for High Performance Aqueous Zinc-Iodine Battery\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim*, \"MXene-based Electrode for High Performance Aqueous Zinc-Iodine Battery\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
@@ -51291,7 +51380,7 @@
       "year": 2025
      },
      {
-      "num": 358,
+      "num": 365,
       "type": "Conference Presentation",
       "html": "Juhwang Kim, Yoongu Lim, Gyoung Hwa Jeong, and Uk Sim*, \"Boosting Electrocatalytic Oxygen Evolution via Metal Valence Control in Binder-Free FeCoNi-LDH on Ni foam\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
       "text": "Juhwang Kim, Yoongu Lim, Gyoung Hwa Jeong, and Uk Sim*, \"Boosting Electrocatalytic Oxygen Evolution via Metal Valence Control in Binder-Free FeCoNi-LDH on Ni foam\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
@@ -51299,7 +51388,7 @@
       "year": 2025
      },
      {
-      "num": 357,
+      "num": 364,
       "type": "Conference Presentation",
       "html": "Dongin Choi, Subramani Surendran, Yoongu Lim, Uk Sim*, \"Synergistic Fe And Ni Nanostructured Catalysts For Enhanced Electrocatalytic Activity for Alkaline Water Splitting\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
       "text": "Dongin Choi, Subramani Surendran, Yoongu Lim, Uk Sim*, \"Synergistic Fe And Ni Nanostructured Catalysts For Enhanced Electrocatalytic Activity for Alkaline Water Splitting\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
@@ -51307,7 +51396,7 @@
       "year": 2025
      },
      {
-      "num": 356,
+      "num": 363,
       "type": "Conference Presentation",
       "html": "Shivraj Mahadik, Subramani Surendran, Yoongu Lim, Tae-Hoon Kim, and Uk Sim, \"Dynamic Hydrogen Evolution via Ni-MoN@NF Electrocatalyst for Efficient Alkaline Seawater Electrolysis\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
       "text": "Shivraj Mahadik, Subramani Surendran, Yoongu Lim, Tae-Hoon Kim, and Uk Sim, \"Dynamic Hydrogen Evolution via Ni-MoN@NF Electrocatalyst for Efficient Alkaline Seawater Electrolysis\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
@@ -51315,7 +51404,7 @@
       "year": 2025
      },
      {
-      "num": 355,
+      "num": 362,
       "type": "Conference Presentation",
       "html": "Junho Shim, Tae-Yong An, Uk Sim*, \"A Li-Rich Nickel-Iron Alloy on Manganese Oxide Heterostructure as a Highly Selective Electrocatalyst for Nitrate-to-Ammonia Conversion\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
       "text": "Junho Shim, Tae-Yong An, Uk Sim*, \"A Li-Rich Nickel-Iron Alloy on Manganese Oxide Heterostructure as a Highly Selective Electrocatalyst for Nitrate-to-Ammonia Conversion\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
@@ -51323,7 +51412,7 @@
       "year": 2025
      },
      {
-      "num": 354,
+      "num": 361,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Tae-Yong An, Uk Sim*, \"Selenium-doped nickel cobalt oxide as a binder-free electrocatalyst for nitrate reduction reaction to ammonia\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
       "text": "Seonghyeon Park, Tae-Yong An, Uk Sim*, \"Selenium-doped nickel cobalt oxide as a binder-free electrocatalyst for nitrate reduction reaction to ammonia\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
@@ -51331,7 +51420,7 @@
       "year": 2025
      },
      {
-      "num": 353,
+      "num": 360,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Tae-Yong An, Chanmin Jo, Gyoung Hwa Jeong, Uk Sim*, \"FeCoNiCuSn High-Entropy Catalyst with Sn Synergy for Electrochemical Ammonia Oxidation Reaction\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
       "text": "Minseo Jeon, Tae-Yong An, Chanmin Jo, Gyoung Hwa Jeong, Uk Sim*, \"FeCoNiCuSn High-Entropy Catalyst with Sn Synergy for Electrochemical Ammonia Oxidation Reaction\", 2025. 11. 05~07, 2025 KSES Annual Autumn Conference, Yeosu, Rep of Korea",
@@ -51339,7 +51428,7 @@
       "year": 2025
      },
      {
-      "num": 352,
+      "num": 359,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, Gyeong Hwa Jeong, Dae-kyo Oh, Sangmin Ha, Young-Hoon Yun, Uk Sim, \"Electrochemical Ammonia Oxidation Using FeCoNiCuSn High-Entropy Catalyst Synthesized in Various Solvents\", 2025.11, ICMSET 2025, Japan",
       "text": "Minseo Jeon, Chanmin Jo, Gyeong Hwa Jeong, Dae-kyo Oh, Sangmin Ha, Young-Hoon Yun, Uk Sim, \"Electrochemical Ammonia Oxidation Using FeCoNiCuSn High-Entropy Catalyst Synthesized in Various Solvents\", 2025.11, ICMSET 2025, Japan",
@@ -51350,7 +51439,7 @@
       "date": "2025.11"
      },
      {
-      "num": 351,
+      "num": 358,
       "type": "Conference Presentation",
       "html": "\"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting\", 2025.11, Korean Electrochemical Society (KECS) 2025 Fall Meeting, Rep. of Korea",
       "text": "\"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting\", 2025.11, Korean Electrochemical Society (KECS) 2025 Fall Meeting, Rep. of Korea",
@@ -51361,7 +51450,7 @@
       "date": "2025.11"
      },
      {
-      "num": 350,
+      "num": 357,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Uk Sim*, \"High-Entropy Catalyst FeCoNiCuSn Synthesized under Various Solvent Conditions for Electrochemical Ammonia Oxidation\", 2025. 10. 29~31, Fall Annual Conference of KIM, 2025, Gwangju, Rep of Korea",
       "text": "Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Uk Sim*, \"High-Entropy Catalyst FeCoNiCuSn Synthesized under Various Solvent Conditions for Electrochemical Ammonia Oxidation\", 2025. 10. 29~31, Fall Annual Conference of KIM, 2025, Gwangju, Rep of Korea",
@@ -51369,7 +51458,7 @@
       "year": 2025
      },
      {
-      "num": 349,
+      "num": 356,
       "type": "Conference Presentation",
       "html": "Tae-Yong An, *Yoongu Lim, Subramani Surendran, Uk Sim*, \"Efficient Electrochemical Nitrogen Reduction Utilizing the Wadsley-Roth Structures of TNO@C Microspheres at Ambient Conditions\", 2025. 10. 15~17, 2025 Fall Meeting of the Korean Ceramic Society, Seoul, Rep of Korea",
       "text": "Tae-Yong An, *Yoongu Lim, Subramani Surendran, Uk Sim*, \"Efficient Electrochemical Nitrogen Reduction Utilizing the Wadsley-Roth Structures of TNO@C Microspheres at Ambient Conditions\", 2025. 10. 15~17, 2025 Fall Meeting of the Korean Ceramic Society, Seoul, Rep of Korea",
@@ -51377,7 +51466,7 @@
       "year": 2025
      },
      {
-      "num": 348,
+      "num": 355,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Juhwang Kim, Dong-Kyu Lee, Gyoung Hwa Jeong, Uk Sim*, \"Enhanced Oxygen Evolution Performance via Growth of Binder-Free CoFeNi-LDH on Ni Foam\", 2025. 10. 15~17, 2025 Fall Meeting of the Korean Ceramic Society, Seoul, Rep of Korea",
       "text": "Yoongu Lim, Juhwang Kim, Dong-Kyu Lee, Gyoung Hwa Jeong, Uk Sim*, \"Enhanced Oxygen Evolution Performance via Growth of Binder-Free CoFeNi-LDH on Ni Foam\", 2025. 10. 15~17, 2025 Fall Meeting of the Korean Ceramic Society, Seoul, Rep of Korea",
@@ -51385,7 +51474,7 @@
       "year": 2025
      },
      {
-      "num": 347,
+      "num": 354,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Yoongu Lim, Uk Sim*, \"Electrochemical Urea Electrolysis with NiCoFeMnV Catalyst for Efficient Hydrogen Production\", 2025. 10. 15~17, 2025 Fall Meeting of the Korean Ceramic Society, Seoul, Rep of Korea",
       "text": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Yoongu Lim, Uk Sim*, \"Electrochemical Urea Electrolysis with NiCoFeMnV Catalyst for Efficient Hydrogen Production\", 2025. 10. 15~17, 2025 Fall Meeting of the Korean Ceramic Society, Seoul, Rep of Korea",
@@ -51393,7 +51482,19 @@
       "year": 2025
      },
      {
-      "num": 346,
+      "num": 353,
+      "type": "Invited Seminar",
+      "html": "Uk Sim, Battery Seminar, Guro, Seoul, 2025.09.24",
+      "text": "Uk Sim, Battery Seminar, Guro, Seoul, 2025.09.24",
+      "invited": true,
+      "year": 2025,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2025.09.24",
+      "text_ko": "배터리 세미나 (서울 구로)"
+     },
+     {
+      "num": 352,
       "type": "Invited Seminar",
       "html": "Uk Sim, Hydrogen Seminar, Samsung Advanced Institute of Technology (SAIT), 2025.09.11, Rep. of Korea",
       "text": "Uk Sim, Hydrogen Seminar, Samsung Advanced Institute of Technology (SAIT), 2025.09.11, Rep. of Korea",
@@ -51405,7 +51506,19 @@
       "text_ko": "삼성종합기술원(SAIT) 수소 세미나 발표"
      },
      {
-      "num": 345,
+      "num": 351,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, Invited Lecture, Executive Program, Chonnam National University, 2025.09.09",
+      "text": "Uk Sim, Invited Lecture, Executive Program, Chonnam National University, 2025.09.09",
+      "invited": true,
+      "year": 2025,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2025.09.09",
+      "text_ko": "전남대학교 최고경영자과정 초청강의"
+     },
+     {
+      "num": 350,
       "type": "Conference Presentation",
       "html": "Yongjun Lee, Shivraj Mahadik, Subramani Surendran, Tae-Hoon Kim*, Uk Sim*, \"Nickel Iron Phosphide/oxyhydroxide Heterostructure for Oxygen Evolution Reaction in AEMWE\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Yongjun Lee, Shivraj Mahadik, Subramani Surendran, Tae-Hoon Kim*, Uk Sim*, \"Nickel Iron Phosphide/oxyhydroxide Heterostructure for Oxygen Evolution Reaction in AEMWE\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51413,7 +51526,7 @@
       "year": 2025
      },
      {
-      "num": 344,
+      "num": 349,
       "type": "Conference Presentation",
       "html": "Yongjun Lee, Jihoon Yoo, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim*, \"Atomic Site Engineering on Carbon for High-Capcity Zn–I₂ Batteries\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Yongjun Lee, Jihoon Yoo, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim*, \"Atomic Site Engineering on Carbon for High-Capcity Zn–I₂ Batteries\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51421,7 +51534,7 @@
       "year": 2025
      },
      {
-      "num": 343,
+      "num": 348,
       "type": "Conference Presentation",
       "html": "Yongjun Lee, Ju Hwang Kim, Gyoung Hwa Jeong, Uk Sim*, \"Direct Growth and Valence State Controlled NiCoFe-LDH for Boosting OER Activity\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Yongjun Lee, Ju Hwang Kim, Gyoung Hwa Jeong, Uk Sim*, \"Direct Growth and Valence State Controlled NiCoFe-LDH for Boosting OER Activity\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51429,7 +51542,7 @@
       "year": 2025
      },
      {
-      "num": 342,
+      "num": 347,
       "type": "Conference Presentation",
       "html": "Dongin Choi, Subramani Surendran, Uk Sim*, \"Synergistic Fe And Ni Nanostructured Catalysts For Enhanced Electrocatalytic Activity for Alkaline Water Splitting\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Dongin Choi, Subramani Surendran, Uk Sim*, \"Synergistic Fe And Ni Nanostructured Catalysts For Enhanced Electrocatalytic Activity for Alkaline Water Splitting\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51437,7 +51550,7 @@
       "year": 2025
      },
      {
-      "num": 341,
+      "num": 346,
       "type": "Conference Presentation",
       "html": "Jinho Hyun, Dongin Choi, Uk Sim*, \"High Entropy Oxide For Oxygen Evolution Reaction\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Jinho Hyun, Dongin Choi, Uk Sim*, \"High Entropy Oxide For Oxygen Evolution Reaction\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51445,7 +51558,7 @@
       "year": 2025
      },
      {
-      "num": 340,
+      "num": 345,
       "type": "Conference Presentation",
       "html": "Junho Shim, Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, Uk Sim*, \"AlFeCoNiCu High-Entropy Alloy(HEA) and Oxide(HEO) Catalysts For Electrochemical Ammonia Production\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Junho Shim, Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, Uk Sim*, \"AlFeCoNiCu High-Entropy Alloy(HEA) and Oxide(HEO) Catalysts For Electrochemical Ammonia Production\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51453,7 +51566,7 @@
       "year": 2025
      },
      {
-      "num": 339,
+      "num": 344,
       "type": "Conference Presentation",
       "html": "Junho Shim, Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, Uk Sim*, \"A Li-Rich Nickel-Iron alloy on Manganese Oxide Heterostructure as a Highly Selective Electrocatalysts for Nitrate-to-Ammonia Conversion\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Junho Shim, Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, Uk Sim*, \"A Li-Rich Nickel-Iron alloy on Manganese Oxide Heterostructure as a Highly Selective Electrocatalysts for Nitrate-to-Ammonia Conversion\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51461,7 +51574,7 @@
       "year": 2025
      },
      {
-      "num": 338,
+      "num": 343,
       "type": "Conference Presentation",
       "html": "Junho Shim, Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim*, \"High-Entropy Transition Metal Dichalcogenides as Efficient Catalysts for Urea Electro-Oxidation\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Junho Shim, Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim*, \"High-Entropy Transition Metal Dichalcogenides as Efficient Catalysts for Urea Electro-Oxidation\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51469,7 +51582,7 @@
       "year": 2025
      },
      {
-      "num": 337,
+      "num": 342,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Hyojung LIM, and Uk Sim*, \"Selenium-doped nickel cobalt oxide as a Binder-Free Electrocatalyst for Nitrate Reduction to Ammonia\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Seonghyeon Park, Hyojung LIM, and Uk Sim*, \"Selenium-doped nickel cobalt oxide as a Binder-Free Electrocatalyst for Nitrate Reduction to Ammonia\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51477,7 +51590,7 @@
       "year": 2025
      },
      {
-      "num": 336,
+      "num": 341,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Gyoung Hwa Jeong, and Uk Sim*, \"Quaternary Alloy on MWCNT Catalyst for Electrochemical Ammonia Production from Nitrate\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Jinuk Choi, Gyoung Hwa Jeong, and Uk Sim*, \"Quaternary Alloy on MWCNT Catalyst for Electrochemical Ammonia Production from Nitrate\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51485,7 +51598,7 @@
       "year": 2025
      },
      {
-      "num": 335,
+      "num": 340,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Junho Shim, and Uk Sim*, \"Electrochemical Ammonia Production Using Composition-Adjusted Molybdenum Sulfide Selenide on Reduced Graphene Oxide as Catalysts\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Junho Shim, and Uk Sim*, \"Electrochemical Ammonia Production Using Composition-Adjusted Molybdenum Sulfide Selenide on Reduced Graphene Oxide as Catalysts\", 2025. 09. 01~03, Global Photovoltaic Conference 2025, Daejeon, Rep of Korea",
@@ -51493,7 +51606,7 @@
       "year": 2025
      },
      {
-      "num": 334,
+      "num": 339,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Uk Sim, \"Electrochemical Urea Electrolysis with NiCoFeMnV Catalyst for Efficient Hydrogen Production\", 2025.07.28-08.01, JKMST 2025, Tokyo, Japan",
       "text": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Uk Sim, \"Electrochemical Urea Electrolysis with NiCoFeMnV Catalyst for Efficient Hydrogen Production\", 2025.07.28-08.01, JKMST 2025, Tokyo, Japan",
@@ -51501,7 +51614,7 @@
       "year": 2025
      },
      {
-      "num": 333,
+      "num": 338,
       "type": "Conference Presentation",
       "html": "Joohyun Kim, Yoongu Lim, Gyoung Hwa Jeong, and Uk Sim, \"Enhanced Photo and Electrochemical Catalysis with Facile Microwave Assisted Synthesis of Black Titanium Dioxide Nanoparticles\", 2025.07.02-04, 2025 NanoKorea, KINTEX, Ilsan, Rep. of Korea.",
       "text": "Joohyun Kim, Yoongu Lim, Gyoung Hwa Jeong, and Uk Sim, \"Enhanced Photo and Electrochemical Catalysis with Facile Microwave Assisted Synthesis of Black Titanium Dioxide Nanoparticles\", 2025.07.02-04, 2025 NanoKorea, KINTEX, Ilsan, Rep. of Korea.",
@@ -51509,7 +51622,7 @@
       "year": 2025
      },
      {
-      "num": 332,
+      "num": 337,
       "type": "Conference Presentation",
       "html": "Juhwang Kim, Yoongu Lim, Gyoung Hwa Jeong, and Uk Sim, \"Enhanced Electrocatalytic Activity of Binder-Free CoFeNi-LDH on Ni Foam for Oxygen Evolution Reaction\", 2025.07.02-04, 2025 NanoKorea, KINTEX, Ilsan, Rep. of Korea.",
       "text": "Juhwang Kim, Yoongu Lim, Gyoung Hwa Jeong, and Uk Sim, \"Enhanced Electrocatalytic Activity of Binder-Free CoFeNi-LDH on Ni Foam for Oxygen Evolution Reaction\", 2025.07.02-04, 2025 NanoKorea, KINTEX, Ilsan, Rep. of Korea.",
@@ -51517,7 +51630,7 @@
       "year": 2025
      },
      {
-      "num": 331,
+      "num": 336,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Yoongu Lim, Minseo Jeon, Gyoung Hwa Jeong, and Uk Sim, \"Urea-Assisted Water Electrolysis using NiCoFeMnV Catalyst for Hydrogen Production\", 2025.07.02-04, 2025 NanoKorea, KINTEX, Ilsan, Rep. of Korea.",
       "text": "Chanmin Jo, Yoongu Lim, Minseo Jeon, Gyoung Hwa Jeong, and Uk Sim, \"Urea-Assisted Water Electrolysis using NiCoFeMnV Catalyst for Hydrogen Production\", 2025.07.02-04, 2025 NanoKorea, KINTEX, Ilsan, Rep. of Korea.",
@@ -51525,7 +51638,7 @@
       "year": 2025
      },
      {
-      "num": 330,
+      "num": 335,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"Integration of Atomic-Level Catalyst onto Porous Carbon to Enhance Zinc-Iodine Battery Performances\", 2025.07.02-04, 2025 NanoKorea, KINTEX, Ilsan, Rep. of Korea.",
       "text": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"Integration of Atomic-Level Catalyst onto Porous Carbon to Enhance Zinc-Iodine Battery Performances\", 2025.07.02-04, 2025 NanoKorea, KINTEX, Ilsan, Rep. of Korea.",
@@ -51533,7 +51646,7 @@
       "year": 2025
      },
      {
-      "num": 329,
+      "num": 334,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Uk Sim*, \"CoNiCuRu/MWCNT Catalyst Achieving 43.3% Energy Efficiency for Electrochemical Ammonia Production from Nitrate\", 2025.06.23-25, 2025 Materials Electrochemistry Division Summer Workshop, Gwangju, Rep. of Korea",
       "text": "Jinuk Choi, Uk Sim*, \"CoNiCuRu/MWCNT Catalyst Achieving 43.3% Energy Efficiency for Electrochemical Ammonia Production from Nitrate\", 2025.06.23-25, 2025 Materials Electrochemistry Division Summer Workshop, Gwangju, Rep. of Korea",
@@ -51541,7 +51654,7 @@
       "year": 2025
      },
      {
-      "num": 328,
+      "num": 333,
       "type": "Conference Presentation",
       "html": "Ju hwang Kim, Gyoung Hwa Jeong, Uk Sim*, \"Binder-Free CoFeNi-LDH on Nickel Foam via Metal Valence Control for Enhanced Oxygen Evolution Reaction\", 2025.06.15-19, GCIM 2025, Jeju, Rep of Korea",
       "text": "Ju hwang Kim, Gyoung Hwa Jeong, Uk Sim*, \"Binder-Free CoFeNi-LDH on Nickel Foam via Metal Valence Control for Enhanced Oxygen Evolution Reaction\", 2025.06.15-19, GCIM 2025, Jeju, Rep of Korea",
@@ -51549,7 +51662,7 @@
       "year": 2025
      },
      {
-      "num": 327,
+      "num": 332,
       "type": "Conference Presentation",
       "html": "Jihun Yoo, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim*, \"High-Capacity Zn–I₂ Batteries via Atomic Sites on Carbon Material\", 2025.06.15-19, GCIM 2025, Jeju, Rep of Korea",
       "text": "Jihun Yoo, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim*, \"High-Capacity Zn–I₂ Batteries via Atomic Sites on Carbon Material\", 2025.06.15-19, GCIM 2025, Jeju, Rep of Korea",
@@ -51557,7 +51670,7 @@
       "year": 2025
      },
      {
-      "num": 326,
+      "num": 331,
       "type": "Conference Presentation",
       "html": "Shivraj Mahadik, Subramani Surendran, Yoongu Lim, Tae-Hoon Kim, and Uk Sim, \"Dynamic Evolution of Molybdenum in Ni-Mon@NF Electrocatalyst for Alkaline Seawater Electrolysis\", 2025.05.18-22, ECS 247 Meeting, Montreal, Canada",
       "text": "Shivraj Mahadik, Subramani Surendran, Yoongu Lim, Tae-Hoon Kim, and Uk Sim, \"Dynamic Evolution of Molybdenum in Ni-Mon@NF Electrocatalyst for Alkaline Seawater Electrolysis\", 2025.05.18-22, ECS 247 Meeting, Montreal, Canada",
@@ -51565,7 +51678,7 @@
       "year": 2025
      },
      {
-      "num": 325,
+      "num": 330,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"Atomic-Level Catalyst Engineering for High-Performance Zinc-Iodine Batteries\", 2025.05.18-22, ECS 247 Meeting, Montreal, Canada",
       "text": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"Atomic-Level Catalyst Engineering for High-Performance Zinc-Iodine Batteries\", 2025.05.18-22, ECS 247 Meeting, Montreal, Canada",
@@ -51573,7 +51686,7 @@
       "year": 2025
      },
      {
-      "num": 324,
+      "num": 329,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"MXene-Based Electrode for Next-Generation Non-Flammable Aqueous Zinc Halide Battery\", 2025.05.18-22, ECS 247 Meeting, Montreal, Canada",
       "text": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"MXene-Based Electrode for Next-Generation Non-Flammable Aqueous Zinc Halide Battery\", 2025.05.18-22, ECS 247 Meeting, Montreal, Canada",
@@ -51581,7 +51694,31 @@
       "year": 2025
      },
      {
-      "num": 323,
+      "num": 328,
+      "type": "Invited Talk",
+      "html": "Uk Sim, Invited Talk, Wiley Forum, 2025.05.09",
+      "text": "Uk Sim, Invited Talk, Wiley Forum, 2025.05.09",
+      "invited": true,
+      "year": 2025,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2025.05.09",
+      "text_ko": "Wiley 포럼 발표"
+     },
+     {
+      "num": 327,
+      "type": "Invited Seminar",
+      "html": "Uk Sim, Seminar on Advancing the Military Logistics Support System, Hana Convention Center, Daejeon University, 2025.04.24",
+      "text": "Uk Sim, Seminar on Advancing the Military Logistics Support System, Hana Convention Center, Daejeon University, 2025.04.24",
+      "invited": true,
+      "year": 2025,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2025.04.24",
+      "text_ko": "군수지원체계 발전 세미나 (대전대학교 하나컨벤션)"
+     },
+     {
+      "num": 326,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, Tae-Hoon Kim, Hyunjung Park, and Uk Sim*, \"CoNiCuRu on MWCNT Catalyst for Electrochemical Ammonia Synthesis from Nitrate Under Ambient Condition\", 2025.04.23-25, The Korean Institute of Metals and Materials, Jeju, Rep of Korea",
       "text": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, Tae-Hoon Kim, Hyunjung Park, and Uk Sim*, \"CoNiCuRu on MWCNT Catalyst for Electrochemical Ammonia Synthesis from Nitrate Under Ambient Condition\", 2025.04.23-25, The Korean Institute of Metals and Materials, Jeju, Rep of Korea",
@@ -51589,7 +51726,7 @@
       "year": 2025
      },
      {
-      "num": 322,
+      "num": 325,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Junho Shim, and Uk Sim*, \"Electrochemical Urea Oxidation Using High-Entropy Transition Metal Dichalcogenide Catalysts\", 2025.04.23-25, The Korean Institute of Metals and Materials, Jeju, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Junho Shim, and Uk Sim*, \"Electrochemical Urea Oxidation Using High-Entropy Transition Metal Dichalcogenide Catalysts\", 2025.04.23-25, The Korean Institute of Metals and Materials, Jeju, Rep of Korea",
@@ -51597,7 +51734,7 @@
       "year": 2025
      },
      {
-      "num": 321,
+      "num": 324,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, Gyeong Hwa Jeong, Uk Sim*, \"Ammonia Oxidation Performance Using FeCoNiCuSn Medium-Entropy Catalyst for Assisted Water Electrolysis\", 2025.04.02-04, The Korea Electrochemical Society, Jeju, Rep. of Korea",
       "text": "Minseo Jeon, Chanmin Jo, Gyeong Hwa Jeong, Uk Sim*, \"Ammonia Oxidation Performance Using FeCoNiCuSn Medium-Entropy Catalyst for Assisted Water Electrolysis\", 2025.04.02-04, The Korea Electrochemical Society, Jeju, Rep. of Korea",
@@ -51605,7 +51742,7 @@
       "year": 2025
      },
      {
-      "num": 320,
+      "num": 323,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Gyeong Hwa Jeong, Uk Sim*, \"Efficient Electrochemical Urea Electrolysis with NiCoFeMnV Entropy Catalyst for Hydrogen Generation\", 2025.04.02-04, The Korea Electrochemical Society, Jeju, Rep. of Korea",
       "text": "Chanmin Jo, Minseo Jeon, Gyeong Hwa Jeong, Uk Sim*, \"Efficient Electrochemical Urea Electrolysis with NiCoFeMnV Entropy Catalyst for Hydrogen Generation\", 2025.04.02-04, The Korea Electrochemical Society, Jeju, Rep. of Korea",
@@ -51613,7 +51750,7 @@
       "year": 2025
      },
      {
-      "num": 319,
+      "num": 322,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Gyeong Hwa Jeong, Uk Sim*, \"Ammonia-assisted Water Electrolysis Utilizing The Synergistic Effect of Ni and Cu for Hydrogen Production\", 2025.04.02-04, The Korea Electrochemical Society, Jeju, Rep. of Korea",
       "text": "Chanmin Jo, Minseo Jeon, Gyeong Hwa Jeong, Uk Sim*, \"Ammonia-assisted Water Electrolysis Utilizing The Synergistic Effect of Ni and Cu for Hydrogen Production\", 2025.04.02-04, The Korea Electrochemical Society, Jeju, Rep. of Korea",
@@ -51621,7 +51758,7 @@
       "year": 2025
      },
      {
-      "num": 318,
+      "num": 321,
       "type": "Conference Presentation",
       "html": "Juhwang Kim, Gyoung Hwa Jeong, Uk Sim, \"Engineering Binder-Free CoFeNi Layered Double Hydroxides for Oxygen Evolution Reaction\", 2025.04, Korean Ceramic Society (KCerS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Juhwang Kim, Gyoung Hwa Jeong, Uk Sim, \"Engineering Binder-Free CoFeNi Layered Double Hydroxides for Oxygen Evolution Reaction\", 2025.04, Korean Ceramic Society (KCerS) 2025 Spring Meeting, Rep. of Korea",
@@ -51632,7 +51769,7 @@
       "date": "2025.04"
      },
      {
-      "num": 317,
+      "num": 320,
       "type": "Conference Presentation",
       "html": "Jihun Yoo, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim*, \"Optimizing Zn–I₂ Battery Performance through Single-Atom Catalysts on Carbon\", 2025.03.27-28, Korea Photovoltaic Society, Busan, Rep of Korea",
       "text": "Jihun Yoo, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim*, \"Optimizing Zn–I₂ Battery Performance through Single-Atom Catalysts on Carbon\", 2025.03.27-28, Korea Photovoltaic Society, Busan, Rep of Korea",
@@ -51640,7 +51777,7 @@
       "year": 2025
      },
      {
-      "num": 316,
+      "num": 319,
       "type": "Conference Presentation",
       "html": "Joo hyun Kim, Na Kyung Kwak, Gyoung Hwa Jeong, Uk Sim*, \"A facile Microwave-assisted synthesis of Black Titanium Dioxide (B-TiO2) nanoparticles : Enhanced Photo and electrochemical catalytic applications\", 2025.03.27-28, Korea Photovoltaic Society, Busan, Rep of Korea",
       "text": "Joo hyun Kim, Na Kyung Kwak, Gyoung Hwa Jeong, Uk Sim*, \"A facile Microwave-assisted synthesis of Black Titanium Dioxide (B-TiO2) nanoparticles : Enhanced Photo and electrochemical catalytic applications\", 2025.03.27-28, Korea Photovoltaic Society, Busan, Rep of Korea",
@@ -51648,7 +51785,7 @@
       "year": 2025
      },
      {
-      "num": 315,
+      "num": 318,
       "type": "Conference Presentation",
       "html": "Jinuk Choi,  Hyojung Lim, Joohyun Kim, Gyoung Hwa Jeong, Uk Sim*, \"High-Entropy Alloy and Oxide Catalysts for Electrochemical Ammonia Synthesis and Oxygen Evolution Reaction\", 2025.03.27-28, Korea Photovoltaic Society, Busan, Rep of Korea",
       "text": "Jinuk Choi,  Hyojung Lim, Joohyun Kim, Gyoung Hwa Jeong, Uk Sim*, \"High-Entropy Alloy and Oxide Catalysts for Electrochemical Ammonia Synthesis and Oxygen Evolution Reaction\", 2025.03.27-28, Korea Photovoltaic Society, Busan, Rep of Korea",
@@ -51656,7 +51793,7 @@
       "year": 2025
      },
      {
-      "num": 314,
+      "num": 317,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Joo hyun Kim, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, Uk Sim*, \"MoSSe/rGO as an Efficient Catalyst for Electrochemical Nitrate Reduction to Ammonia\", 2025.03.27-28, Korea Photovoltaic Society, Busan, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Joo hyun Kim, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, Uk Sim*, \"MoSSe/rGO as an Efficient Catalyst for Electrochemical Nitrate Reduction to Ammonia\", 2025.03.27-28, Korea Photovoltaic Society, Busan, Rep of Korea",
@@ -51664,7 +51801,7 @@
       "year": 2025
      },
      {
-      "num": 313,
+      "num": 316,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Song Yeul Lee, Kyoungsuk Jin, Yong Il Park, Uk Sim, \"Upconversion Nanoparticles with ZnFe2O4 and TiO2 for Improved PEC System via Expanding Absorption Spectrum\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Song Yeul Lee, Kyoungsuk Jin, Yong Il Park, Uk Sim, \"Upconversion Nanoparticles with ZnFe2O4 and TiO2 for Improved PEC System via Expanding Absorption Spectrum\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
@@ -51675,7 +51812,7 @@
       "date": "2025.03"
      },
      {
-      "num": 312,
+      "num": 315,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Min Seo Yu, Jihun Yoo, Kyoungsuk Jin, Mi-Kyung Han, Uk Sim, \"Synergistic Interaction of MoS2 on La2Zr2O7 Nanofibers for PEC Nitrogen Reduction\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Yoongu Lim, Min Seo Yu, Jihun Yoo, Kyoungsuk Jin, Mi-Kyung Han, Uk Sim, \"Synergistic Interaction of MoS2 on La2Zr2O7 Nanofibers for PEC Nitrogen Reduction\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
@@ -51686,7 +51823,7 @@
       "date": "2025.03"
      },
      {
-      "num": 311,
+      "num": 314,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Subramani Surendran, Jihun Yoo, Min-Cheol Kim, Jung Kyu Kim, Uk Sim, \"Effective Electrochemical Ammonia Oxidation and Hydrogen Production Through Integration of Ni2P and N-doped Carbon\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Chanmin Jo, Subramani Surendran, Jihun Yoo, Min-Cheol Kim, Jung Kyu Kim, Uk Sim, \"Effective Electrochemical Ammonia Oxidation and Hydrogen Production Through Integration of Ni2P and N-doped Carbon\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
@@ -51697,7 +51834,7 @@
       "date": "2025.03"
      },
      {
-      "num": 310,
+      "num": 313,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"Enhanced Ammonia-Assisted Water Electrolysis for Hydrogen Production Using FeCoNiCuSn High-Entropy Catalysts\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Minseo Jeon, Chanmin Jo, Jihun Yoo, Gyoung Hwa Jeong, Uk Sim, \"Enhanced Ammonia-Assisted Water Electrolysis for Hydrogen Production Using FeCoNiCuSn High-Entropy Catalysts\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
@@ -51708,7 +51845,7 @@
       "date": "2025.03"
      },
      {
-      "num": 309,
+      "num": 312,
       "type": "Conference Presentation",
       "html": "Gnanaprakasam Janani, Subramani Surendran, Jihun Yoo, Dae Jun Moon, Joon Young Kim, Yoongu Lim, Uk Sim, \"Unveiling the Surface Reaction Mechanisms for Hydrogen and Oxygen Evolution Through In-situ Raman Analysis\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Gnanaprakasam Janani, Subramani Surendran, Jihun Yoo, Dae Jun Moon, Joon Young Kim, Yoongu Lim, Uk Sim, \"Unveiling the Surface Reaction Mechanisms for Hydrogen and Oxygen Evolution Through In-situ Raman Analysis\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
@@ -51719,7 +51856,7 @@
       "date": "2025.03"
      },
      {
-      "num": 308,
+      "num": 311,
       "type": "Conference Presentation",
       "html": "Tae-Yong An, Subramani Surendran, Jihun Yoo, Jaehyoung Lim, Dae Jun Moon, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim, \"Utilizing the Wadsley-Roth Structured Catalyst for Ammonia Production via Nitrogen Reduction\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Tae-Yong An, Subramani Surendran, Jihun Yoo, Jaehyoung Lim, Dae Jun Moon, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim, \"Utilizing the Wadsley-Roth Structured Catalyst for Ammonia Production via Nitrogen Reduction\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
@@ -51730,7 +51867,7 @@
       "date": "2025.03"
      },
      {
-      "num": 307,
+      "num": 310,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, Uk Sim, \"Biomass-Derived Carbon Electrode for Improved Aqueous Zinc-Iodine Battery Performance\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, Uk Sim, \"Biomass-Derived Carbon Electrode for Improved Aqueous Zinc-Iodine Battery Performance\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
@@ -51741,7 +51878,7 @@
       "date": "2025.03"
      },
      {
-      "num": 306,
+      "num": 309,
       "type": "Conference Presentation",
       "html": "Na Kyung Kwak, Joo hyun Kim, Uk Sim, \"EPITAXIAL GROWTH OF MOLYBDENUM DISULFIDE ON ORDERED MESOPOROUS GRAPHITIC CARBON\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Na Kyung Kwak, Joo hyun Kim, Uk Sim, \"EPITAXIAL GROWTH OF MOLYBDENUM DISULFIDE ON ORDERED MESOPOROUS GRAPHITIC CARBON\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
@@ -51752,7 +51889,7 @@
       "date": "2025.03"
      },
      {
-      "num": 305,
+      "num": 308,
       "type": "Conference Presentation",
       "html": "Ju hwang Kim, Joo hyun Kim, Gyoung Hwa Jeong, Uk Sim, \"Binder-Free NiFe/CoFe-LDH on Ni Foam for Enhanced Oxygen Evolution Reaction in Water Electrolysis\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
       "text": "Ju hwang Kim, Joo hyun Kim, Gyoung Hwa Jeong, Uk Sim, \"Binder-Free NiFe/CoFe-LDH on Ni Foam for Enhanced Oxygen Evolution Reaction in Water Electrolysis\", 2025.03, Korea Photovoltaic Society (KPVS) 2025 Spring Meeting, Rep. of Korea",
@@ -51763,7 +51900,7 @@
       "date": "2025.03"
      },
      {
-      "num": 304,
+      "num": 307,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Uk Sim*, \"The Synergistic Effect of Nickel and Copper Phosphide for Ammonia Assisted Water Electrolysis to Produce Hydrogen\", 2025.1.15-17, ISEPD 2025, Osaka, Japan",
       "text": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Uk Sim*, \"The Synergistic Effect of Nickel and Copper Phosphide for Ammonia Assisted Water Electrolysis to Produce Hydrogen\", 2025.1.15-17, ISEPD 2025, Osaka, Japan",
@@ -51771,7 +51908,7 @@
       "year": 2025
      },
      {
-      "num": 303,
+      "num": 306,
       "type": "Conference Presentation",
       "html": "Uk Sim*, \"Advanced Catalytic Materials for Hydrogen Production and System Integration\", 2025.1.15-17, ISEPD 2025, Osaka, Japan",
       "text": "Uk Sim*, \"Advanced Catalytic Materials for Hydrogen Production and System Integration\", 2025.1.15-17, ISEPD 2025, Osaka, Japan",
@@ -51784,7 +51921,7 @@
     "year": 2024,
     "items": [
      {
-      "num": 302,
+      "num": 305,
       "type": "Conference Presentation",
       "html": "Nakyung Kwak and Uk Sim*, \"Epitaxial Growth of Molybdenum Disulfide on Three-Dimensional Structure\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Nakyung Kwak and Uk Sim*, \"Epitaxial Growth of Molybdenum Disulfide on Three-Dimensional Structure\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51792,7 +51929,7 @@
       "year": 2024
      },
      {
-      "num": 301,
+      "num": 304,
       "type": "Conference Presentation",
       "html": "Joohyun Kim, Nakyung Kwak, Gyoung Hwa Jeong, and Uk Sim*,  \"Photo-and Electrochemical Black Titanium Dioxide (b-TiO2) Nanoparticles for Enhanced Catalytic Applications via Microwave Method\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Joohyun Kim, Nakyung Kwak, Gyoung Hwa Jeong, and Uk Sim*,  \"Photo-and Electrochemical Black Titanium Dioxide (b-TiO2) Nanoparticles for Enhanced Catalytic Applications via Microwave Method\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51800,7 +51937,7 @@
       "year": 2024
      },
      {
-      "num": 300,
+      "num": 303,
       "type": "Conference Presentation",
       "html": "Juhwang Kim, Gyoung Hwa Jeong, Gnanaprakasam Janani and Uk Sim* ,  \"Enhancing Oxygen Evolution Reaction Efficiency with Metal Cation Added Nickel-Cobalt Layered Double Hydroxides in Water Electrolysis\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Juhwang Kim, Gyoung Hwa Jeong, Gnanaprakasam Janani and Uk Sim* ,  \"Enhancing Oxygen Evolution Reaction Efficiency with Metal Cation Added Nickel-Cobalt Layered Double Hydroxides in Water Electrolysis\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51808,7 +51945,7 @@
       "year": 2024
      },
      {
-      "num": 299,
+      "num": 302,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Subramani Surendran, Dae Jun Moon, Joon Young Kim, Uk Sim*, \"CuNi derived from ZIF-8 for Electrochemical Ammonia Oxidation for Eco-friendly Hydrogen Production \" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Chanmin Jo, Minseo Jeon, Subramani Surendran, Dae Jun Moon, Joon Young Kim, Uk Sim*, \"CuNi derived from ZIF-8 for Electrochemical Ammonia Oxidation for Eco-friendly Hydrogen Production \" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51816,7 +51953,7 @@
       "year": 2024
      },
      {
-      "num": 298,
+      "num": 301,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong,  and Uk Sim*, \"Efficient Electrochemical Urea Electrolysis with NiCoFeVMn High-Entropy Catalyst for Hydrogen Generation \" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Chanmin Jo, Minseo Jeon, Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong,  and Uk Sim*, \"Efficient Electrochemical Urea Electrolysis with NiCoFeVMn High-Entropy Catalyst for Hydrogen Generation \" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51824,7 +51961,7 @@
       "year": 2024
      },
      {
-      "num": 297,
+      "num": 300,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Subramani Surendran, Dae Jun Moon, Joon Young Kim, and Uk Sim*, \"Efficient Ammonia Assisted Water Electrolysis Using NiCuP Catalyst for Green Hydrogen Production\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Chanmin Jo, Minseo Jeon, Subramani Surendran, Dae Jun Moon, Joon Young Kim, and Uk Sim*, \"Efficient Ammonia Assisted Water Electrolysis Using NiCuP Catalyst for Green Hydrogen Production\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51832,7 +51969,7 @@
       "year": 2024
      },
      {
-      "num": 296,
+      "num": 299,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, and Uk Sim*, \"CoNiCuRu on MWCNT Catalyst for Electrochemical Ammonia Synthesis from Nitrate Under Ambient Conditions\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, and Uk Sim*, \"CoNiCuRu on MWCNT Catalyst for Electrochemical Ammonia Synthesis from Nitrate Under Ambient Conditions\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51840,7 +51977,7 @@
       "year": 2024
      },
      {
-      "num": 295,
+      "num": 298,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Tae-Yong An, Hyojung Lim, Chanmin Jo, Minseo Jeon, and Uk Sim*, \"Electrochemical Urea Production from Carbon Dioxide and Nitrate Using CuFe Catalysts Under Ambient Conditions\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Jinuk Choi, Tae-Yong An, Hyojung Lim, Chanmin Jo, Minseo Jeon, and Uk Sim*, \"Electrochemical Urea Production from Carbon Dioxide and Nitrate Using CuFe Catalysts Under Ambient Conditions\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51848,7 +51985,7 @@
       "year": 2024
      },
      {
-      "num": 294,
+      "num": 297,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, and Uk Sim*, \"Electrochemical Ammonia Synthesis from Nitrate Using FCC-Based AlFeCoNiCu High Entropy Alloys\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, and Uk Sim*, \"Electrochemical Ammonia Synthesis from Nitrate Using FCC-Based AlFeCoNiCu High Entropy Alloys\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51856,7 +51993,7 @@
       "year": 2024
      },
      {
-      "num": 293,
+      "num": 296,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, and Uk Sim*, \"MoSSe/rGO Electrocatalysts for Nitrate Reduction Reaction and Oxygen Evolution Reaction\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, and Uk Sim*, \"MoSSe/rGO Electrocatalysts for Nitrate Reduction Reaction and Oxygen Evolution Reaction\" , 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51864,7 +52001,7 @@
       "year": 2024
      },
      {
-      "num": 292,
+      "num": 295,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Uk Sim*, \"Efficient Ammonia -assisted Water Electrolysis Using FeCoNiCuSn High-entropy Catalysts for Hydrogen Production\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, Uk Sim*, \"Efficient Ammonia -assisted Water Electrolysis Using FeCoNiCuSn High-entropy Catalysts for Hydrogen Production\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51872,7 +52009,7 @@
       "year": 2024
      },
      {
-      "num": 291,
+      "num": 294,
       "type": "Conference Presentation",
       "html": "Jihun Yoo, Yoongu Lim, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Enhancing Stability and Efficiency of Zn–I2 Batteries Using Single-Atom Catalysts On Carbon\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Jihun Yoo, Yoongu Lim, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Enhancing Stability and Efficiency of Zn–I2 Batteries Using Single-Atom Catalysts On Carbon\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51880,7 +52017,7 @@
       "year": 2024
      },
      {
-      "num": 290,
+      "num": 293,
       "type": "Conference Presentation",
       "html": "Subramani Surendran, Gnanaprakasam Janani, Dong-Kyu Lee, Yoongu Lim, Uk Sim*, \"Nitrogen-Rich Functionalized Carbon Wrapped on CoP/Ag: A Dynamic Multifunctional Electrocatalyst for Zinc-Air Battery Driven Water Splitting System\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Subramani Surendran, Gnanaprakasam Janani, Dong-Kyu Lee, Yoongu Lim, Uk Sim*, \"Nitrogen-Rich Functionalized Carbon Wrapped on CoP/Ag: A Dynamic Multifunctional Electrocatalyst for Zinc-Air Battery Driven Water Splitting System\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51888,7 +52025,7 @@
       "year": 2024
      },
      {
-      "num": 289,
+      "num": 292,
       "type": "Conference Presentation",
       "html": "Subramani Surendran, Gnanaprakasam Janani, Jinuk Choi, Uk Sim*, \"Interfacial Engineering of CuCo/CuCoO Mott-Schottky Electrocatalyst for High-Performance SustainableWater Splitting Systems\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Subramani Surendran, Gnanaprakasam Janani, Jinuk Choi, Uk Sim*, \"Interfacial Engineering of CuCo/CuCoO Mott-Schottky Electrocatalyst for High-Performance SustainableWater Splitting Systems\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51896,7 +52033,7 @@
       "year": 2024
      },
      {
-      "num": 288,
+      "num": 291,
       "type": "Conference Presentation",
       "html": "Gnanaprakasam Janani, Dong-Kyu Lee, Subramani Surendran, Uk Sim*, \"In-Situ Integration of Co-Active Sites in MnO@C Composite for Zinc-Air Battery-Driven Water Splitting\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Gnanaprakasam Janani, Dong-Kyu Lee, Subramani Surendran, Uk Sim*, \"In-Situ Integration of Co-Active Sites in MnO@C Composite for Zinc-Air Battery-Driven Water Splitting\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51904,7 +52041,7 @@
       "year": 2024
      },
      {
-      "num": 287,
+      "num": 290,
       "type": "Conference Presentation",
       "html": "Gnanaprakasam Janani, Subramani Surendran, Dae Jun Moon, Joon Young Kim, Yoongu Lim, Jinuk Choi, Uk Sim*, \"Ambipolar Nature Accelerates Dual-Functionality on Ni/Ni3N@NC for Simultaneous Hydrogen and OxygenEvolution in Electrochemical Water Splitting System\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Gnanaprakasam Janani, Subramani Surendran, Dae Jun Moon, Joon Young Kim, Yoongu Lim, Jinuk Choi, Uk Sim*, \"Ambipolar Nature Accelerates Dual-Functionality on Ni/Ni3N@NC for Simultaneous Hydrogen and OxygenEvolution in Electrochemical Water Splitting System\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51912,7 +52049,7 @@
       "year": 2024
      },
      {
-      "num": 286,
+      "num": 289,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Enhancing Aqueous Zinc-Iodine Battery Performance with Sustainable Biomass-Derived Carbon\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Enhancing Aqueous Zinc-Iodine Battery Performance with Sustainable Biomass-Derived Carbon\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51920,7 +52057,7 @@
       "year": 2024
      },
      {
-      "num": 285,
+      "num": 288,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"High-Performance Aqueous Zinc Battery with Halide-intercalated MXene as Cathode\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"High-Performance Aqueous Zinc Battery with Halide-intercalated MXene as Cathode\", 2024.11.24-27, ENGE 2024, Jeju, Rep of Korea",
@@ -51928,7 +52065,7 @@
       "year": 2024
      },
      {
-      "num": 284,
+      "num": 287,
       "type": "Conference Presentation",
       "html": "Gnanaprakasam Janani, Subramani Surendran, Dae Jun Moon, Joon Young Kim, Yoongu Lim, and Uk Sim*, \"Unveiling the Surface Reaction Mechanisms of Nickel Nitride@ N-doped Carbon for Hydrogen and Oxygen Evolution Through In-situ Raman Spectroscopy\", 2024.11.17-22, PSA-24, Busan, Rep. of Korea",
       "text": "Gnanaprakasam Janani, Subramani Surendran, Dae Jun Moon, Joon Young Kim, Yoongu Lim, and Uk Sim*, \"Unveiling the Surface Reaction Mechanisms of Nickel Nitride@ N-doped Carbon for Hydrogen and Oxygen Evolution Through In-situ Raman Spectroscopy\", 2024.11.17-22, PSA-24, Busan, Rep. of Korea",
@@ -51936,7 +52073,7 @@
       "year": 2024
      },
      {
-      "num": 283,
+      "num": 286,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, Joon Young Kim, Il-Gu Kim, Gyoung Hwa Jeong, Uk Sim*, \"FeCoNiCuSn High-entropy Catalysts for Ammonia Oxidation Using a Photovoltaic-Electrolysis Cell System\", 2024.11.10-15, PVSEC 2024, Numazu, Japan",
       "text": "Minseo Jeon, Chanmin Jo, Joon Young Kim, Il-Gu Kim, Gyoung Hwa Jeong, Uk Sim*, \"FeCoNiCuSn High-entropy Catalysts for Ammonia Oxidation Using a Photovoltaic-Electrolysis Cell System\", 2024.11.10-15, PVSEC 2024, Numazu, Japan",
@@ -51944,7 +52081,7 @@
       "year": 2024
      },
      {
-      "num": 282,
+      "num": 285,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Min Seo Yu, Kyoungsuk Jin, Mi-Kyung Han, Uk Sim*, \"Photoelectrochemical Nitrogen Reduction through Synergistic Interaction of MoS2 on La2Zr2O7 Nanofibers\", 2024.11.10-15, PVSEC 2024, Numazu, Japan",
       "text": "Yoongu Lim, Min Seo Yu, Kyoungsuk Jin, Mi-Kyung Han, Uk Sim*, \"Photoelectrochemical Nitrogen Reduction through Synergistic Interaction of MoS2 on La2Zr2O7 Nanofibers\", 2024.11.10-15, PVSEC 2024, Numazu, Japan",
@@ -51952,7 +52089,7 @@
       "year": 2024
      },
      {
-      "num": 281,
+      "num": 284,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Song Yeul Lee, Kyoungsuk Jin, Yong Il Park, Uk Sim*, \"Expanding Solar Absorption Spectrum via Upconversion Nanoparticles with ZnFe2O4 and TiO2 for Improved Photoelectrochemical Reaction\", 2024.11.10-15, PVSEC 2024, Numazu, Japan",
       "text": "Yoongu Lim, Song Yeul Lee, Kyoungsuk Jin, Yong Il Park, Uk Sim*, \"Expanding Solar Absorption Spectrum via Upconversion Nanoparticles with ZnFe2O4 and TiO2 for Improved Photoelectrochemical Reaction\", 2024.11.10-15, PVSEC 2024, Numazu, Japan",
@@ -51960,7 +52097,7 @@
       "year": 2024
      },
      {
-      "num": 280,
+      "num": 283,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Tae-Yong An, Hyojung Lim, and Uk Sim*, \"Electrochemical Urea Synthesis using Bimetallic CuFe Catalysts from CO2 and NO3- under Amibent Coditions\", 2024.11.10-15, 2024 The Korean Powder Metallurgy &amp; Materials Fall Conference, Gwangju, Rep. of Korea",
       "text": "Jinuk Choi, Tae-Yong An, Hyojung Lim, and Uk Sim*, \"Electrochemical Urea Synthesis using Bimetallic CuFe Catalysts from CO2 and NO3- under Amibent Coditions\", 2024.11.10-15, 2024 The Korean Powder Metallurgy & Materials Fall Conference, Gwangju, Rep. of Korea",
@@ -51968,7 +52105,7 @@
       "year": 2024
      },
      {
-      "num": 279,
+      "num": 282,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Dong-Kyu Lee, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"MXene-based Cathode for High-Performance Aqueous Zinc-Halide Battery\", 2024.11.10-15, 2024 The Korean Powder Metallurgy &amp; Materials Fall Conference, Gwangju, Rep. of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Dong-Kyu Lee, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"MXene-based Cathode for High-Performance Aqueous Zinc-Halide Battery\", 2024.11.10-15, 2024 The Korean Powder Metallurgy & Materials Fall Conference, Gwangju, Rep. of Korea",
@@ -51976,7 +52113,7 @@
       "year": 2024
      },
      {
-      "num": 278,
+      "num": 281,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Jinuk Choi, Jung Kyu Kim and Uk Sim*, \"Effective Electrochemical Ammonia Oxidation and Hydrogen Production Through Integration of Ni2P and N-doped Carbon\", 2024.11.10-15, 2024 The Korean Powder Metallurgy &amp; Materials Fall Conference, Gwangju, Rep. of Korea",
       "text": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Jinuk Choi, Jung Kyu Kim and Uk Sim*, \"Effective Electrochemical Ammonia Oxidation and Hydrogen Production Through Integration of Ni2P and N-doped Carbon\", 2024.11.10-15, 2024 The Korean Powder Metallurgy & Materials Fall Conference, Gwangju, Rep. of Korea",
@@ -51984,7 +52121,7 @@
       "year": 2024
      },
      {
-      "num": 277,
+      "num": 280,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani and Uk Sim*, \"Molybdenum Dichalcogenide Catalysts for Environmentally Friendly and Sustainable Electrochemical Ammonia Synthesis\", 2024.10.16-18, Korean Ceramic Society 2024 Fall Meeting, Seoul, Rep. of Korea",
       "text": "Chanmin Jo, Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani and Uk Sim*, \"Molybdenum Dichalcogenide Catalysts for Environmentally Friendly and Sustainable Electrochemical Ammonia Synthesis\", 2024.10.16-18, Korean Ceramic Society 2024 Fall Meeting, Seoul, Rep. of Korea",
@@ -51992,7 +52129,7 @@
       "year": 2024
      },
      {
-      "num": 276,
+      "num": 279,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong and Uk Sim*, \"Sustainable Ammonia Production by Using FCC-Based High Entropy Alloy (AlFeCoNiCu) Catalyst\", 2024.10.16-18, Korean Ceramic Society 2024 Fall Meeting, Seoul, Rep. of Korea",
       "text": "Chanmin Jo, Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong and Uk Sim*, \"Sustainable Ammonia Production by Using FCC-Based High Entropy Alloy (AlFeCoNiCu) Catalyst\", 2024.10.16-18, Korean Ceramic Society 2024 Fall Meeting, Seoul, Rep. of Korea",
@@ -52000,7 +52137,7 @@
       "year": 2024
      },
      {
-      "num": 275,
+      "num": 278,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Gyeong Hwa Jeong and Uk Sim*,  \"NiCuP Catalyst with Synergistic Contributions from Ni and Cu for Hydrogen Production via Ammonia Electrolysis\", 2024.10.16-18, Korean Ceramic Society 2024 Fall Meeting, Seoul, Rep. of  Korea",
       "text": "Chanmin Jo, Minseo Jeon, Gyeong Hwa Jeong and Uk Sim*,  \"NiCuP Catalyst with Synergistic Contributions from Ni and Cu for Hydrogen Production via Ammonia Electrolysis\", 2024.10.16-18, Korean Ceramic Society 2024 Fall Meeting, Seoul, Rep. of  Korea",
@@ -52008,7 +52145,7 @@
       "year": 2024
      },
      {
-      "num": 274,
+      "num": 277,
       "type": "Conference Presentation",
       "html": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim*, Min-Cheol Kim*, Jung Kyu Kim*, and Uk Sim*, \"Analyzing Bismuth Catalysts for Nitrogen and Nitrogen Oxides Reduction: A DFT Study Comparing Activation Mechanisms and Examining Dopant Effects \", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
       "text": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim*, Min-Cheol Kim*, Jung Kyu Kim*, and Uk Sim*, \"Analyzing Bismuth Catalysts for Nitrogen and Nitrogen Oxides Reduction: A DFT Study Comparing Activation Mechanisms and Examining Dopant Effects \", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
@@ -52016,7 +52153,7 @@
       "year": 2024
      },
      {
-      "num": 273,
+      "num": 276,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Yoongu Lim, Dae Jun Moon, Joon Young Kim, Gyoung Hwa Jeong, Jung Kyu Kim and Uk Sim *, \"Electrochemical Ammonia Oxidation Using A Nickel Phosphide Catalyst Incorporating N-doped Carbon for Efficient Hydrogen Production \", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
       "text": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Yoongu Lim, Dae Jun Moon, Joon Young Kim, Gyoung Hwa Jeong, Jung Kyu Kim and Uk Sim *, \"Electrochemical Ammonia Oxidation Using A Nickel Phosphide Catalyst Incorporating N-doped Carbon for Efficient Hydrogen Production \", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
@@ -52024,7 +52161,7 @@
       "year": 2024
      },
      {
-      "num": 272,
+      "num": 275,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Dae Jun Moon, Joon Young Kim, Gyoung Hwa Jeong and Uk Sim *, \"NiCuP Catalyst with the Synergistic Effect of Ni and Cu for Hydrogen Production Using Ammonia Electrolysis \", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
       "text": "Chanmin Jo, Minseo Jeon, Dae Jun Moon, Joon Young Kim, Gyoung Hwa Jeong and Uk Sim *, \"NiCuP Catalyst with the Synergistic Effect of Ni and Cu for Hydrogen Production Using Ammonia Electrolysis \", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
@@ -52032,7 +52169,7 @@
       "year": 2024
      },
      {
-      "num": 271,
+      "num": 274,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Tae-Yong An, Hyojung Lim, Chanmin Jo, Minseo Jeon, and Uk Sim*, \"Cu-Fe Electrocatalysts for Electrochemcial Urea Production from Carbon Dioxide and Nitrate Under Ambient Conditions\", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
       "text": "Jinuk Choi, Tae-Yong An, Hyojung Lim, Chanmin Jo, Minseo Jeon, and Uk Sim*, \"Cu-Fe Electrocatalysts for Electrochemcial Urea Production from Carbon Dioxide and Nitrate Under Ambient Conditions\", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
@@ -52040,7 +52177,7 @@
       "year": 2024
      },
      {
-      "num": 270,
+      "num": 273,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, and Uk Sim*, \"FCC-Based High Entropy Alloy (AlFeCoNiCu) Catalysts for Electrochemical Ammonia Production from Nitrate\", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
       "text": "Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, and Uk Sim*, \"FCC-Based High Entropy Alloy (AlFeCoNiCu) Catalysts for Electrochemical Ammonia Production from Nitrate\", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
@@ -52048,7 +52185,7 @@
       "year": 2024
      },
      {
-      "num": 269,
+      "num": 272,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, and Uk Sim*, \"Reduced Graphene Oxide Supported MoSxSe2-X Bifunctional Electrocatalysts for Electrochemical Ammonia Production from Nitrate\", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
       "text": "Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, and Uk Sim*, \"Reduced Graphene Oxide Supported MoSxSe2-X Bifunctional Electrocatalysts for Electrochemical Ammonia Production from Nitrate\", 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
@@ -52056,7 +52193,7 @@
       "year": 2024
      },
      {
-      "num": 268,
+      "num": 271,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, Development of High Entropy Catalysts for Efficient Electrochemical Fuel Production, 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
       "text": "Uk Sim, Development of High Entropy Catalysts for Efficient Electrochemical Fuel Production, 2024.10.06-11, PRiME 2024 - A joint meeting of ECS, ECSJ, and KECS, Honolulu, HI, USA",
@@ -52064,7 +52201,7 @@
       "year": 2024
      },
      {
-      "num": 267,
+      "num": 270,
       "type": "Conference Presentation",
       "html": "Gnanaprakasam Janani, Subramani Surendran, Dong-Kyu Lee, Uk Sim, \"Engineering Space Charge Region in Mott-Schottky Electrocatalyst for Water Electrolyzer and Rechargeable Zinc-Air Battery Integrated System\", 2024.10, PRiME 2024, USA",
       "text": "Gnanaprakasam Janani, Subramani Surendran, Dong-Kyu Lee, Uk Sim, \"Engineering Space Charge Region in Mott-Schottky Electrocatalyst for Water Electrolyzer and Rechargeable Zinc-Air Battery Integrated System\", 2024.10, PRiME 2024, USA",
@@ -52075,7 +52212,7 @@
       "date": "2024.10"
      },
      {
-      "num": 266,
+      "num": 269,
       "type": "Conference Presentation",
       "html": "Uk Sim, Tae-Yong An, Subramani Surendran, Chanmin Jo, Dae Jun Moon, Joon Young Kim, Gyoung Hwa Jeong, \"Structural Optimization of V2O3/VN Hybrids for Electrochemical Ammonia Synthesis Through Nitrogen Reduction Reaction\", 2024.09, 3rd Symposium on Ammonia Energy, China",
       "text": "Uk Sim, Tae-Yong An, Subramani Surendran, Chanmin Jo, Dae Jun Moon, Joon Young Kim, Gyoung Hwa Jeong, \"Structural Optimization of V2O3/VN Hybrids for Electrochemical Ammonia Synthesis Through Nitrogen Reduction Reaction\", 2024.09, 3rd Symposium on Ammonia Energy, China",
@@ -52086,7 +52223,7 @@
       "date": "2024.09"
      },
      {
-      "num": 265,
+      "num": 268,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Subramani Surendran, Dae Jun Moon, Joon Young Kim, Gyoung Hwa Jeong, Uk Sim, \"Development of Titanium Nitride Nanocubes as an Effective Electrocatalyst for Electroreduction of Nitrate-to-Ammonia\", 2024.09, 3rd Symposium on Ammonia Energy, China",
       "text": "Chanmin Jo, Subramani Surendran, Dae Jun Moon, Joon Young Kim, Gyoung Hwa Jeong, Uk Sim, \"Development of Titanium Nitride Nanocubes as an Effective Electrocatalyst for Electroreduction of Nitrate-to-Ammonia\", 2024.09, 3rd Symposium on Ammonia Energy, China",
@@ -52097,7 +52234,7 @@
       "date": "2024.09"
      },
      {
-      "num": 264,
+      "num": 267,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, and Uk Sim*, \"Molybdenum Dichalcogenides Catalysts for Sustainable Electrochemical Ammonia Production\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, and Uk Sim*, \"Molybdenum Dichalcogenides Catalysts for Sustainable Electrochemical Ammonia Production\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52105,7 +52242,7 @@
       "year": 2024
      },
      {
-      "num": 263,
+      "num": 266,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, and Uk Sim*, \"Sustainable Ammonia Production by uisng FCC-based High Entropy Alloy (AlFeCoNiCu) Catalyst\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Gyoung Hwa Jeong, and Uk Sim*, \"Sustainable Ammonia Production by uisng FCC-based High Entropy Alloy (AlFeCoNiCu) Catalyst\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52113,7 +52250,7 @@
       "year": 2024
      },
      {
-      "num": 262,
+      "num": 265,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, and Uk Sim*, \"Electrochemical Ammonia Production from Nitrate by using CoNiCuRu on MWCNT\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Jinuk Choi, Gyoung Hwa Jeong, Hyojung Lim, and Uk Sim*, \"Electrochemical Ammonia Production from Nitrate by using CoNiCuRu on MWCNT\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52121,7 +52258,7 @@
       "year": 2024
      },
      {
-      "num": 261,
+      "num": 264,
       "type": "Conference Presentation",
       "html": "Nakyung Kwak, Yoongu Lim, Jihun Yoo and Uk Sim* , \"Epitaxial Growth of Molybdenum Disulfide on Three-Dimensional Structure\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Nakyung Kwak, Yoongu Lim, Jihun Yoo and Uk Sim* , \"Epitaxial Growth of Molybdenum Disulfide on Three-Dimensional Structure\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52129,7 +52266,7 @@
       "year": 2024
      },
      {
-      "num": 260,
+      "num": 263,
       "type": "Conference Presentation",
       "html": "Joohyun Kim, Nakyung Kwak, Gyounghwa Jeong, and Uk Sim* , \"Photo- and Electrochemical Black Titanium Dioxide(B-TiO2) Nanoparticles for Enhanced Catalytic Applications Via Microwave Method\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Joohyun Kim, Nakyung Kwak, Gyounghwa Jeong, and Uk Sim* , \"Photo- and Electrochemical Black Titanium Dioxide(B-TiO2) Nanoparticles for Enhanced Catalytic Applications Via Microwave Method\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52137,7 +52274,7 @@
       "year": 2024
      },
      {
-      "num": 259,
+      "num": 262,
       "type": "Conference Presentation",
       "html": "Jihun Yoo, Yoongu Lim, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Improving Stability And Performance Of Zn-I₂ Batteries Using Single-Atom Catalysts On Carbon\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Jihun Yoo, Yoongu Lim, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Improving Stability And Performance Of Zn-I₂ Batteries Using Single-Atom Catalysts On Carbon\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52145,7 +52282,7 @@
       "year": 2024
      },
      {
-      "num": 258,
+      "num": 261,
       "type": "Conference Presentation",
       "html": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim, Min-Cheol Kim, Jung Kyu Kim, Uk Sim* , \"Investigating Bismuth Catalysts for Reduction Reaction of Nitrogen and Nitrogen Oxides: A Computational Study Comparing Activation and Exploring Dopant\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim, Min-Cheol Kim, Jung Kyu Kim, Uk Sim* , \"Investigating Bismuth Catalysts for Reduction Reaction of Nitrogen and Nitrogen Oxides: A Computational Study Comparing Activation and Exploring Dopant\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52153,7 +52290,7 @@
       "year": 2024
      },
      {
-      "num": 257,
+      "num": 260,
       "type": "Conference Presentation",
       "html": "Sebastian Cyril Jesudass, Dong-Kyu Lee, Subramani Surendran, Tae-Hoon Kim, and Uk Sim*, \"Engineering NiO/NiCo2O4 Heterostructures with Tunable Electronic Effects as Bifunctional Electrocatalysts towards Efficient Water Splitting \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Sebastian Cyril Jesudass, Dong-Kyu Lee, Subramani Surendran, Tae-Hoon Kim, and Uk Sim*, \"Engineering NiO/NiCo2O4 Heterostructures with Tunable Electronic Effects as Bifunctional Electrocatalysts towards Efficient Water Splitting \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52161,7 +52298,7 @@
       "year": 2024
      },
      {
-      "num": 256,
+      "num": 259,
       "type": "Conference Presentation",
       "html": "Veeramani Krishan, Surendran Subramani, Chanmin Jo, Tae-Hoon Kim, and Uk Sim*, \"Efficient Urea Oxidation with Fe Integrated Cu-based Heterostructure Electrocatalyst: A Sustainable Alternative for Improved H2 Production\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Veeramani Krishan, Surendran Subramani, Chanmin Jo, Tae-Hoon Kim, and Uk Sim*, \"Efficient Urea Oxidation with Fe Integrated Cu-based Heterostructure Electrocatalyst: A Sustainable Alternative for Improved H2 Production\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52169,7 +52306,7 @@
       "year": 2024
      },
      {
-      "num": 255,
+      "num": 258,
       "type": "Conference Presentation",
       "html": "Shivraj Mahadik, Subramani Surendran, Yoongu Lim, Tae-Hoon Kim, and Uk Sim*, \"Alkaline Seawater Electrolysis: An Unpredicted Dynamic Evolution of Molybdenum in Ni-MoN@NF Electrocatalyst\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Shivraj Mahadik, Subramani Surendran, Yoongu Lim, Tae-Hoon Kim, and Uk Sim*, \"Alkaline Seawater Electrolysis: An Unpredicted Dynamic Evolution of Molybdenum in Ni-MoN@NF Electrocatalyst\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52177,7 +52314,7 @@
       "year": 2024
      },
      {
-      "num": 254,
+      "num": 257,
       "type": "Conference Presentation",
       "html": "Subramani Surendran, Dong-Kyu Lee, Gnanaprakasam Janani, and Uk Sim*, \"Nitrogen-rich Functionalized Carbon Wrapped on CoP/Ag: A Dynamic Multifunctional Electrocatalyst for Zinc-air Battery Driven Water Splitting System\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Subramani Surendran, Dong-Kyu Lee, Gnanaprakasam Janani, and Uk Sim*, \"Nitrogen-rich Functionalized Carbon Wrapped on CoP/Ag: A Dynamic Multifunctional Electrocatalyst for Zinc-air Battery Driven Water Splitting System\", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52185,7 +52322,7 @@
       "year": 2024
      },
      {
-      "num": 253,
+      "num": 256,
       "type": "Conference Presentation",
       "html": "Gnanaprakasam Janani, Subramani Surendran, Dae Jun Moon, Yoongu Lim, and Uk Sim*, \"Ambipolar Nature Accelerates Dual-Functionality on Ni/Ni3N@NC for Simultaneous Hydrogen and Oxygen Evolution in Water Splitting System \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Gnanaprakasam Janani, Subramani Surendran, Dae Jun Moon, Yoongu Lim, and Uk Sim*, \"Ambipolar Nature Accelerates Dual-Functionality on Ni/Ni3N@NC for Simultaneous Hydrogen and Oxygen Evolution in Water Splitting System \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52193,7 +52330,7 @@
       "year": 2024
      },
      {
-      "num": 252,
+      "num": 255,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Dong-Kyu Lee, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Halide-intercalated MXene Cathode for High-performance Aqueous Zinc Battery \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Dong-Kyu Lee, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Halide-intercalated MXene Cathode for High-performance Aqueous Zinc Battery \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52201,7 +52338,7 @@
       "year": 2024
      },
      {
-      "num": 251,
+      "num": 254,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Dong-Kyu Lee, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Sustainable Biomass-derived Carbon for Efficient Aqueous Zinc-Iodine Battery Performance \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Dong-Kyu Lee, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Sustainable Biomass-derived Carbon for Efficient Aqueous Zinc-Iodine Battery Performance \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52209,7 +52346,7 @@
       "year": 2024
      },
      {
-      "num": 250,
+      "num": 253,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Jihun Yoo, Dong-Kyu Lee, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Cathode Designs for the Improved Performances of Next-Generation Aqueous Zinc-Iodine Battery \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
       "text": "Yoongu Lim, Jihun Yoo, Dong-Kyu Lee, Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Cathode Designs for the Improved Performances of Next-Generation Aqueous Zinc-Iodine Battery \", 2024. 08. 12~14, Global Photovoltaic Conference 2024, Daejeon, Rep of Korea",
@@ -52217,7 +52354,19 @@
       "year": 2024
      },
      {
-      "num": 249,
+      "num": 252,
+      "type": "Invited Seminar",
+      "html": "Uk Sim, Invited Seminar, Korea Gas Corporation (KOGAS), online, 2024.08.07",
+      "text": "Uk Sim, Invited Seminar, Korea Gas Corporation (KOGAS), online, 2024.08.07",
+      "invited": true,
+      "year": 2024,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2024.08.07",
+      "text_ko": "한국가스공사(KOGAS) 초청 세미나 (온라인)"
+     },
+     {
+      "num": 251,
       "type": "Conference Presentation",
       "html": "Juhwang Kim, Gyounghwa Jeong, Gnanaprakasam Janani, Uk Sim, \"NiCo-Layered Double Hydroxides (LDHs) Supported Metal Cations for Enhanced Oxygen Production Performances in Alkaline Condition\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
       "text": "Juhwang Kim, Gyounghwa Jeong, Gnanaprakasam Janani, Uk Sim, \"NiCo-Layered Double Hydroxides (LDHs) Supported Metal Cations for Enhanced Oxygen Production Performances in Alkaline Condition\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
@@ -52228,7 +52377,7 @@
       "date": "2024.08"
      },
      {
-      "num": 248,
+      "num": 250,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Joon Young Kim, Dae Joon Moon, Uk Sim, \"Eco-Friendly Ammonia Electrolysis Using Nickel-Copper Phosphide Catalyst Through Nickel and Copper Synergy Effect for Green Hydrogen Production\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
       "text": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Joon Young Kim, Dae Joon Moon, Uk Sim, \"Eco-Friendly Ammonia Electrolysis Using Nickel-Copper Phosphide Catalyst Through Nickel and Copper Synergy Effect for Green Hydrogen Production\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
@@ -52239,7 +52388,7 @@
       "date": "2024.08"
      },
      {
-      "num": 247,
+      "num": 249,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Gyoung Hwa Jeong, Jinuk Choi, Hyojung Lim, Minseo Jeon, Uk Sim, \"Eco-Friendly Hydrogen Production with Ammonia Oxidation Reaction Using ZIF-Based Copper-Nickel Catalyst\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
       "text": "Chanmin Jo, Gyoung Hwa Jeong, Jinuk Choi, Hyojung Lim, Minseo Jeon, Uk Sim, \"Eco-Friendly Hydrogen Production with Ammonia Oxidation Reaction Using ZIF-Based Copper-Nickel Catalyst\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
@@ -52250,7 +52399,7 @@
       "date": "2024.08"
      },
      {
-      "num": 246,
+      "num": 248,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Uk Sim, \"Nickel-Cobalt-Iron-Vanadium-Manganese High-Entropy Catalyst for Efficient Urea Electrolysis and Hydrogen Production\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
       "text": "Chanmin Jo, Minseo Jeon, Gyoung Hwa Jeong, Uk Sim, \"Nickel-Cobalt-Iron-Vanadium-Manganese High-Entropy Catalyst for Efficient Urea Electrolysis and Hydrogen Production\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
@@ -52261,7 +52410,7 @@
       "date": "2024.08"
      },
      {
-      "num": 245,
+      "num": 247,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, Hyojung Lim, Gyoung Hwa Jeong, Uk Sim, \"High Entropy Catalyst FeCoNiCuSn for Electrochemical Oxidation of ammonia\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
       "text": "Minseo Jeon, Chanmin Jo, Hyojung Lim, Gyoung Hwa Jeong, Uk Sim, \"High Entropy Catalyst FeCoNiCuSn for Electrochemical Oxidation of ammonia\", 2024.08, Global Photovoltaic Conference 2024 (GPVC 2024), Rep. of Korea",
@@ -52272,7 +52421,7 @@
       "date": "2024.08"
      },
      {
-      "num": 244,
+      "num": 246,
       "type": "Conference Presentation",
       "html": "Sebastian Cyril Jesudass, Subramani Surendran, Tae-Hoon Kim, and Uk Sim*, \"Engineering NiO/NiCo2O4 Heterostructures with Tunable Electronic Effects as Bifunctional Electrocatalysts towards Efficient Water Splitting \", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
       "text": "Sebastian Cyril Jesudass, Subramani Surendran, Tae-Hoon Kim, and Uk Sim*, \"Engineering NiO/NiCo2O4 Heterostructures with Tunable Electronic Effects as Bifunctional Electrocatalysts towards Efficient Water Splitting \", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
@@ -52280,7 +52429,7 @@
       "year": 2024
      },
      {
-      "num": 243,
+      "num": 245,
       "type": "Conference Presentation",
       "html": "Krishnan Veeramani, Subramani Surendran, Tae-Hoon Kim, and Uk Sim*, \"Efficient Urea Oxidation with Fe Integrated Cu-based Heterostructure Electrocatalyst: A Sustainable Alternative for Improved H2 Production\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
       "text": "Krishnan Veeramani, Subramani Surendran, Tae-Hoon Kim, and Uk Sim*, \"Efficient Urea Oxidation with Fe Integrated Cu-based Heterostructure Electrocatalyst: A Sustainable Alternative for Improved H2 Production\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
@@ -52288,7 +52437,7 @@
       "year": 2024
      },
      {
-      "num": 242,
+      "num": 244,
       "type": "Conference Presentation",
       "html": "Shivraj Mahadik, Subramani Surendran, Tae-Hoon Kim, and Uk Sim*, \"High-performance Alkaline Seawater Electrolysis with Unexpected Dynamic Evolution of Molybdenum in Ni-MoN@NF Electrocatalyst\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
       "text": "Shivraj Mahadik, Subramani Surendran, Tae-Hoon Kim, and Uk Sim*, \"High-performance Alkaline Seawater Electrolysis with Unexpected Dynamic Evolution of Molybdenum in Ni-MoN@NF Electrocatalyst\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
@@ -52296,7 +52445,7 @@
       "year": 2024
      },
      {
-      "num": 241,
+      "num": 243,
       "type": "Conference Presentation",
       "html": "Subramani Surendran, Gnanaprakasam Janani, Jinuk Choi, and Uk Sim*, \"Interfacial Engineering of CuCo/CuCoO Mott-Schottky Electrocatalyst for High-Performance Sustainable Water Splitting Systems\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
       "text": "Subramani Surendran, Gnanaprakasam Janani, Jinuk Choi, and Uk Sim*, \"Interfacial Engineering of CuCo/CuCoO Mott-Schottky Electrocatalyst for High-Performance Sustainable Water Splitting Systems\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
@@ -52304,7 +52453,7 @@
       "year": 2024
      },
      {
-      "num": 240,
+      "num": 242,
       "type": "Conference Presentation",
       "html": "Gnanaprakasam Janani, Subramani Surendran, Yoongu Lim, Jinuk Choi, and Uk Sim*, \"Ambipolar Nature Accelerates Dual-Functionality on Ni/Ni3N@NC for Simultaneous Hydrogen and Oxygen Evolution in Water Splitting System\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
       "text": "Gnanaprakasam Janani, Subramani Surendran, Yoongu Lim, Jinuk Choi, and Uk Sim*, \"Ambipolar Nature Accelerates Dual-Functionality on Ni/Ni3N@NC for Simultaneous Hydrogen and Oxygen Evolution in Water Splitting System\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
@@ -52312,7 +52461,7 @@
       "year": 2024
      },
      {
-      "num": 239,
+      "num": 241,
       "type": "Conference Presentation",
       "html": "Yoongu Lim,  Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Enhanced Cycling Performance of Aqueous Zinc-Iodine Batteries Utilizing Transition Metal-Zeolite-Embedded Carbon Nanofibers\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
       "text": "Yoongu Lim,  Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Enhanced Cycling Performance of Aqueous Zinc-Iodine Batteries Utilizing Transition Metal-Zeolite-Embedded Carbon Nanofibers\", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
@@ -52320,7 +52469,7 @@
       "year": 2024
      },
      {
-      "num": 238,
+      "num": 240,
       "type": "Conference Presentation",
       "html": "Yoongu Lim,  Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Cathode Designs for the Improved Performances of Next-Generation Aqueous Zinc-Iodine Battery \", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
       "text": "Yoongu Lim,  Gyoung Hwa Jeong, Joon Young Kim, Dae Jun Moon, and Uk Sim*, \"Cathode Designs for the Improved Performances of Next-Generation Aqueous Zinc-Iodine Battery \", 2024. 07. 02~05, Nanokorea 2024, KINTEX, Ilsan, Rep. of Korea",
@@ -52328,7 +52477,7 @@
       "year": 2024
      },
      {
-      "num": 237,
+      "num": 239,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies, 2024.06.19, ROK Army Consolidated Logistics School, Daejeon, Rep. of Korea",
       "text": "Uk Sim, Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies, 2024.06.19, ROK Army Consolidated Logistics School, Daejeon, Rep. of Korea",
@@ -52336,7 +52485,7 @@
       "year": 2024
      },
      {
-      "num": 236,
+      "num": 238,
       "type": "Invited Seminar",
       "html": "Uk Sim, Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies, 2024.06.11-12, Korea-U.S. Hydrogen Workshop, Jeju, Rep. of Korea",
       "text": "Uk Sim, Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies, 2024.06.11-12, Korea-U.S. Hydrogen Workshop, Jeju, Rep. of Korea",
@@ -52344,7 +52493,7 @@
       "year": 2024
      },
      {
-      "num": 235,
+      "num": 237,
       "type": "Conference Presentation",
       "html": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim, Min-Cheol Kim, Jung Kyu Kim, Uk Sim*, \"DFT Analysis of Bismuth Catalysts for Reduction of Nitrogen and Nitrogen Oxides: A Comparative Study of Activation Mechanisms and Investigation on Dopant Activity\", 2024.06.10, Global Conference on Innovation Materials 2024, Jeju, Rep. of Korea",
       "text": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim, Min-Cheol Kim, Jung Kyu Kim, Uk Sim*, \"DFT Analysis of Bismuth Catalysts for Reduction of Nitrogen and Nitrogen Oxides: A Comparative Study of Activation Mechanisms and Investigation on Dopant Activity\", 2024.06.10, Global Conference on Innovation Materials 2024, Jeju, Rep. of Korea",
@@ -52352,7 +52501,7 @@
       "year": 2024
      },
      {
-      "num": 234,
+      "num": 236,
       "type": "Conference Presentation",
       "html": "Minseo Jeon, Chanmin Jo, UK Sim*, \"Efficient Urea-assisted Water Electrolysis Using FeNi based Catalysts for Hydrogen Production\", 2024.06.10, Global Conference on Innovation Materials 2024, Jeju, Rep. of Korea",
       "text": "Minseo Jeon, Chanmin Jo, UK Sim*, \"Efficient Urea-assisted Water Electrolysis Using FeNi based Catalysts for Hydrogen Production\", 2024.06.10, Global Conference on Innovation Materials 2024, Jeju, Rep. of Korea",
@@ -52360,7 +52509,7 @@
       "year": 2024
      },
      {
-      "num": 233,
+      "num": 235,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Minseo Jeon, Soyoung Lee, Gyoung Hwa Jeong, Uk Sim*, \"NiCuP Catalyst with the synergistic Effect of Ni and Cu for Hydrogen Production Using Ammonia Electrolysis\", 2024.06.10, Global Conference on Innovation Materials 2024, Jeju, Rep. of Korea",
       "text": "Chanmin Jo, Minseo Jeon, Soyoung Lee, Gyoung Hwa Jeong, Uk Sim*, \"NiCuP Catalyst with the synergistic Effect of Ni and Cu for Hydrogen Production Using Ammonia Electrolysis\", 2024.06.10, Global Conference on Innovation Materials 2024, Jeju, Rep. of Korea",
@@ -52368,7 +52517,7 @@
       "year": 2024
      },
      {
-      "num": 232,
+      "num": 234,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", European Materials Research Society, 2024.05.27-31, Strasbourg, France",
       "text": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", European Materials Research Society, 2024.05.27-31, Strasbourg, France",
@@ -52376,7 +52525,7 @@
       "year": 2024
      },
      {
-      "num": 231,
+      "num": 233,
       "type": "Invited Seminar",
       "html": "Uk Sim, \"Strategies for Efficient Electrochemical Hydrogen and Hydrogen Carrier Fuel Production\", Dept. of Chemical and Biological Engineering, Seoul National University, 2024.05.14, Seoul, Rep. of Korea",
       "text": "Uk Sim, \"Strategies for Efficient Electrochemical Hydrogen and Hydrogen Carrier Fuel Production\", Dept. of Chemical and Biological Engineering, Seoul National University, 2024.05.14, Seoul, Rep. of Korea",
@@ -52384,7 +52533,7 @@
       "year": 2024
      },
      {
-      "num": 230,
+      "num": 232,
       "type": "Invited Seminar",
       "html": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", Sungkyunkwan University, 2024.05.09, Seoul, Rep. of Korea",
       "text": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", Sungkyunkwan University, 2024.05.09, Seoul, Rep. of Korea",
@@ -52392,7 +52541,7 @@
       "year": 2024
      },
      {
-      "num": 229,
+      "num": 231,
       "type": "Invited Seminar",
       "html": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", Dept. of Chemistry, Xi'an Jiaotong-Liverpool University (XJTLU), 2024.05.03, Suzhou, China",
       "text": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", Dept. of Chemistry, Xi'an Jiaotong-Liverpool University (XJTLU), 2024.05.03, Suzhou, China",
@@ -52400,7 +52549,7 @@
       "year": 2024
      },
      {
-      "num": 228,
+      "num": 230,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Subramani Surendran, Gnanaprakasam Janani, Chammin Jo, Miseo Jeon, Uk Sim*, \"MoSSe/rGO Electrocatalysts for Electrochemical Ammonia Production from Nitrate under Ambient Conditions\", 2024.05, E-MRS 2024 Spring Meeting, France",
       "text": "Jinuk Choi, Hyojung Lim, Subramani Surendran, Gnanaprakasam Janani, Chammin Jo, Miseo Jeon, Uk Sim*, \"MoSSe/rGO Electrocatalysts for Electrochemical Ammonia Production from Nitrate under Ambient Conditions\", 2024.05, E-MRS 2024 Spring Meeting, France",
@@ -52411,7 +52560,7 @@
       "date": "2024.05"
      },
      {
-      "num": 227,
+      "num": 229,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, \"Development of High Entropy Catalysts (HECs) for Efficient Electrochemical Fuel Production\", The Korean Institute of Metals and Materials, 2024.04.25, Changwon Convention Center, Changwon, Rep. of Korea",
       "text": "Uk Sim, \"Development of High Entropy Catalysts (HECs) for Efficient Electrochemical Fuel Production\", The Korean Institute of Metals and Materials, 2024.04.25, Changwon Convention Center, Changwon, Rep. of Korea",
@@ -52419,23 +52568,23 @@
       "year": 2024
      },
      {
+      "num": 228,
+      "type": "Invited Conference Presentation",
+      "html": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", The Korean Solar Energy Society, 2024.04.18, Pukyung National University, Busan, Rep. of Korea",
+      "text": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", The Korean Solar Energy Society, 2024.04.18, Pukyung National University, Busan, Rep. of Korea",
+      "invited": true,
+      "year": 2024
+     },
+     {
+      "num": 227,
+      "type": "Invited Conference Presentation",
+      "html": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", The Korean Solar Energy Society, 2024.04.18, Pukyung National University, Busan, Rep. of Korea",
+      "text": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", The Korean Solar Energy Society, 2024.04.18, Pukyung National University, Busan, Rep. of Korea",
+      "invited": true,
+      "year": 2024
+     },
+     {
       "num": 226,
-      "type": "Invited Conference Presentation",
-      "html": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", The Korean Solar Energy Society, 2024.04.18, Pukyung National University, Busan, Rep. of Korea",
-      "text": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", The Korean Solar Energy Society, 2024.04.18, Pukyung National University, Busan, Rep. of Korea",
-      "invited": true,
-      "year": 2024
-     },
-     {
-      "num": 225,
-      "type": "Invited Conference Presentation",
-      "html": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", The Korean Solar Energy Society, 2024.04.18, Pukyung National University, Busan, Rep. of Korea",
-      "text": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", The Korean Solar Energy Society, 2024.04.18, Pukyung National University, Busan, Rep. of Korea",
-      "invited": true,
-      "year": 2024
-     },
-     {
-      "num": 224,
       "type": "Conference Presentation",
       "html": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim, Min-Cheol Kim, Jung Kyu Kim, Uk Sim*, \"Comparative Activation Analysis of Nitrogen and Nitrogen Oxides Reduction on Bismuth Catalysts via Computational DFT Studies\", 2024.04.17-19, 2024 KSES Annual Spring Conference, Busan, Rep. of Korea",
       "text": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim, Min-Cheol Kim, Jung Kyu Kim, Uk Sim*, \"Comparative Activation Analysis of Nitrogen and Nitrogen Oxides Reduction on Bismuth Catalysts via Computational DFT Studies\", 2024.04.17-19, 2024 KSES Annual Spring Conference, Busan, Rep. of Korea",
@@ -52443,7 +52592,7 @@
       "year": 2024
      },
      {
-      "num": 223,
+      "num": 225,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Dongin Choi, Subramani Surendran, Dong-Kyu Lee, Joon Young Kim, Dae Jun Moon, Gyoung Hwa Jeong, Uk Sim*, \"Explore Improving Water Splitting Electrode Efficiency and Stability through Heterogeneous Interfacial Property Control of Nano-Porous Structure Supports and Multi-component Catalyst Composites\", 2024.04.17-19, Korean Ceramic Society 2024 Spring Meeting, Busan, Rep. of Korea",
       "text": "Jinuk Choi, Dongin Choi, Subramani Surendran, Dong-Kyu Lee, Joon Young Kim, Dae Jun Moon, Gyoung Hwa Jeong, Uk Sim*, \"Explore Improving Water Splitting Electrode Efficiency and Stability through Heterogeneous Interfacial Property Control of Nano-Porous Structure Supports and Multi-component Catalyst Composites\", 2024.04.17-19, Korean Ceramic Society 2024 Spring Meeting, Busan, Rep. of Korea",
@@ -52451,7 +52600,7 @@
       "year": 2024
      },
      {
-      "num": 222,
+      "num": 224,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Subramani Surendran, Gnanaprakasam Janani, and Uk Sim*, \"Defect-enriched MoSSe/rGO Catalysts for Effective Electrochemical Ammomia Production from Nitrate\", 2024.04.17-19, Korea Hydrogen and New Energy Society, 2024 Spring Conference, Jeju, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Subramani Surendran, Gnanaprakasam Janani, and Uk Sim*, \"Defect-enriched MoSSe/rGO Catalysts for Effective Electrochemical Ammomia Production from Nitrate\", 2024.04.17-19, Korea Hydrogen and New Energy Society, 2024 Spring Conference, Jeju, Rep of Korea",
@@ -52459,7 +52608,7 @@
       "year": 2024
      },
      {
-      "num": 221,
+      "num": 223,
       "type": "Invited Seminar",
       "html": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", Korea University, 2024.04.08, Seoul, Rep. of Korea",
       "text": "Uk Sim, \"Advanced Catalytic Materials towards the New Hydrogen Era through Integrating Diversity in Strategies\", Korea University, 2024.04.08, Seoul, Rep. of Korea",
@@ -52467,7 +52616,7 @@
       "year": 2024
      },
      {
-      "num": 220,
+      "num": 222,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Subramani Surendran, Minseo Jeon, Hyojung Lim, Jinuk Choi and Uk Sim*, \"Ammonia Electrolysis using NiCuP Catalyst based on The Combined Effect of Ni and Cu \", 2024.04.03-05, The Korean Electrochemisty Society, The Korean Electrochemisty Society, KECS 2024 Spring Meeting, Busan, Korea.",
       "text": "Chanmin Jo, Subramani Surendran, Minseo Jeon, Hyojung Lim, Jinuk Choi and Uk Sim*, \"Ammonia Electrolysis using NiCuP Catalyst based on The Combined Effect of Ni and Cu \", 2024.04.03-05, The Korean Electrochemisty Society, The Korean Electrochemisty Society, KECS 2024 Spring Meeting, Busan, Korea.",
@@ -52475,7 +52624,7 @@
       "year": 2024
      },
      {
-      "num": 219,
+      "num": 221,
       "type": "Invited Symposium Presentation",
       "html": "Uk Sim, \"Biomimetic Polydopamine Incorporated Electrocatalysts towards pH-universal Efficient Hydrogen Production\", Tokyo Institute of Technology, 2024.03.01, Tokyo, Japan",
       "text": "Uk Sim, \"Biomimetic Polydopamine Incorporated Electrocatalysts towards pH-universal Efficient Hydrogen Production\", Tokyo Institute of Technology, 2024.03.01, Tokyo, Japan",
@@ -52483,7 +52632,7 @@
       "year": 2024
      },
      {
-      "num": 218,
+      "num": 220,
       "type": "Invited Lecture",
       "html": "Uk Sim, Invited Lecture on the Hydrogen Value Chain (Storage and Transport), 2024.02.19",
       "text": "Uk Sim, Invited Lecture on the Hydrogen Value Chain (Storage and Transport), 2024.02.19",
@@ -52500,7 +52649,7 @@
     "year": 2023,
     "items": [
      {
-      "num": 217,
+      "num": 219,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Gnanaprakasam Janani, Dae Jun Moon, Joon Young Kim, Jung Kyu Kim, and Uk Sim*, \"Ammonia Electrolysis Using Ni2P@N-C Electrocatalyst for Eco-friendly Hydrogen Production\", 2023.12.11-16, Materials Research Society of Japan, MRM2023-IUMRS/ICA2023, Kyoto, Japan.",
       "text": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Gnanaprakasam Janani, Dae Jun Moon, Joon Young Kim, Jung Kyu Kim, and Uk Sim*, \"Ammonia Electrolysis Using Ni2P@N-C Electrocatalyst for Eco-friendly Hydrogen Production\", 2023.12.11-16, Materials Research Society of Japan, MRM2023-IUMRS/ICA2023, Kyoto, Japan.",
@@ -52508,7 +52657,7 @@
       "year": 2023
      },
      {
-      "num": 216,
+      "num": 218,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Subramani Surendran, Pildo Jung, Dongjin Lee, Il Goo Kim and Uk Sim*, \"Eco-friendly Electrochemical Ammonia Oxidation of NiCuP Electrocatalyst for Hydrogen production\", 2023.12.11-16, Materials Research Society of Japan, MRM2023-IUMRS/ICA2023, Kyoto, Japan.",
       "text": "Chanmin Jo, Subramani Surendran, Pildo Jung, Dongjin Lee, Il Goo Kim and Uk Sim*, \"Eco-friendly Electrochemical Ammonia Oxidation of NiCuP Electrocatalyst for Hydrogen production\", 2023.12.11-16, Materials Research Society of Japan, MRM2023-IUMRS/ICA2023, Kyoto, Japan.",
@@ -52516,7 +52665,7 @@
       "year": 2023
      },
      {
-      "num": 215,
+      "num": 217,
       "type": "Conference Presentation",
       "html": "Dongin Choi, Uk Sim*, \"Trends in each country's efforts to expand the eco-friendly hydrogen production process\",2023,11,27-29, 2023,  Fall Meeting of the Korea Hydrogen &amp; New Energy Society,  Jeju, Korea",
       "text": "Dongin Choi, Uk Sim*, \"Trends in each country's efforts to expand the eco-friendly hydrogen production process\",2023,11,27-29, 2023,  Fall Meeting of the Korea Hydrogen & New Energy Society,  Jeju, Korea",
@@ -52524,7 +52673,7 @@
       "year": 2023
      },
      {
-      "num": 214,
+      "num": 216,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Tae-Yong An and Uk Sim*, \"CuFe Nanoparticles for Electrochemical Urea Production from Nitrate and Carbon Dioxide under Ambient Conditions\", 2023.11.15-17, Materials  Research Society of Korea, Fall Conference 2023, Gyeongju, Rep of Korea",
       "text": "Jinuk Choi, Tae-Yong An and Uk Sim*, \"CuFe Nanoparticles for Electrochemical Urea Production from Nitrate and Carbon Dioxide under Ambient Conditions\", 2023.11.15-17, Materials  Research Society of Korea, Fall Conference 2023, Gyeongju, Rep of Korea",
@@ -52532,7 +52681,7 @@
       "year": 2023
      },
      {
-      "num": 213,
+      "num": 215,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Sebastian Cyril Jesudass, Subramani Surendran, Joon-young Kim, Tae-Hoon Kim, Uk Sim, \"Rational Interfacial Engineering of Bimetallic NiO/NiCo2O4 heterostructure electrocatalysts for Electrochemical Overall Water Splitting\", 2023.11, Korean Electrochemical Society (KECS) 2023 Fall Meeting, Rep. of Korea",
       "text": "Yoongu Lim, Sebastian Cyril Jesudass, Subramani Surendran, Joon-young Kim, Tae-Hoon Kim, Uk Sim, \"Rational Interfacial Engineering of Bimetallic NiO/NiCo2O4 heterostructure electrocatalysts for Electrochemical Overall Water Splitting\", 2023.11, Korean Electrochemical Society (KECS) 2023 Fall Meeting, Rep. of Korea",
@@ -52543,7 +52692,7 @@
       "date": "2023.11"
      },
      {
-      "num": 212,
+      "num": 214,
       "type": "Conference Presentation",
       "html": "Sejin Im, and Uk Sim*, Design of dual metal Cu-Co electrocatalysts with doping strategy to improve catalytic activity and selectivity for nitrate to ammonia”, 2023.10.18-20, 2023 Fall Meeting of the Korea Ceramic Society, Seoul, Korea",
       "text": "Sejin Im, and Uk Sim*, Design of dual metal Cu-Co electrocatalysts with doping strategy to improve catalytic activity and selectivity for nitrate to ammonia”, 2023.10.18-20, 2023 Fall Meeting of the Korea Ceramic Society, Seoul, Korea",
@@ -52551,7 +52700,7 @@
       "year": 2023
      },
      {
-      "num": 211,
+      "num": 213,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim*, Sejin Im, Yoongu Lim, Subramani Surendran, “Strategies for Sustainable Fuel Production Via Photoelectrochemical Synthesis\", 2023.10.08-12, 244th ECS Meeting The Electrochemical Society, Gothenburg, Sweden",
       "text": "Uk Sim*, Sejin Im, Yoongu Lim, Subramani Surendran, “Strategies for Sustainable Fuel Production Via Photoelectrochemical Synthesis\", 2023.10.08-12, 244th ECS Meeting The Electrochemical Society, Gothenburg, Sweden",
@@ -52559,7 +52708,7 @@
       "year": 2023
      },
      {
-      "num": 210,
+      "num": 212,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Dongin Choi, Hyunjung Lee and Uk Sim*, \"FeNi Electrocatalyst for Urea Oxidation Using a Photovoltaic-Electrolysis Cell System with Perovskite Tandem Cells\", The 31st International Conference on Photochemistry, Plasmonic Chemistry Society of Japan",
       "text": "Chanmin Jo, Dongin Choi, Hyunjung Lee and Uk Sim*, \"FeNi Electrocatalyst for Urea Oxidation Using a Photovoltaic-Electrolysis Cell System with Perovskite Tandem Cells\", The 31st International Conference on Photochemistry, Plasmonic Chemistry Society of Japan",
@@ -52567,7 +52716,7 @@
       "year": 2023
      },
      {
-      "num": 209,
+      "num": 211,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, Invited Talk, Global Photovoltaic Conference 2023 (GPVC 2023), 2023.09.06",
       "text": "Uk Sim, Invited Talk, Global Photovoltaic Conference 2023 (GPVC 2023), 2023.09.06",
@@ -52579,7 +52728,7 @@
       "text_ko": "GPVC 2023 초청강연"
      },
      {
-      "num": 208,
+      "num": 210,
       "type": "Conference Presentation",
       "html": "Yujin Jeong, Gnanaprakasam Janani, Dohun Kim, Tae-Yong An, Subramani Surendran, Hyunjung Lee, Mi-Kyung Han, and Uk Sim*, \"Investigation of Electrocatalytic Nitrogen Reduction Activity in Aqueous and Non-aqueous Conditions of Au@Cu2Se Core@Shell Electrocatalyst\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
       "text": "Yujin Jeong, Gnanaprakasam Janani, Dohun Kim, Tae-Yong An, Subramani Surendran, Hyunjung Lee, Mi-Kyung Han, and Uk Sim*, \"Investigation of Electrocatalytic Nitrogen Reduction Activity in Aqueous and Non-aqueous Conditions of Au@Cu2Se Core@Shell Electrocatalyst\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
@@ -52587,7 +52736,7 @@
       "year": 2023
      },
      {
-      "num": 207,
+      "num": 209,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Subramani Surendran, Gnanaprakasam Janani, Sathyanarayanan Shanmugapriya, and Uk Sim*, \"Ammonia Oxidation Catalyst of Cu2FeSnS4 Nanosheet Arrays as a Potential Alternative for Energy Conversion Devices\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
       "text": "Yoongu Lim, Subramani Surendran, Gnanaprakasam Janani, Sathyanarayanan Shanmugapriya, and Uk Sim*, \"Ammonia Oxidation Catalyst of Cu2FeSnS4 Nanosheet Arrays as a Potential Alternative for Energy Conversion Devices\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
@@ -52595,7 +52744,7 @@
       "year": 2023
      },
      {
-      "num": 206,
+      "num": 208,
       "type": "Conference Presentation",
       "html": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim, Min-Cheol Kim, Jung Kyu Kim, and Uk Sim*, \"Comparison of Activation between Nitrogen and Nitrogen Oxides Reduction on Bismuth Catalyst via Computational DFT Analysis\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
       "text": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim, Min-Cheol Kim, Jung Kyu Kim, and Uk Sim*, \"Comparison of Activation between Nitrogen and Nitrogen Oxides Reduction on Bismuth Catalyst via Computational DFT Analysis\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
@@ -52603,7 +52752,7 @@
       "year": 2023
      },
      {
-      "num": 205,
+      "num": 207,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Tae-Yong An, Yoongu Lim, Gnanaprakasam Janani, Dae Jun Moon, Joon Young Kim, Jung Kyu Kim, and Uk Sim*, \"Integration of Ni2P and N-Doped Carbon to Promote Sustainable Electrochemical Ammonia Oxidation and Hydrogen Production\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
       "text": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Tae-Yong An, Yoongu Lim, Gnanaprakasam Janani, Dae Jun Moon, Joon Young Kim, Jung Kyu Kim, and Uk Sim*, \"Integration of Ni2P and N-Doped Carbon to Promote Sustainable Electrochemical Ammonia Oxidation and Hydrogen Production\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
@@ -52611,7 +52760,7 @@
       "year": 2023
      },
      {
-      "num": 204,
+      "num": 206,
       "type": "Conference Presentation",
       "html": "Jaehyoung Lim, Dong-Kyu Lee, and Uk Sim*, \"Database-Aided Catalyst Screening of Metal Phosphide Electrocatalyst for Nitrogen Oxides Reduction Reaction\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
       "text": "Jaehyoung Lim, Dong-Kyu Lee, and Uk Sim*, \"Database-Aided Catalyst Screening of Metal Phosphide Electrocatalyst for Nitrogen Oxides Reduction Reaction\", 2023.07.05-07, NANO KOREA 2023 of Korea Nanotechnology Research Society (KoNTRS), KINTEX, Ilsan, Rep. of Korea",
@@ -52619,7 +52768,7 @@
       "year": 2023
      },
      {
-      "num": 203,
+      "num": 205,
       "type": "Conference Presentation",
       "html": "Jihyun Park, Song Yeul Lee, Joon Young Kim, Subramani Surendran, Dong-Kyu Lee, Yong Il Park* and Uk Sim*, \"Ni2P with Nanofibrous 3D Carbon Network to Promote Ion Diffusivity for High Performance Sodium-Ion Capacitor\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
       "text": "Jihyun Park, Song Yeul Lee, Joon Young Kim, Subramani Surendran, Dong-Kyu Lee, Yong Il Park* and Uk Sim*, \"Ni2P with Nanofibrous 3D Carbon Network to Promote Ion Diffusivity for High Performance Sodium-Ion Capacitor\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
@@ -52627,7 +52776,7 @@
       "year": 2023
      },
      {
-      "num": 202,
+      "num": 204,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Tae-Yong An, and Uk Sim*, \"Cu-Fe Nanoparticles for Electrocatalytic Urea Synthesis from Carbon Dioxide and Nitrate under Ambient Conditions\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
       "text": "Jinuk Choi, Tae-Yong An, and Uk Sim*, \"Cu-Fe Nanoparticles for Electrocatalytic Urea Synthesis from Carbon Dioxide and Nitrate under Ambient Conditions\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
@@ -52635,7 +52784,7 @@
       "year": 2023
      },
      {
-      "num": 201,
+      "num": 203,
       "type": "Conference Presentation",
       "html": "Jaehyoung Lim, Dong-Kyu Lee, and Uk Sim*, \"Database-Aided Catalyst Screening of Metal Phosphide Electrocatalyst for Nitrogen Oxides Reduction Reaction\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
       "text": "Jaehyoung Lim, Dong-Kyu Lee, and Uk Sim*, \"Database-Aided Catalyst Screening of Metal Phosphide Electrocatalyst for Nitrogen Oxides Reduction Reaction\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
@@ -52643,7 +52792,7 @@
       "year": 2023
      },
      {
-      "num": 200,
+      "num": 202,
       "type": "Conference Presentation",
       "html": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim*, Min-Cheol Kim*, Jung Kyu Kim*, and Uk Sim*, \"DFT Analysis of Bismuth Catalyst for Reduction of Nitrogen and Nitrogen Oxides: A Comparative Study of Activation Mechanisms\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
       "text": "Dong-Kyu Lee, Tae-Yong An, Yujin Jeong, Tae-Hoon Kim*, Min-Cheol Kim*, Jung Kyu Kim*, and Uk Sim*, \"DFT Analysis of Bismuth Catalyst for Reduction of Nitrogen and Nitrogen Oxides: A Comparative Study of Activation Mechanisms\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
@@ -52651,7 +52800,7 @@
       "year": 2023
      },
      {
-      "num": 199,
+      "num": 201,
       "type": "Conference Presentation",
       "html": "Yoongu Lim, Subramani Surendran, Gnanaprakasam Janani, Sathyanarayanan Shanmugapriya, and Uk Sim*, \"Ammonia Oxidation Catalyst of Cu2FeSnS4 Nanosheet Arrays as a Potential Alternative for Energy Conversion Devices\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
       "text": "Yoongu Lim, Subramani Surendran, Gnanaprakasam Janani, Sathyanarayanan Shanmugapriya, and Uk Sim*, \"Ammonia Oxidation Catalyst of Cu2FeSnS4 Nanosheet Arrays as a Potential Alternative for Energy Conversion Devices\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
@@ -52659,7 +52808,7 @@
       "year": 2023
      },
      {
-      "num": 198,
+      "num": 200,
       "type": "Conference Presentation",
       "html": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Tae-Yong An, Yoongu Lim, Gnanaprakasam Janani, Dae Jun Moon, Joon Young Kim, Jung Kyu Kim* and Uk Sim*, \"Improved electrochemical ammonia oxidation for hydrogen production on Ni2P catalysts via N-doped carbon formation\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
       "text": "Chanmin Jo, Subramani Surendran, Min-Cheol Kim, Tae-Yong An, Yoongu Lim, Gnanaprakasam Janani, Dae Jun Moon, Joon Young Kim, Jung Kyu Kim* and Uk Sim*, \"Improved electrochemical ammonia oxidation for hydrogen production on Ni2P catalysts via N-doped carbon formation\", 2023.06.06-09, GCIM 2023 of MRS-K, Jeju, Rep of Korea",
@@ -52667,7 +52816,7 @@
       "year": 2023
      },
      {
-      "num": 197,
+      "num": 199,
       "type": "Conference Presentation",
       "html": "Tae-Yong An, Min-Cheol Kim, Jiyong Chung, Jaeyoung Lee, Sang Soo Han,* Taekyung Yu,* and Uk Sim*, “Accelerating Electrochemical Nitrogen Reduction Through Attached Active Site on Ni-based Catalysts”, 2023.05.28-06.3, E-MRS 2023, Strasbourg, France",
       "text": "Tae-Yong An, Min-Cheol Kim, Jiyong Chung, Jaeyoung Lee, Sang Soo Han,* Taekyung Yu,* and Uk Sim*, “Accelerating Electrochemical Nitrogen Reduction Through Attached Active Site on Ni-based Catalysts”, 2023.05.28-06.3, E-MRS 2023, Strasbourg, France",
@@ -52675,7 +52824,7 @@
       "year": 2023
      },
      {
-      "num": 196,
+      "num": 198,
       "type": "Conference Presentation",
       "html": "Tae-Yong An, Chengkai Xia, Minyeong Je, Heechae Choi,* Jung Kyu Kim,* and Uk Sim*, “Nitrogen-friendly Surface Design of Catalysts for Electrochemical Ammonia Production”, 2023.05.28-06.3, E-MRS 2023, Strasbourg, France",
       "text": "Tae-Yong An, Chengkai Xia, Minyeong Je, Heechae Choi,* Jung Kyu Kim,* and Uk Sim*, “Nitrogen-friendly Surface Design of Catalysts for Electrochemical Ammonia Production”, 2023.05.28-06.3, E-MRS 2023, Strasbourg, France",
@@ -52683,7 +52832,7 @@
       "year": 2023
      },
      {
-      "num": 195,
+      "num": 197,
       "type": "Conference Presentation",
       "html": "Dongin Choi, and Uk Sim*, \"A Comparative Analysis of the Sustainability of Pink Hydrogen and Green Hydrogen\", 2023.05.24-26, 2023 Spring Meeting of the Korea Hydrogen &amp; New Energy Society, Yeosu, Rep of Korea",
       "text": "Dongin Choi, and Uk Sim*, \"A Comparative Analysis of the Sustainability of Pink Hydrogen and Green Hydrogen\", 2023.05.24-26, 2023 Spring Meeting of the Korea Hydrogen & New Energy Society, Yeosu, Rep of Korea",
@@ -52691,7 +52840,7 @@
       "year": 2023
      },
      {
-      "num": 194,
+      "num": 196,
       "type": "Conference Presentation",
       "html": "Sejin Im, Jaehyoung Lim, Hyunjung Lee, Dae Jun Moon, and Uk Sim*, \"Electrochemically Synthesized High Entropy Catalyst to Improve Hydrogen Evolution with Long-term Durability in Acidic Condition\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
       "text": "Sejin Im, Jaehyoung Lim, Hyunjung Lee, Dae Jun Moon, and Uk Sim*, \"Electrochemically Synthesized High Entropy Catalyst to Improve Hydrogen Evolution with Long-term Durability in Acidic Condition\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
@@ -52699,7 +52848,7 @@
       "year": 2023
      },
      {
-      "num": 193,
+      "num": 195,
       "type": "Conference Presentation",
       "html": "Sebastian Cyril Jesudass, Subramani Surendran, Tae-Hoon Kim*, and Uk Sim*, \"Efficient Electrochemical Ammonia Synthesis Over CuO/MgO Heterostructure Electrocatalysts via Nitrate Reduction Reaction\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
       "text": "Sebastian Cyril Jesudass, Subramani Surendran, Tae-Hoon Kim*, and Uk Sim*, \"Efficient Electrochemical Ammonia Synthesis Over CuO/MgO Heterostructure Electrocatalysts via Nitrate Reduction Reaction\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
@@ -52707,7 +52856,7 @@
       "year": 2023
      },
      {
-      "num": 192,
+      "num": 194,
       "type": "Conference Presentation",
       "html": "Gnanaprakasam Janani, Subramani Surendran, Dong Kyu Lee, and Uk Sim*, \"In-Situ Integration of Co-Active Sites in MnO@C Composite for Zinc-Air Battery-Driven Water Splitting\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
       "text": "Gnanaprakasam Janani, Subramani Surendran, Dong Kyu Lee, and Uk Sim*, \"In-Situ Integration of Co-Active Sites in MnO@C Composite for Zinc-Air Battery-Driven Water Splitting\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
@@ -52715,7 +52864,7 @@
       "year": 2023
      },
      {
-      "num": 191,
+      "num": 193,
       "type": "Conference Presentation",
       "html": "Sathyanarayanan Shanmugapriya, Subramani Surendran, and Uk Sim*, \"Efficient Electrocatalytic Activity of Titanium Nitride towards Electroreduction of Nitrate-to-Ammonia\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
       "text": "Sathyanarayanan Shanmugapriya, Subramani Surendran, and Uk Sim*, \"Efficient Electrocatalytic Activity of Titanium Nitride towards Electroreduction of Nitrate-to-Ammonia\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
@@ -52723,7 +52872,7 @@
       "year": 2023
      },
      {
-      "num": 190,
+      "num": 192,
       "type": "Conference Presentation",
       "html": "Shivraj Mahadik, Subramani Surendran, Tae-Hoon Kim*, and Uk Sim*, \"Self-Assembled highly active Nickel Molybdenum Nitride (NiMoN) Stable Efficient electrocatalyst for Hydrogen Evolution\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
       "text": "Shivraj Mahadik, Subramani Surendran, Tae-Hoon Kim*, and Uk Sim*, \"Self-Assembled highly active Nickel Molybdenum Nitride (NiMoN) Stable Efficient electrocatalyst for Hydrogen Evolution\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
@@ -52731,7 +52880,7 @@
       "year": 2023
      },
      {
-      "num": 189,
+      "num": 191,
       "type": "Conference Presentation",
       "html": "Subramani Surendran, Gnanaprakasam Janani, Tae-Yong An, Uk Sim*, \"Nitrogen-Rich Functionalized Carbon Wrapped on Cop/Ag: A Dynamic Multifunctional Electrocatalyst for Zinc-Air Battery Driven Water Splitting System\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
       "text": "Subramani Surendran, Gnanaprakasam Janani, Tae-Yong An, Uk Sim*, \"Nitrogen-Rich Functionalized Carbon Wrapped on Cop/Ag: A Dynamic Multifunctional Electrocatalyst for Zinc-Air Battery Driven Water Splitting System\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
@@ -52739,18 +52888,42 @@
       "year": 2023
      },
      {
-      "num": 188,
+      "num": 190,
       "type": "Conference Presentation",
       "html": "Krishnan Veeramani, Subramani Surendran, Gnanaprakasam Janani, Tae-Hoon Kim*and Uk Sim*, \"Heterostructure Transition Metal Oxide Fe and Cu-based Electrocatalyst for Efficient Urea Oxidation Reaction\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
       "text": "Krishnan Veeramani, Subramani Surendran, Gnanaprakasam Janani, Tae-Hoon Kim*and Uk Sim*, \"Heterostructure Transition Metal Oxide Fe and Cu-based Electrocatalyst for Efficient Urea Oxidation Reaction\", 2023.04.12-14, 2023 Spring Meeting of the Korea Ceramic Society, Jeju, Jeju, Rep of Korea",
       "invited": false,
       "year": 2023
+     },
+     {
+      "num": 189,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, Invited Lecture on the Hydrogen Value Chain (Storage and Transport), 2023.02.20",
+      "text": "Uk Sim, Invited Lecture on the Hydrogen Value Chain (Storage and Transport), 2023.02.20",
+      "invited": true,
+      "year": 2023,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2023.02.20",
+      "text_ko": "수소 전주기(저장·이송) 초청강연"
      }
     ]
    },
    {
     "year": 2022,
     "items": [
+     {
+      "num": 188,
+      "type": "Conference Presentation",
+      "html": "Uk Sim, Presentation, Korean Society of Photoscience (KSP) Meeting, 2022.12.09",
+      "text": "Uk Sim, Presentation, Korean Society of Photoscience (KSP) Meeting, 2022.12.09",
+      "invited": false,
+      "year": 2022,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2022.12.09",
+      "text_ko": "한국광과학회 발표"
+     },
      {
       "num": 187,
       "type": "Conference Presentation",
@@ -54321,8 +54494,32 @@
     ]
    }
   ],
-  "count": 426,
+  "count": 440,
   "roles": [
+   {
+    "date": "2026.11.18-20",
+    "year": 2026,
+    "who": "Uk Sim",
+    "role": "Session Chair & Judge",
+    "event": "Sessions 6-8 to 6-11 and Poster Session, WCPEC-9 / GPVC 2026",
+    "src": "seed"
+   },
+   {
+    "date": "2026.11.17",
+    "year": 2026,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "Sessions 1 and 2, ENGE 2026",
+    "src": "seed"
+   },
+   {
+    "date": "2026.07.14",
+    "year": 2026,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "25th International Conference on Photochemical Conversion and Storage of Solar Energy (IPS-25), Seoul",
+    "src": "seed"
+   },
    {
     "date": "2026.04.08",
     "year": 2026,
@@ -54337,6 +54534,86 @@
     "who": "Uk Sim",
     "role": "Session Chair & Judge",
     "event": "Student Presentation Competition, Korean Electrochemical Society (KECS) 2026 Spring Meeting",
+    "src": "seed"
+   },
+   {
+    "date": "2025.11.13",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair & Judge",
+    "event": "Energy (C1) and Photoelectric (H) Sessions, Photoelectrochemistry Poster Session, Materials Research Society of Korea (MRS-K) 2025 Fall Meeting, Gangneung",
+    "src": "seed"
+   },
+   {
+    "date": "2025.11.06",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "Korean Solar Energy Society (KSES) 2025 Fall Meeting, Yeosu",
+    "src": "seed"
+   },
+   {
+    "date": "2025.09.01",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair & Judge",
+    "event": "HPV Session 1 and Poster Session, Global Photovoltaic Conference 2025 (GPVC 2025), Daejeon",
+    "src": "seed"
+   },
+   {
+    "date": "2025.07.04",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "NANO KOREA 2025",
+    "src": "seed"
+   },
+   {
+    "date": "2025.06.16",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "GCIM 2025 & MRS-K Spring Meeting, Jeju",
+    "src": "seed"
+   },
+   {
+    "date": "2024.12.07",
+    "year": 2024,
+    "who": "Uk Sim",
+    "role": "Judge",
+    "event": "KENTECH–GIST Academic Exchange Festival",
+    "src": "seed"
+   },
+   {
+    "date": "2024.10.16",
+    "year": 2024,
+    "who": "Uk Sim",
+    "role": "Poster Judge",
+    "event": "Korean Ceramic Society (KCerS) 2024 Fall Meeting",
+    "src": "seed"
+   },
+   {
+    "date": "2024.06.10",
+    "year": 2024,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "Global Conference on Innovation Materials (GCIM) 2024",
+    "src": "seed"
+   },
+   {
+    "date": "2023.10.19",
+    "year": 2023,
+    "who": "Uk Sim",
+    "role": "Poster Judge",
+    "event": "Korean Ceramic Society (KCerS) 2023 Fall Meeting",
+    "src": "seed"
+   },
+   {
+    "date": "2023.09.07",
+    "year": 2023,
+    "who": "Uk Sim",
+    "role": "Poster Judge",
+    "event": "Global Photovoltaic Conference 2023 (GPVC 2023), Gwangju",
     "src": "seed"
    },
    {
@@ -55746,7 +56023,8 @@
      "courses": [
       "Materials Science I",
       "Materials Science II",
-      "Introduction to Nano Engineering & Machine Learning"
+      "Introduction to Nano Engineering & Machine Learning",
+      "AI for Nano-Engineering"
      ]
     },
     {
@@ -56253,10 +56531,38 @@
    "since": "2026.03",
    "items": [
     {
+     "date": "2027.02.10",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — Technical Seminar, SK hynix",
+     "text_ko": "심욱 교수 — SK하이닉스 기술세미나",
+     "page": "presentation"
+    },
+    {
      "date": "2026.12.06",
      "kind": "talk",
      "text": "Prof. Uk Sim — Invited Talk, ISEED 2026, Taiwan",
      "text_ko": "심욱 교수 — 대만 ISEED 2026 초청강연",
+     "page": "presentation"
+    },
+    {
+     "date": "2026.12.02",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — Invited Seminar, Advanced Institutes of Convergence Technology (AICT), Seoul National University",
+     "text_ko": "심욱 교수 — 서울대 차세대융합기술연구원 발표",
+     "page": "presentation"
+    },
+    {
+     "date": "2026.11.12",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — Invited Lecture, UNIST, Ulsan",
+     "text_ko": "심욱 교수 — UNIST 초청강의 (울산)",
+     "page": "presentation"
+    },
+    {
+     "date": "2026.11.05",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — Invited Seminar, KENTECH",
+     "text_ko": "심욱 교수 — KENTECH 초청 발표",
      "page": "presentation"
     },
     {
@@ -56393,6 +56699,20 @@
      "page": "presentation",
      "n": 3,
      "awards": 0
+    },
+    {
+     "date": "2026.06.09",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — Seminar, Military Logistics School, Daejeon Convention Center",
+     "text_ko": "심욱 교수 — 군수학교 전체 세미나 (대전컨벤션센터)",
+     "page": "presentation"
+    },
+    {
+     "date": "2026.05.27",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — Invited Seminar, Konkuk University, online",
+     "text_ko": "심욱 교수 — 건국대학교 초청 세미나 (온라인)",
+     "page": "presentation"
     },
     {
      "date": "2026.05",
@@ -59536,12 +59856,21 @@
   },
   {
    "term": "2026 Spring",
+   "level": "UG",
+   "name_ko": "나노공학인공지능",
+   "name_en": "AI for Nano-Engineering",
+   "style_ko": "오프라인수업",
+   "style_en": "In-person class",
+   "when": "FRI 09:00"
+  },
+  {
+   "term": "2026 Spring",
    "level": "G",
    "name_ko": "나노공학입문",
    "name_en": "Introduction to Nano-Engineering",
-   "style_ko": "PBL",
-   "style_en": "Project-based learning (PBL)",
-   "when": "TUE 10:00, THU 10:00"
+   "style_ko": "PBL(1~8주)",
+   "style_en": "Project-based learning (PBL, weeks 1–8)",
+   "when": "TUE 10:00"
   }
  ],
  "stats": {
@@ -59549,7 +59878,7 @@
   "publications_listed": 166,
   "patents_registered": 17,
   "patents_applications": 30,
-  "presentations": 426,
+  "presentations": 440,
   "awards": 75,
   "covers": 25,
   "projects": 27,

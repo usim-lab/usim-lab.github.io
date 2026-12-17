@@ -1,28 +1,449 @@
 {
- "_about": "Hand-checked items for sync/lab_feed.py. calendar.* = read from the NEEL Google Calendar on 2026-12-17 (only the professor's own talks, chair/judge roles and class entries; nothing else from that calendar). With the NEEL_CALENDAR_ICS secret set, lab_feed.py reads the calendar itself and uses talks[].raw here only to keep this wording (or skip:true to hide one). additions = items with a public source.",
+ "_about": "Hand-checked items for sync/lab_feed.py. calendar.* = read from the NEEL Google Calendar on 2026-12-17 (only the professor's own talks, chair/judge roles and class entries; nothing else from that calendar). With the NEEL_CALENDAR_ICS secret set, lab_feed.py reads the calendar itself and uses talks[].key / roles[].keys (rkey = a hash of the calendar line and its date; no calendar text is stored) only to keep this wording (or skip:true to hide one). additions = items with a public source.",
  "calendar": {
   "talks": [
-   {"raw": "욱 GPVC Invited Talk", "date": "2023.09.06", "text_ko": "GPVC 2023 초청강연", "year": 2023, "month": 9, "type": "Invited Conference Presentation", "text": "Uk Sim, Invited Talk, Global Photovoltaic Conference 2023 (GPVC 2023), 2023.09.06"},
-   {"raw": "욱 수소전주기강연(저장/운송)", "date": "2024.02.19", "text_ko": "수소 전주기(저장·운송) 초청강연", "year": 2024, "month": 2, "type": "Invited Lecture", "text": "Uk Sim, Invited Lecture on the Hydrogen Value Chain (Storage and Transport), 2024.02.19"},
-   {"raw": "욱 삼성종기원 수소세미나 발표", "date": "2025.09.11", "text_ko": "삼성종합기술원(SAIT) 수소 세미나 발표", "year": 2025, "month": 9, "type": "Invited Seminar", "text": "Uk Sim, Hydrogen Seminar, Samsung Advanced Institute of Technology (SAIT), 2025.09.11, Rep. of Korea"},
-   {"raw": "대만 한국 초청발표 욱/ 오후 서울대", "date": "2026.03.30", "text_ko": "대만–한국 초청발표", "year": 2026, "month": 3, "type": "Invited Conference Presentation", "text": "Uk Sim, Invited Talk (Taiwan–Korea), 2026.03.30"},
-   {"raw": "현대제철 수전해 강의", "date": "2026.09.11", "text_ko": "현대제철 수전해 강의", "year": 2026, "month": 9, "type": "Invited Lecture", "text": "Uk Sim, Lecture on Water Electrolysis, Hyundai Steel, 2026.09.11, Rep. of Korea"},
-   {"raw": "욱 한밭대 초청강의", "date": "2026.09.17", "text_ko": "한밭대학교 초청강의", "year": 2026, "month": 9, "type": "Invited Lecture", "text": "Uk Sim, Invited Lecture, Hanbat National University, 2026.09.17, Daejeon, Rep. of Korea"},
-   {"raw": "욱 대만 iseed& 초청발표", "date": "2026.12.06-08", "text_ko": "대만 ISEED 2026 초청강연", "year": 2026, "month": 12, "type": "Invited Conference Presentation", "text": "Uk Sim, Invited Talk, ISEED 2026, 2026.12.06-08, Taiwan"},
-   {"raw": "욱 gpvc 초청강연", "skip": true, "why": "same talk as the sheet's GPVC 2022 invited talk"},
-   {"raw": "욱 China-Korea Frontier Conference on Nano-Bio-Energy/ Uk invited Yangzhou Univ", "skip": true, "why": "in the sheet"},
-   {"raw": "욱 발표 국제세미나 rlrc", "skip": true, "why": "in the sheet (International Symposium of Hydrogen Energy Innovative Technology)"}
+   {
+    "key": "e795313468d1e589",
+    "date": "2023.09.06",
+    "text_ko": "GPVC 2023 초청강연",
+    "year": 2023,
+    "month": 9,
+    "type": "Invited Conference Presentation",
+    "text": "Uk Sim, Invited Talk, Global Photovoltaic Conference 2023 (GPVC 2023), 2023.09.06"
+   },
+   {
+    "key": "820600c740b43b50",
+    "date": "2024.02.19",
+    "text_ko": "수소 전주기(저장·운송) 초청강연",
+    "year": 2024,
+    "month": 2,
+    "type": "Invited Lecture",
+    "text": "Uk Sim, Invited Lecture on the Hydrogen Value Chain (Storage and Transport), 2024.02.19"
+   },
+   {
+    "key": "7b44c1be962db45d",
+    "date": "2025.09.11",
+    "text_ko": "삼성종합기술원(SAIT) 수소 세미나 발표",
+    "year": 2025,
+    "month": 9,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Hydrogen Seminar, Samsung Advanced Institute of Technology (SAIT), 2025.09.11, Rep. of Korea"
+   },
+   {
+    "key": "1d42b0d525676eaa",
+    "date": "2026.03.30",
+    "text_ko": "대만–한국 초청발표",
+    "year": 2026,
+    "month": 3,
+    "type": "Invited Conference Presentation",
+    "text": "Uk Sim, Invited Talk (Taiwan–Korea), 2026.03.30"
+   },
+   {
+    "key": "f4017dab324cc4a7",
+    "date": "2026.09.11",
+    "text_ko": "현대제철 수전해 강의",
+    "year": 2026,
+    "month": 9,
+    "type": "Invited Lecture",
+    "text": "Uk Sim, Lecture on Water Electrolysis, Hyundai Steel, 2026.09.11, Rep. of Korea"
+   },
+   {
+    "key": "36445b7863955ba6",
+    "date": "2026.09.17",
+    "text_ko": "한밭대학교 초청강의",
+    "year": 2026,
+    "month": 9,
+    "type": "Invited Lecture",
+    "text": "Uk Sim, Invited Lecture, Hanbat National University, 2026.09.17, Daejeon, Rep. of Korea"
+   },
+   {
+    "key": "4a281ca92928dfb8",
+    "date": "2026.12.06-08",
+    "text_ko": "대만 ISEED 2026 초청강연",
+    "year": 2026,
+    "month": 12,
+    "type": "Invited Conference Presentation",
+    "text": "Uk Sim, Invited Talk, ISEED 2026, 2026.12.06-08, Taiwan"
+   },
+   {
+    "key": "656eccb13a96346f",
+    "skip": true,
+    "why": "same talk as the sheet's GPVC 2022 invited talk"
+   },
+   {
+    "key": "26ab7c1703eefc80",
+    "skip": true,
+    "why": "in the sheet"
+   },
+   {
+    "key": "8b74015935a4266b",
+    "skip": true,
+    "why": "in the sheet (International Symposium of Hydrogen Energy Innovative Technology)"
+   },
+   {
+    "key": "bfa179e0f34023af",
+    "date": "2022.12.09",
+    "year": 2022,
+    "month": 12,
+    "type": "Conference Presentation",
+    "text": "Uk Sim, Presentation, Korean Society of Photoscience (KSP) Meeting, 2022.12.09",
+    "text_ko": "한국광과학회 발표",
+    "invited": false
+   },
+   {
+    "key": "3dac584a216e604e",
+    "date": "2023.02.20",
+    "year": 2023,
+    "month": 2,
+    "type": "Invited Lecture",
+    "text": "Uk Sim, Invited Lecture on the Hydrogen Value Chain (Storage and Transport), 2023.02.20",
+    "text_ko": "수소 전주기(저장·이송) 초청강연"
+   },
+   {
+    "key": "df193a2cb7f19725",
+    "date": "2024.08.07",
+    "year": 2024,
+    "month": 8,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Invited Seminar, Korea Gas Corporation (KOGAS), online, 2024.08.07",
+    "text_ko": "한국가스공사(KOGAS) 초청 세미나 (온라인)"
+   },
+   {
+    "key": "92117de2f0b1aa80",
+    "date": "2025.04.24",
+    "year": 2025,
+    "month": 4,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Seminar on Advancing the Military Logistics Support System, Hana Convention Center, Daejeon University, 2025.04.24",
+    "text_ko": "군수지원체계 발전 세미나 (대전대학교 하나컨벤션)"
+   },
+   {
+    "key": "3bb2983579846d85",
+    "date": "2025.05.09",
+    "year": 2025,
+    "month": 5,
+    "type": "Invited Talk",
+    "text": "Uk Sim, Invited Talk, Wiley Forum, 2025.05.09",
+    "text_ko": "Wiley 포럼 발표"
+   },
+   {
+    "key": "7a164dd1df859c63",
+    "date": "2025.09.09",
+    "year": 2025,
+    "month": 9,
+    "type": "Invited Lecture",
+    "text": "Uk Sim, Invited Lecture, Executive Program, Chonnam National University, 2025.09.09",
+    "text_ko": "전남대학교 최고경영자과정 초청강의"
+   },
+   {
+    "key": "78deb95364e37de6",
+    "date": "2025.09.24",
+    "year": 2025,
+    "month": 9,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Battery Seminar, Guro, Seoul, 2025.09.24",
+    "text_ko": "배터리 세미나 (서울 구로)"
+   },
+   {
+    "key": "b4b87b498d7778f2",
+    "date": "2025.12.02",
+    "year": 2025,
+    "month": 12,
+    "type": "Invited Talk",
+    "text": "Uk Sim, Invited Talk, Vexel, Gonjiam, 2025.12.02",
+    "text_ko": "벡셀 초청 발표 (곤지암)"
+   },
+   {
+    "key": "e83597ae44b2ad1e",
+    "date": "2026.05.27",
+    "year": 2026,
+    "month": 5,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Invited Seminar, Konkuk University, online, 2026.05.27",
+    "text_ko": "건국대학교 초청 세미나 (온라인)"
+   },
+   {
+    "key": "70eb3981b99fd0f6",
+    "date": "2026.06.09",
+    "year": 2026,
+    "month": 6,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Seminar, Military Logistics School, Daejeon Convention Center, 2026.06.09",
+    "text_ko": "군수학교 전체 세미나 (대전컨벤션센터)"
+   },
+   {
+    "key": "c8e7097d00eb2380",
+    "date": "2026.11.05",
+    "year": 2026,
+    "month": 11,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Invited Seminar, KENTECH, 2026.11.05",
+    "text_ko": "KENTECH 초청 발표"
+   },
+   {
+    "key": "bd7c3002c5a82ad1",
+    "date": "2026.11.12",
+    "year": 2026,
+    "month": 11,
+    "type": "Invited Lecture",
+    "text": "Uk Sim, Invited Lecture, UNIST, Ulsan, 2026.11.12",
+    "text_ko": "UNIST 초청강의 (울산)"
+   },
+   {
+    "key": "af2754d9db23bb35",
+    "date": "2026.12.02",
+    "year": 2026,
+    "month": 12,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Invited Seminar, Advanced Institutes of Convergence Technology (AICT), Seoul National University, 2026.12.02",
+    "text_ko": "서울대 차세대융합기술연구원 발표"
+   },
+   {
+    "key": "40d741c16b72b3ab",
+    "date": "2027.02.10",
+    "year": 2027,
+    "month": 2,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Technical Seminar, SK hynix, 2027.02.10",
+    "text_ko": "SK하이닉스 기술세미나"
+   },
+   {
+    "key": "b920f3bac951e837",
+    "skip": true
+   },
+   {
+    "key": "7c8d3f16fa5944cf",
+    "skip": true
+   },
+   {
+    "key": "47ad68d63b54ed00",
+    "skip": true
+   },
+   {
+    "key": "c3a198e7f1c80c67",
+    "skip": true
+   }
   ],
   "roles": [
-   {"src": "seed", "date": "2023.07.06", "year": 2023, "who": "Uk Sim", "role": "Session Chair", "event": "NANO KOREA 2023"},
-   {"src": "seed", "date": "2026.04.02", "year": 2026, "who": "Uk Sim", "role": "Session Chair & Judge", "event": "Student Presentation Competition, Korean Electrochemical Society (KECS) 2026 Spring Meeting"},
-   {"src": "seed", "date": "2026.04.08", "year": 2026, "who": "Gyoung Hwa Jeong", "role": "Session Chair", "event": "Session G03, Korean Ceramic Society (KCerS) 2026 Spring Meeting"}
+   {
+    "keys": [
+     "17060da72aaabbe3"
+    ],
+    "src": "seed",
+    "date": "2023.07.06",
+    "year": 2023,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "NANO KOREA 2023"
+   },
+   {
+    "keys": [
+     "2250889ba40f267b"
+    ],
+    "src": "seed",
+    "date": "2023.09.07",
+    "year": 2023,
+    "who": "Uk Sim",
+    "role": "Poster Judge",
+    "event": "Global Photovoltaic Conference 2023 (GPVC 2023), Gwangju"
+   },
+   {
+    "keys": [
+     "c36ed5a01b979d25"
+    ],
+    "src": "seed",
+    "date": "2023.10.19",
+    "year": 2023,
+    "who": "Uk Sim",
+    "role": "Poster Judge",
+    "event": "Korean Ceramic Society (KCerS) 2023 Fall Meeting"
+   },
+   {
+    "keys": [
+     "c9e05441e1e2df57"
+    ],
+    "src": "seed",
+    "date": "2024.06.10",
+    "year": 2024,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "Global Conference on Innovation Materials (GCIM) 2024"
+   },
+   {
+    "keys": [
+     "d0762611d4e189d4"
+    ],
+    "src": "seed",
+    "date": "2024.10.16",
+    "year": 2024,
+    "who": "Uk Sim",
+    "role": "Poster Judge",
+    "event": "Korean Ceramic Society (KCerS) 2024 Fall Meeting"
+   },
+   {
+    "keys": [
+     "df29dc316c7d871e"
+    ],
+    "src": "seed",
+    "date": "2024.12.07",
+    "year": 2024,
+    "who": "Uk Sim",
+    "role": "Judge",
+    "event": "KENTECH–GIST Academic Exchange Festival"
+   },
+   {
+    "keys": [
+     "c7c0827141ccd079"
+    ],
+    "src": "seed",
+    "date": "2025.06.16",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "GCIM 2025 & MRS-K Spring Meeting, Jeju"
+   },
+   {
+    "keys": [
+     "35c6137b9ece22dc"
+    ],
+    "src": "seed",
+    "date": "2025.07.04",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "NANO KOREA 2025"
+   },
+   {
+    "keys": [
+     "f7c8dda23110ecc7",
+     "8dbdc3823312543e"
+    ],
+    "src": "seed",
+    "date": "2025.09.01",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair & Judge",
+    "event": "HPV Session 1 and Poster Session, Global Photovoltaic Conference 2025 (GPVC 2025), Daejeon"
+   },
+   {
+    "keys": [
+     "7a2ca6a9da730624"
+    ],
+    "src": "seed",
+    "date": "2025.11.06",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "Korean Solar Energy Society (KSES) 2025 Fall Meeting, Yeosu"
+   },
+   {
+    "keys": [
+     "34939b3be8ebb2a1",
+     "387241f31484d59e",
+     "5909b561f412d721"
+    ],
+    "src": "seed",
+    "date": "2025.11.13",
+    "year": 2025,
+    "who": "Uk Sim",
+    "role": "Session Chair & Judge",
+    "event": "Energy (C1) and Photoelectric (H) Sessions, Photoelectrochemistry Poster Session, Materials Research Society of Korea (MRS-K) 2025 Fall Meeting, Gangneung"
+   },
+   {
+    "keys": [
+     "0664cd8634031c51"
+    ],
+    "src": "seed",
+    "date": "2026.04.02",
+    "year": 2026,
+    "who": "Uk Sim",
+    "role": "Session Chair & Judge",
+    "event": "Student Presentation Competition, Korean Electrochemical Society (KECS) 2026 Spring Meeting"
+   },
+   {
+    "keys": [
+     "abfe5e827a0bac27"
+    ],
+    "src": "seed",
+    "date": "2026.07.14",
+    "year": 2026,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "25th International Conference on Photochemical Conversion and Storage of Solar Energy (IPS-25), Seoul"
+   },
+   {
+    "keys": [
+     "9c2ea8f4f82a93c7",
+     "e33d735bc70ece42",
+     "7efd2b943798c265"
+    ],
+    "src": "seed",
+    "date": "2026.11.17",
+    "year": 2026,
+    "who": "Uk Sim",
+    "role": "Session Chair",
+    "event": "Sessions 1 and 2, ENGE 2026"
+   },
+   {
+    "keys": [
+     "c0cc0e11ec0183c9",
+     "5a7ff63aeaf37f5f",
+     "f04c780299a06f06",
+     "c5d2728c272267be",
+     "652f861dda44cd05"
+    ],
+    "src": "seed",
+    "date": "2026.11.18-20",
+    "year": 2026,
+    "who": "Uk Sim",
+    "role": "Session Chair & Judge",
+    "event": "Sessions 6-8 to 6-11 and Poster Session, WCPEC-9 / GPVC 2026"
+   },
+   {
+    "keys": [
+     "71489c046c5a5747"
+    ],
+    "skip": true,
+    "note": "KECS 2025 Fall (Busan) or KHNES 2025 Fall (Jeju)?"
+   },
+   {
+    "src": "seed",
+    "date": "2026.04.08",
+    "year": 2026,
+    "who": "Gyoung Hwa Jeong",
+    "role": "Session Chair",
+    "event": "Session G03, Korean Ceramic Society (KCerS) 2026 Spring Meeting"
+   }
   ],
   "classes": [
-   {"term": "2026 Spring", "level": "UG", "name": "재료과학1(금속재료)", "style": "플립러닝수업", "when": "MON 10:30"},
-   {"term": "2026 Spring", "level": "G", "name": "나노공학입문", "style": "PBL", "when": "TUE 10:00, THU 10:00"},
-   {"term": "2026 Fall", "level": "UG", "name": "재료과학2(비금속재료)", "style": "플립러닝수업", "when": "WED 13:30"},
-   {"term": "2026 Fall", "level": "G", "name": "전문가초청특강2", "style": "", "when": "THU 16:00"}
+   {
+    "term": "2026 Spring",
+    "level": "UG",
+    "name": "재료과학1(금속재료)",
+    "style": "플립러닝수업",
+    "when": "MON 10:30"
+   },
+   {
+    "term": "2026 Spring",
+    "level": "G",
+    "name": "나노공학입문",
+    "style": "PBL",
+    "when": "TUE 10:00, THU 10:00"
+   },
+   {
+    "term": "2026 Fall",
+    "level": "UG",
+    "name": "재료과학2(비금속재료)",
+    "style": "플립러닝수업",
+    "when": "WED 13:30"
+   },
+   {
+    "term": "2026 Fall",
+    "level": "G",
+    "name": "전문가초청특강2",
+    "style": "",
+    "when": "THU 16:00"
+   }
   ],
   "course_names": {
    "재료과학1(금속재료)": "Materials Science I (Metallic Materials)",
@@ -30,15 +451,23 @@
    "나노공학입문": "Introduction to Nano-Engineering",
    "전문가초청특강2": "Special Lectures by Invited Experts II",
    "플립러닝수업": "Flipped learning",
-   "PBL": "Project-based learning (PBL)"
+   "PBL": "Project-based learning (PBL)",
+   "나노공학인공지능": "AI for Nano-Engineering",
+   "오프라인수업": "In-person class",
+   "PBL(1~8주)": "Project-based learning (PBL, weeks 1–8)"
   }
  },
  "additions": {
   "awards": [
-   {"year": 2026, "date": "2026.09", "recipient": "Seonghyeon Park", "category": "academic",
+   {
+    "year": 2026,
+    "date": "2026.09",
+    "recipient": "Seonghyeon Park",
+    "category": "academic",
     "headline": "Seonghyeon Park. 1st Place, Thesis Submission Qualification Exam (TSQE), 2026 Fall, Dept. of Nano Science and Technology, SKKU",
     "headline_ko": "박성현, 나노과학기술학과 논문제출자격시험(TSQE) 2026학년도 2학기 1위",
-    "source": "https://saint.skku.edu/05_03/472"}
+    "source": "https://saint.skku.edu/05_03/472"
+   }
   ],
   "press": []
  }

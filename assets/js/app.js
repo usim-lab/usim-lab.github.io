@@ -96,6 +96,9 @@
   };
   const t = (k) => (T[LANG || "ko"] && T[LANG || "ko"][k] != null ? T[LANG || "ko"][k] : (T.ko[k] != null ? T.ko[k] : k));
   const L2 = (ko, en) => (LANG === "en" ? en : ko);
+  // "2027.02.10" or "2026.12.06-08": true while the talk (its last day) is still ahead
+  const isUpcoming = (d) => { const m = String(d || "").match(/^(\d{4})\.(\d{1,2})\.(\d{1,2})(?:-(\d{1,2}))?/); return !!m && new Date(+m[1], +m[2] - 1, +(m[4] || m[3]), 23, 59) > new Date(); };
+  const upTag = (d) => (isUpcoming(d) ? `<span class="tag green" style="margin-right:6px">${L2("예정", "Upcoming")}</span>` : "");
 
   /* ---------------- content translation (data/i18n.js, built by sync/i18n.py) ----------------
      The mirrored Google-Sites data keeps its original wording; on a language switch every displayed
@@ -1263,7 +1266,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
   function presRoles() {
     const R = (D.presentations && D.presentations.roles) || [];
     if (!R.length) return "";
-    const role = (r) => LANG === "en" ? r.role : r.role.replace("Session Chair & Judge", "좌장 · 심사").replace("Session Chair", "좌장").replace("Judge", "심사");
+    const role = (r) => LANG === "en" ? r.role : r.role.replace("Session Chair & Judge", "좌장 · 심사").replace("Session Chair", "좌장").replace("Poster Judge", "포스터 심사").replace("Judge", "심사");
     const who = (r) => r.who === "Uk Sim" ? L2("심욱 교수", "Prof. Uk Sim") : esc(r.who);
     return `<details class="lg card flat pres-roles reveal"><summary><span class="kicker">${L2("좌장 · 심사", "Session chair · Judge")}</span><span class="cnt">${R.length}</span></summary>${R.map((r) => `<div class="press-row"><span class="dt">${esc(r.date)}</span><span><span class="tag gray" style="margin-right:6px">${esc(role(r))}</span>${who(r)} — ${esc(r.event)}</span></div>`).join("")}</details>`;
   }
@@ -1280,7 +1283,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
         if (terms.length) items = items.filter((i) => { const hay = (i.text + " " + i.type).toLowerCase(); return terms.every((x) => hay.includes(x)); });
         if (!items.length) return "";
         total += items.length;
-        return `<div class="year-head"><h3 class="display">${y.year || "—"}</h3><div class="line"></div><span class="cnt">${items.length}</span></div><div class="lg" style="padding:6px 22px">${items.map((i) => `<div class="row-item" id="pres-${i.num}"${aiAttr("pres:" + i.num, i.text.slice(0, 60))}><div class="row-date">${String(i.num).padStart(3, "0")}</div><div class="row-body"><div class="row-sub rich" style="color:var(--ink);font-size:14px">${i.type ? `<span class="tag ${i.invited ? "gold" : "gray"}" style="margin-right:6px">${esc(i.type.replace(/Conference Presentation/, "Conference"))}</span>` : ""}${hl(i.html)}</div></div></div>`).join("")}</div>`;
+        return `<div class="year-head"><h3 class="display">${y.year || "—"}</h3><div class="line"></div><span class="cnt">${items.length}</span></div><div class="lg" style="padding:6px 22px">${items.map((i) => `<div class="row-item" id="pres-${i.num}"${aiAttr("pres:" + i.num, i.text.slice(0, 60))}><div class="row-date">${String(i.num).padStart(3, "0")}</div><div class="row-body"><div class="row-sub rich" style="color:var(--ink);font-size:14px">${upTag(i.date)}${i.type ? `<span class="tag ${i.invited ? "gold" : "gray"}" style="margin-right:6px">${esc(i.type.replace(/Conference Presentation/, "Conference"))}</span>` : ""}${hl(i.html)}</div></div></div>`).join("")}</div>`;
       }).join("") || `<div class="empty">${t("no_results")}</div>`;
       $("#pres-count").textContent = `${total} / ${stats.pres}`;
     }
@@ -1375,7 +1378,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     if (!U || !U.items || !U.items.length) return "";
     const year = (U.since || "2026").slice(0, 4);
     const pres = PRES.filter((y) => String(y.year) === year).reduce((n, y) => n + y.items.length, 0);
-    const talks = U.items.filter((u) => u.kind === "talk").length;
+    const talks = U.items.filter((u) => u.kind === "talk" && String(u.date).startsWith(year)).length;
     const aw = AWARDS.filter((a) => String(a.year).startsWith(year)).length;
     const tiles = [[U.papers_2026, L2("논문", "Papers"), "#/publication"], [U.covers_2026, L2("표지 논문", "Covers"), "#/publication/cover"], [pres, L2("학회 발표", "Presentations"), "#/presentation"], [talks, L2("교수 초청강연", "Invited talks"), "#/presentation"], [aw, L2("수상", "Awards"), "#/award"]].filter((x) => x[0]);
     const row = (u) => {
@@ -1383,7 +1386,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
       const text = LANG === "ko" && u.text_ko ? u.text_ko : u.text;
       const href = u.link || (u.num ? `#/publication#pub-${u.num}` : k[3] ? `#/${k[3]}` : "");
       const ext = /^https?:/.test(href);
-      return `<div class="up-row"><span class="dt">${esc(u.date)}</span><span class="tag ${k[2]}">${L2(k[0], k[1])}</span>${href ? `<a href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(text)}</a>` : `<span>${esc(text)}</span>`}</div>`;
+      return `<div class="up-row"><span class="dt">${esc(u.date)}</span><span class="tag ${k[2]}">${L2(k[0], k[1])}</span>${href ? `<a href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${upTag(u.date)}${esc(text)}</a>` : `<span>${upTag(u.date)}${esc(text)}</span>`}</div>`;
     };
     return `<div class="sec-head" style="margin-bottom:16px"><p class="reveal kicker">SKKU SAINT · ${esc(U.since.replace(".", "."))} –</p><h2 class="reveal d-1 display" style="font-size:clamp(26px,3.6vw,40px)">${L2("NEEL 소식", "Lab updates")}</h2></div>
   <div class="up-tiles reveal">${tiles.map(([n, l, h]) => `<a class="lg up-tile" href="${h}"><b>${fmtN(n)}</b><span>${l} · ${year}</span></a>`).join("")}</div>

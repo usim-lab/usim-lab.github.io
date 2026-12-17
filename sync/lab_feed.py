@@ -7,10 +7,14 @@ Sources (each optional; a failing source keeps its last good data in sync/feed.j
      every conference presentation since 2022 + award remarks (Best Poster Award …) + session-chair notes.
   2. NEEL Google Calendar: the calendar's private iCal address in env NEEL_CALENDAR_ICS
      (owner: Calendar settings → "iCal 형식의 비공개 주소"; stored as a GitHub secret).
-     Only the professor's own talks ("욱 … 초청강연/발표/강의"), session chair/judge roles and
-     class entries ("[학부수업] …", "[대학원수업] …") are taken. Leave, meetings, deadlines and
-     hosted seminars never leave the calendar.
-     Without the secret, sync/feed_seed.json (read once from the calendar, hand-checked) is used.
+     The address is an Apps Script web app in a lab member's Google account ("NEEL 홈페이지 캘린더 연동",
+     read-only) that already exports only the professor's own talks / chair / judge lines and class entries.
+     Every seminar, lecture or talk of the professor ("욱 … 세미나/강연/강의/발표") goes on the site by itself;
+     project evaluations (발표평가), kick-offs, checks, hosting, info sessions and internal workshops do not.
+     Conference session-chair / poster-judge lines go to the chair box; thesis and project reviews do not.
+     Leave, meetings, deadlines and hosted seminars never leave the calendar.
+     Hand-checked wording for past entries lives in sync/feed_seed.json, keyed by rkey() = a hash of the calendar line,
+     so no calendar text is ever committed.
   3. SAINT news board (saint.skku.edu/05_01): posts whose title names the professor or the lab.
   4. sync/feed_seed.json "additions": hand-checked items with a source (e.g. a TSQE result).
 
@@ -19,6 +23,7 @@ Output: sync/feed.json — merged into data/content.json by sync_site.py (merge_
 usage: python3 sync/lab_feed.py            (CI runs it before sync_site.py)
 """
 import datetime as dt
+import hashlib
 import html
 import io
 import json
@@ -196,6 +201,11 @@ def award_name(note):
 TALK = re.compile(r"초청\s*강연|초청\s*발표|초청\s*강의|초청강연|invited|keynote|plenary|기조\s*강연|발표|강연|강의|세미나|talk", re.I)
 NOT_TALK = re.compile(r"욱\s*초청|host|주최|미팅|회의|마감|제출|준비|접수|등록|자료|송부|연차|휴가|위촉식|심사위원회", re.I)
 INVITED = re.compile(r"초청|invited|keynote|plenary|기조\s*강연", re.I)
+# a talk-like line that is not a talk: proposal evaluations, kick-offs, checks, hosting, info sessions, MOUs …
+NOT_PUBLIC = re.compile(r"평가|킥오프|kick.?off|점검|설명회|사회|진행|mou|섭외|신입생|대학발전|테스트|\btest\b|\?", re.I)
+WORKSHOP = re.compile(r"워크샵|워크숍|workshop", re.I)  # project workshops; an invited workshop talk still counts
+CONF_ROLE = re.compile(r"좌장|session\s*chair|포스터\s*심사", re.I)
+NOT_CONF_ROLE = re.compile(r"디펜스|박사|석사|논자시|학위|과제|장비|기획|나노소재단|평가|심사위원회", re.I)
 ME = re.compile(r"(^|[\s\[/(])(욱|심욱|Uk)(?=[\s\]/),]|$)")
 CLASS = re.compile(r"^\s*\[(학부|대학원)\s*수업\]\s*([^:/]+?)\s*(?::\s*([^/]+))?\s*(?:/.*)?$")
 
@@ -232,9 +242,13 @@ def from_calendar(events):
             if re.search(r"휴강|수업\s*x|중간고사|기말고사", s, re.I):
                 continue
             term = "%d %s" % (st.year, "Spring" if st.month <= 7 else "Fall")
-            key = (term, cm.group(2).strip())
-            c = classes.setdefault(key, {"term": term, "level": "UG" if cm.group(1) == "학부" else "G", "name": cm.group(2).strip(),
-                                         "style": (cm.group(3) or "").strip(), "slots": {}})
+            name, style = cm.group(2).strip(), (cm.group(3) or "").strip()
+            pm = re.match(r"(.+?)\s*\(([^()]*수업)\)$", name)  # "나노공학인공지능(오프라인수업)" → name + style
+            if pm:
+                name, style = pm.group(1).strip(), style or pm.group(2).strip()
+            key = (term, name)
+            c = classes.setdefault(key, {"term": term, "level": "UG" if cm.group(1) == "학부" else "G", "name": name,
+                                         "style": style, "slots": {}})
             if not e["allday"]:
                 slot = "%s %02d:%02d" % ("MON TUE WED THU FRI SAT SUN".split()[st.weekday()], st.hour, st.minute)
                 c["slots"][slot] = c["slots"].get(slot, 0) + 1
@@ -242,10 +256,12 @@ def from_calendar(events):
         if not ME.search(s):
             continue
         if re.search(r"좌장|session chair|심사", s, re.I) and not NOT_TALK.search(s):
-            roles.append({"src": "calendar", "date": st.strftime("%Y.%m.%d"), "year": st.year, "who": "Uk Sim", "raw": s})
+            roles.append({"src": "calendar", "date": st.strftime("%Y.%m.%d"), "year": st.year, "who": "Uk Sim", "raw": s,
+                          "public": bool(CONF_ROLE.search(s)) and not NOT_CONF_ROLE.search(s)})
             continue
         if TALK.search(s) and not NOT_TALK.search(s):
-            talks.append({"src": "calendar", "date": st.strftime("%Y.%m.%d"), "year": st.year, "month": st.month, "raw": s})
+            talks.append({"src": "calendar", "date": st.strftime("%Y.%m.%d"), "year": st.year, "month": st.month, "raw": s,
+                          "public": public_talk(s)})
     out_cls = []
     for c in classes.values():
         slots = sorted(c.pop("slots").items(), key=lambda x: -x[1])
@@ -254,12 +270,52 @@ def from_calendar(events):
     return talks, roles, out_cls
 
 
+def rkey(raw, date=""):
+    """A calendar line is matched by this hash, never by its text: the repo and its CI logs are public, the calendar is not
+    (its lines name other people, rooms and talks that stay internal). date "" = the same line on any day."""
+    return hashlib.sha256(("%s|%s" % (str(date or "")[:10], re.sub(r"\s+", " ", raw).strip())).encode("utf-8")).hexdigest()[:16]
+
+
+def public_talk(raw):
+    """Is this calendar line one of the professor's own talks that may go on the site?"""
+    if NOT_PUBLIC.search(raw):
+        return False
+    return bool(INVITED.search(raw)) or not WORKSHOP.search(raw)
+
+
+def talk_type(raw):
+    if re.search(r"강의|lecture", raw, re.I):
+        return "Invited Lecture"
+    if re.search(r"세미나|seminar|강연|talk|초청|invited|keynote|plenary|기조", raw, re.I):
+        return "Invited Seminar"
+    return "Presentation"
+
+
 def clean_talk(raw):
-    """Calendar wording → a short public line ('욱 한밭대 초청강의' → '한밭대 초청강의')."""
-    s = ME.sub(" ", raw)
+    """Calendar wording → a short public line ('욱 ○○대 세미나 /온라인 홍길동교수' → '○○대 세미나')."""
+    s = re.sub(r"\(([^()]*)\)", lambda m: "(" + m.group(1).replace("/", "·") + ")", raw)  # "(저장/이송)" stays whole
+    s = re.sub(r"^[가-힣]{3}(\s+[가-힣]{3})+\s+(?=(욱|심욱)\s)", " ", s)  # "홍길동 김철수 욱 …": co-speakers' names
+    s = re.sub(r"[가-힣]{2,4}\s*교수(님)?", " ", s)  # "홍길동교수" — the host, not the talk
+    s = ME.sub(" ", s)
     s = re.sub(r"\[[^\]]*\]", " ", s)
-    s = re.sub(r"\s*/\s*(오전|오후).*$", "", s)
-    return re.sub(r"\s+", " ", s).strip(" /,")
+    s = re.sub(r"(오전|오후)\s*", " ", s)
+    s = re.sub(r"\d{1,2}:\d{2}(\s*[-~]\s*\d{1,2}:\d{2})?", " ", s)  # times
+    s = re.sub(r"\brm\s*\d+\b", " ", s, flags=re.I)  # rooms
+    s = s.split("/")[0] if s.split("/")[0].strip() else s.replace("/", " ")  # what follows "/" is a place or a person
+    return re.sub(r"\s+", " ", s).strip(" /,&")
+
+
+def role_line(raw):
+    """'ENGE 좌장 1 / 심욱' → ('Session Chair', 'ENGE'); None when no event is named."""
+    role = "Poster Judge" if re.search(r"포스터\s*심사", raw) else "Session Chair"
+    if re.search(r"좌장", raw) and re.search(r"심사", raw):
+        role = "Session Chair & Judge"
+    s = re.sub(r"[가-힣]{2,4}\s*교수님?\s*->.*?변경|[가-힣]{2,4}\s*교수님?", " ", raw)  # "홍길동 교수님-> 심욱 변경"
+    s = re.sub(r"(^|[\s\[/(])(욱|심욱|Uk)(?=[\s\]/),&]|$)", " ", s)
+    s = re.sub(r"좌장|포스터\s*심사위원|포스터\s*심사|심사위원|심사|session\s*chair|교수님|->.*?변경|(오전|오후)", " ", s, flags=re.I)
+    s = re.sub(r"\d{1,2}:\d{2}(\s*[-~]\s*\d{1,2}:\d{2})?|\brm\s*\d+\b|\b\d+(-\d+)?\b", " ", s, flags=re.I)
+    s = re.sub(r"\s+", " ", s.replace("/", " ").replace("&", " ")).strip(" ,")
+    return (role, s) if re.search(r"[A-Za-z가-힣]{2,}", s) else None
 
 
 # ---------------------------------------------------------------- 3. SAINT news
@@ -313,21 +369,42 @@ def main():
     if ics:
         try:
             talks, roles, classes = from_calendar(parse_ics(get(ics).decode("utf-8", "replace")))
-            known = {o["raw"] for o in cal.get("talks", []) if o.get("raw")}
-            new, held = [], []
+            # hand-checked lines (kept wording, or skip) are matched by rkey(raw calendar text, date):
+            # the same wording on another day is a new talk; a seed key made without a date matches any day
+            known = {o["key"] for o in cal.get("talks", []) if o.get("key")}
+            known_roles = {k for o in cal.get("roles", []) for k in o.get("keys", [])}
+            new, held = [], 0
             for t in talks:
-                if t["raw"] in known:
-                    continue  # hand-checked already (kept wording, or skip)
-                if INVITED.search(t["raw"]):  # an explicit invited talk goes on the site by itself
-                    new.append(dict(t, text="Uk Sim, %s, %s" % (clean_talk(t["raw"]), t["date"]), type="Invited Seminar"))
-                else:  # "욱 발표", "욱 강의" … could be internal: a person adds it to feed_seed.json
-                    held.append(t)
+                raw = t.pop("raw")
+                if rkey(raw, t["date"]) in known or rkey(raw) in known:
+                    continue
+                if not t.pop("public"):
+                    held += 1  # an evaluation, kick-off, hosting … stays in the calendar
+                    continue
+                line = clean_talk(raw)
+                new.append(dict(t, key=rkey(raw, t["date"]), text="Uk Sim, %s, %s" % (line, t["date"]), text_ko=line, type=talk_type(raw)))
+            new_roles, by_event = [], {}
+            for r in roles:
+                raw = r.pop("raw")
+                if rkey(raw, r["date"]) in known_roles or not r.pop("public"):
+                    continue
+                rl = role_line(raw)
+                if not rl:
+                    continue
+                k = (r["date"][:7], rl[1].lower())  # several sessions of one meeting → one line
+                if k in by_event:
+                    if rl[0] != by_event[k]["role"]:
+                        by_event[k]["role"] = "Session Chair & Judge"
+                    by_event[k]["keys"].append(rkey(raw, r["date"]))
+                    continue
+                by_event[k] = dict(r, role=rl[0], event=rl[1], keys=[rkey(raw, r["date"])])
+                new_roles.append(by_event[k])
             have = {(c["term"], c["name"]) for c in classes}
-            cal = dict(cal, talks=cal.get("talks", []) + new,
+            cal = dict(cal, talks=cal.get("talks", []) + new, roles=cal.get("roles", []) + new_roles,
                        classes=classes + [c for c in cal.get("classes", []) if (c["term"], c["name"]) not in have])
-            # held items are only counted: the repo and its CI logs are public, the calendar is not
-            feed["sources"]["calendar"] = ("ics: %d new invited talks, %d classes; %d talk-like and %d chair/judge entries not published "
-                                           "(add them to sync/feed_seed.json to publish)" % (len(new), len(classes), len(held), len(roles)))
+            # only counts go to the log: the repo and its CI logs are public, the calendar is not
+            feed["sources"]["calendar"] = ("calendar: %d new talks, %d new chair/judge lines, %d classes; %d evaluation-type lines left out"
+                                           % (len(new), len(new_roles), len(classes), held))
         except Exception as e:
             log("   ! calendar failed, using seed:", e)
             feed["sources"]["calendar"] = "seed (%s)" % e
