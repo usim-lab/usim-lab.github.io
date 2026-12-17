@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:09Z",
+ "updated": "2026-12-17T07:19Z",
  "sources": {
   "sheet": "ok",
   "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
@@ -5085,6 +5085,52 @@
    "date": "2026-08-08"
   }
  ],
+ "saint_checked": [
+  "https://saint.skku.edu/03_02/138",
+  "https://saint.skku.edu/03_02/139",
+  "https://saint.skku.edu/03_02/140",
+  "https://saint.skku.edu/03_02/141",
+  "https://saint.skku.edu/03_02/142",
+  "https://saint.skku.edu/03_02/146",
+  "https://saint.skku.edu/03_02/147",
+  "https://saint.skku.edu/03_02/148",
+  "https://saint.skku.edu/03_02/149",
+  "https://saint.skku.edu/03_02/150",
+  "https://saint.skku.edu/03_02/151",
+  "https://saint.skku.edu/03_02/152",
+  "https://saint.skku.edu/03_02/153",
+  "https://saint.skku.edu/03_02/155",
+  "https://saint.skku.edu/03_02/156",
+  "https://saint.skku.edu/05_01/130",
+  "https://saint.skku.edu/05_01/131",
+  "https://saint.skku.edu/05_01/132",
+  "https://saint.skku.edu/05_01/133",
+  "https://saint.skku.edu/05_01/134",
+  "https://saint.skku.edu/05_01/135",
+  "https://saint.skku.edu/05_01/136",
+  "https://saint.skku.edu/05_01/137",
+  "https://saint.skku.edu/05_01/138",
+  "https://saint.skku.edu/05_01/139",
+  "https://saint.skku.edu/05_01/140",
+  "https://saint.skku.edu/05_01/141",
+  "https://saint.skku.edu/05_01/142",
+  "https://saint.skku.edu/05_01/143",
+  "https://saint.skku.edu/05_01/144",
+  "https://saint.skku.edu/05_01/145",
+  "https://saint.skku.edu/05_01/146",
+  "https://saint.skku.edu/05_01/147",
+  "https://saint.skku.edu/05_01/156",
+  "https://saint.skku.edu/05_01/158",
+  "https://saint.skku.edu/05_01/159",
+  "https://saint.skku.edu/05_01/160",
+  "https://saint.skku.edu/05_01/162",
+  "https://saint.skku.edu/05_01/163",
+  "https://saint.skku.edu/05_01/164",
+  "https://saint.skku.edu/05_01/165",
+  "https://saint.skku.edu/05_01/166",
+  "https://saint.skku.edu/05_01/167",
+  "https://saint.skku.edu/05_01/168"
+ ],
  "additions": {
   "awards": [
    {
@@ -5098,6 +5144,14 @@
     "note": "exam taken in November 2026 (user, 2026-12-17)"
    }
   ],
-  "press": []
+  "press": [
+   {
+    "date": "2026-08-08",
+    "title": "SAINT and Thailand’s NANOTEC Open a New Chapter in Their Long-Standing Partnership (MOU signed 2026.07.08, Thailand Science Park)",
+    "url": "https://saint.skku.edu/03_02/151",
+    "src": "seed",
+    "note": "Prof. Uk Sim was in the SKKU delegation (Bangkok, 2026.07.06-08) with Prof. Il Jeon et al. (S-PRESS 2026-07-23, already listed); the SAINT post does not name the professors"
+   }
+  ]
  }
 }

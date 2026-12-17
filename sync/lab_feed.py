@@ -342,24 +342,60 @@ def role_line(raw):
 NEWS_HIT = re.compile(r"심욱|Uk\s*Sim|NEEL|닐\s*사이언스", re.I)
 
 
-def saint_news(pages=2):
-    found = []
-    for p in range(1, pages + 1):
-        t = get("https://saint.skku.edu/05_01?page=%d" % p).decode("utf-8", "replace")
-        for num, label in re.findall(r'<a[^>]+href="https://saint\.skku\.edu/05_01/(\d+)[^"]*"[^>]*>([\s\S]*?)</a>', t):
-            title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", label))).strip()
-            if title and NEWS_HIT.search(title) and not any(f["url"].endswith("/" + num) for f in found):
-                found.append({"src": "saint", "title": title, "url": "https://saint.skku.edu/05_01/" + num})
-    for f in found:  # post date from the article page
-        try:
-            a = get(f["url"]).decode("utf-8", "replace")
-            m = re.search(r"Date\s*</strong>\s*<strong[^>]*>\s*(\d\d)-(\d\d)-(\d\d)", a) or re.search(r"(\d\d)-(\d\d)-(\d\d)\s+\d\d:\d\d", a)
-            f["date"] = "20%s-%s-%s" % m.groups() if m else ""
-        except Exception as e:
-            f["date"] = ""
-            log("   ! saint article", f["url"], e)
-    log("   saint news: %d" % len(found))
-    return found
+SAINT_BOARDS = [("05_01", 2), ("03_02", 1)]  # News + Updates (2 pages), Research Highlight (1 page)
+
+
+def lab_names():
+    """Current members' full English names (from the site data) — an article naming one is about the lab."""
+    try:
+        d = json.load(open(os.path.join(HERE, "..", "data", "content.json"), encoding="utf-8"))
+    except Exception:
+        return []
+    out = set()
+    for g in d.get("members", []):
+        if re.search(r"alumni", str(g.get("title", "")), re.I):
+            continue
+        for m in re.finditer(r'"name(?:_en)?":\s*"(?:Dr\.\s*)?([A-Z][A-Za-z]+(?:[\s\-][A-Z][A-Za-z]+)+)', json.dumps(g, ensure_ascii=False)):
+            out.add(m.group(1))
+    return sorted(out)
+
+
+def saint_news(checked=()):
+    """SAINT articles about the lab: the title names the professor / NEEL, or (read once per article) the text names
+    the professor, NEEL or a current member. Returns (found, checked URLs that were not about the lab)."""
+    names = lab_names()
+    hit_text = re.compile(NEWS_HIT.pattern + "".join("|" + re.escape(n) for n in names), re.I)
+    found, miss, checked = [], [], set(checked)
+    for board, pages in SAINT_BOARDS:
+        for p in range(1, pages + 1):
+            t = get("https://saint.skku.edu/%s?page=%d" % (board, p)).decode("utf-8", "replace")
+            for num, label in re.findall(r'<a[^>]+href="https://saint\.skku\.edu/%s/(\d+)[^"]*"[^>]*>([\s\S]*?)</a>' % board, t):
+                url = "https://saint.skku.edu/%s/%s" % (board, num)
+                title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", label))).strip()
+                if not title or any(f["url"] == url for f in found) or url in miss:
+                    continue
+                if not NEWS_HIT.search(title) and url in checked:
+                    miss.append(url)
+                    continue
+                try:
+                    a = get(url).decode("utf-8", "replace")
+                except Exception as e:
+                    log("   ! saint article", url, safe_err(e))
+                    continue
+                # the article body only: the page also lists the previous / next posts' titles
+                art = re.search(r'id="bo_v_con"[^>]*>([\s\S]*?)(?:id="bo_v_share"|class="bo_v_nb|id="bo_vc"|$)', a)
+                main = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<script[\s\S]*?</script>|<style[\s\S]*?</style>", "",
+                                                                                       art.group(1) if art else ""))))[:20000]
+                if not (NEWS_HIT.search(title) or hit_text.search(main)):
+                    miss.append(url)
+                    continue
+                full = re.search(r"<title>\s*([^<]*?)\s*&gt;[^<]*</title>|<title>\s*([^<>]*?)\s*>[^<]*</title>", a)
+                if full and (full.group(1) or full.group(2)):
+                    title = html.unescape(full.group(1) or full.group(2)).strip()  # the list cuts long titles with "…"
+                m = re.search(r"Date\s*</strong>\s*<strong[^>]*>\s*(\d\d)-(\d\d)-(\d\d)", a) or re.search(r"(\d\d)-(\d\d)-(\d\d)\s+\d\d:\d\d", a)
+                found.append({"src": "saint", "title": title, "url": url, "date": "20%s-%s-%s" % m.groups() if m else ""})
+    log("   saint news: %d about the lab, %d other articles skipped (%d names matched)" % (len(found), len(miss), len(names)))
+    return found, sorted(set(miss) | (checked - {f["url"] for f in found}))
 
 
 # ---------------------------------------------------------------- 5. mail inbox (NEEL 메일 수집 sheet)
@@ -497,11 +533,12 @@ def main():
     feed["calendar"] = cal
 
     try:
-        feed["saint"] = saint_news()
+        feed["saint"], feed["saint_checked"] = saint_news(old.get("saint_checked", []))
         feed["sources"]["saint"] = "ok"
     except Exception as e:
         log("   ! SAINT news failed, keeping last data:", safe_err(e))
         feed["saint"] = old.get("saint", [])
+        feed["saint_checked"] = old.get("saint_checked", [])
         feed["sources"]["saint"] = "kept (%s)" % safe_err(e)
 
     adds = dict(seed.get("additions", {}))

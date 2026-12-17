@@ -21,11 +21,11 @@
   ],
   "generator": "sync_site.py",
   "feed": {
-   "updated": "2026-12-17T07:09Z",
+   "updated": "2026-12-17T07:19Z",
    "sources": {
     "sheet": "ok",
     "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
-    "inbox": "ok: 0 ticked rows",
+    "inbox": "kept (no NEEL_INBOX_URL secret)",
     "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
     "saint": "ok"
    }
@@ -10788,7 +10788,7 @@
        "blocks": [
         {
          "t": "p",
-         "html": "22.64 156."
+         "html": "156."
         },
         {
          "t": "p",
@@ -44657,8 +44657,7 @@
    {
     "num": 157,
     "images": [
-     "assets/img/2bae391b435a.png",
-     "assets/img/a10ce7cf48e6.jpg"
+     "assets/img/2bae391b435a.png"
     ],
     "group": 2026,
     "authors": "Junho Shim†, Jinuk Choi†, Seonghyeon Park, Hyojung Lim, Minseo Jeon, Gyoung Hwa Jeong, Dae Jun Moon, Jin Gu Kang*, and Uk Sim*",
@@ -44670,21 +44669,40 @@
     "year": 2026,
     "doi": "https://doi.org/10.1016/j.pquantelec.2026.100657",
     "pdf": "",
-    "links": [
-     "https://doi.org/10.1002/smll.202600060"
-    ],
+    "links": [],
     "impact": "Impact Factor 10.8, JCR 3.5% in ENGINEERING, ELECTRICAL & ELECTRONIC 13/369",
     "accepted": true,
     "in_press": false,
     "publisher": "Elsevier",
     "ack": [
-     "RS-2024-00421291<b> (암모니아 인력양성), </b>2021M3H4A6A01045764 <b>(구조안전),</b> R23XO04 <b>(한계돌파)</b>",
-     "22.64 156.",
-     "Yoongu Lim†, Jihun Yoo†, Dong-Kyu Lee†, Dae Jun Moon, Yelim Lee, Hong Kyu Lee, Jaewoong Lim, Hoi-Ri Moon, Chang Hyuck Choi*, Gyoung Hwa Jeong*, and Uk Sim*",
-     "\"Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries\"",
-     "<b><i>Small, </i></b><i>2026, Accepted, </i><a href=\"https://doi.org/10.1002/smll.202600060\" target=\"_blank\" rel=\"noopener\"><i><u>https://doi.org/10.1002/smll.202600060</u></i></a>",
-     "<i>(Impact Factor 11.8, JCR 8.4% in PHYSICS, APPLIED 16/191</i>)",
-     "<b>Wiley</b>",
+     "RS-2024-00421291<b> (암모니아 인력양성), </b>2021M3H4A6A01045764 <b>(구조안전),</b> R23XO04 <b>(한계돌파)</b>"
+    ],
+    "notes": [],
+    "news": [],
+    "cover": false,
+    "extra_html": []
+   },
+   {
+    "num": 156,
+    "images": [
+     "assets/img/a10ce7cf48e6.jpg"
+    ],
+    "group": 2026,
+    "authors": "Yoongu Lim†, Jihun Yoo†, Dong-Kyu Lee†, Dae Jun Moon, Yelim Lee, Hong Kyu Lee, Jaewoong Lim, Hoi-Ri Moon, Chang Hyuck Choi*, Gyoung Hwa Jeong*, and Uk Sim*",
+    "title": "Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries",
+    "title_html": "\"Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries\"",
+    "journal_html": "<b><i>Small, </i></b><i>2026, Accepted, </i><a href=\"https://doi.org/10.1002/smll.202600060\" target=\"_blank\" rel=\"noopener\"><i><u>https://doi.org/10.1002/smll.202600060</u></i></a>",
+    "journal_text": "Small, 2026, Accepted, https://doi.org/10.1002/smll.202600060",
+    "journal": "Small",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/smll.202600060",
+    "pdf": "",
+    "links": [],
+    "impact": "Impact Factor 11.8, JCR 8.4% in PHYSICS, APPLIED 16/191",
+    "accepted": true,
+    "in_press": false,
+    "publisher": "Wiley",
+    "ack": [
      "2022R1A2C1012419 <b>(중견 켄택), </b>2021M3H4A6A01045764 <b>(구조안전),</b> RS-2026-25607421 <b>(외부)</b>, No. GTL25021-210<b> (외부)</b>"
     ],
     "notes": [],
@@ -49666,11 +49684,11 @@
    }
   ],
   "in_prep_link": "https://sites.google.com/view/uksim/publicationin-prep",
-  "count": 165,
+  "count": 166,
   "max_num": 166
  },
  "covers": [
-  "assets/img/2bae391b435a.png",
+  "assets/img/a10ce7cf48e6.jpg",
   "assets/img/1db1e3df2f1c.jpg",
   "assets/img/ce4e538a10da.jpg",
   "assets/img/eb1d3a567f24.jpg",
@@ -56274,6 +56292,12 @@
     "src": "saint"
    },
    {
+    "date": "2026-08-08",
+    "title": "SAINT and Thailand’s NANOTEC Open a New Chapter in Their Long-Standing Partnership (MOU signed 2026.07.08, Thailand Science Park)",
+    "url": "https://saint.skku.edu/03_02/151",
+    "src": "seed"
+   },
+   {
     "date": "2026-07-23",
     "title": "총장단, 태국 주요 대학·연구기관 및 정부 방문… 미래 첨단기술 분야 글로벌 연구협력 확대",
     "url": "https://www.spressnews.com/news/articleView.html?idxno=138542"
@@ -56741,6 +56765,15 @@
      "link": "https://saint.skku.edu/05_03/472"
     },
     {
+     "date": "2026.11",
+     "kind": "cover",
+     "text": "Journal cover — Small: \"Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries\"",
+     "text_ko": "Small 표지 선정 — \"Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries\"",
+     "page": "publication",
+     "link": "https://doi.org/10.1002/smll.202600060",
+     "num": 156
+    },
+    {
      "date": "2026.10.28",
      "kind": "talk",
      "text": "Prof. Uk Sim — \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production and System Integration\", Fall Annual Conference of KIM 2026, Daejeon, Rep of Korea",
@@ -56800,6 +56833,12 @@
      "kind": "press",
      "text": "SAINT 심욱 교수, 스승의 날 교육부장관 표창 수상",
      "link": "https://saint.skku.edu/05_01/157"
+    },
+    {
+     "date": "2026.08.08",
+     "kind": "press",
+     "text": "SAINT and Thailand’s NANOTEC Open a New Chapter in Their Long-Standing Partnership (MOU signed 2026.07.08, Thailand Science Park)",
+     "link": "https://saint.skku.edu/03_02/151"
     },
     {
      "date": "2026.08.05",
@@ -56911,15 +56950,6 @@
     {
      "date": "2026",
      "kind": "cover",
-     "text": "Journal cover — Progress in Quantum Electronics: \"High-Entropy Alloy Electrocatalysts for Key Reduction Reactions, from Site Statistics to Design Rules\"",
-     "text_ko": "Progress in Quantum Electronics 표지 선정 — \"High-Entropy Alloy Electrocatalysts for Key Reduction Reactions, from Site Statistics to Design Rules\"",
-     "page": "publication",
-     "link": "https://doi.org/10.1016/j.pquantelec.2026.100657",
-     "num": 157
-    },
-    {
-     "date": "2026",
-     "kind": "cover",
      "text": "Journal cover — ACS Applied Materials & Interfaces: \"Heptazine versus Triazine: Phase-Dependent Activity of V-Doped C3N4 Catalysts in Electrochemical N2 Reduction\"",
      "text_ko": "ACS Applied Materials & Interfaces 표지 선정 — \"Heptazine versus Triazine: Phase-Dependent Activity of V-Doped C3N4 Catalysts in Electrochemical N2 Reduction\"",
      "page": "publication",
@@ -56936,7 +56966,7 @@
      "num": 147
     }
    ],
-   "papers_2026": 25,
+   "papers_2026": 26,
    "covers_2026": 3
   }
  },
@@ -60030,7 +60060,7 @@
  ],
  "stats": {
   "publications": 166,
-  "publications_listed": 165,
+  "publications_listed": 166,
   "patents_registered": 17,
   "patents_applications": 30,
   "presentations": 448,
