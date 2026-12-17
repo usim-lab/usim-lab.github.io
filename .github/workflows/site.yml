@@ -62,6 +62,14 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
         run: python3 sync/citations.py --max-age 20
+      - name: Google Scholar numbers (SerpApi)
+        # Google Scholar 프로필의 총 인용·h-index·논문별 인용 수(data/scholar.js)를 하루 한 번 받습니다.
+        # 한 번에 SerpApi 검색 2–3회(무료 플랜 월 250회 중 약 60–90회). 키가 없거나 오류가 나면 기존 값을 그대로 둡니다.
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python3 sync/scholar.py --max-age 20
       - name: Commit changes
         # GitHub 쪽 일시 오류로 push 가 거부되면 기다렸다가 다시 시도합니다. 끝내 안 되면 실패로 끝납니다.
         run: |
