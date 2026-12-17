@@ -4,8 +4,9 @@
   python3 sync/scholar.py [--max-age HOURS] [--force]
 
 - Reads the key from the SERPAPI_KEY environment variable (GitHub Actions secret). No key → nothing happens.
-- One refresh = 2–3 SerpApi searches (100 articles per search) and at most once per --max-age hours,
-  so a daily run uses about 60–90 of the free plan's 250 searches a month. The account check before it is free.
+- One refresh = 2–3 SerpApi searches (100 articles per search) and at most once per --max-age hours.
+  The workflow uses --max-age 70 (every 3 days) → about 30 of the free plan's 250 searches a month.
+  The account check before it is free, and identical requests within an hour come from SerpApi's cache for free.
 - Writes data/scholar.js (window.NEEL_SCHOLAR): profile totals (citations, h-index, i10-index, per year)
   and each site paper's Google Scholar citation count, matched by title.
 - On any error the previous data/scholar.js is kept as it is.
@@ -59,7 +60,7 @@ def load_js(path, var):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-age", type=float, default=20, help="skip if data/scholar.js is younger than this (hours)")
+    ap.add_argument("--max-age", type=float, default=70, help="skip if data/scholar.js is younger than this (hours)")
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     if not KEY:
@@ -70,7 +71,13 @@ def main():
     if old and old.get("updated") and not a.force:
         age = (now - dt.datetime.fromisoformat(old["updated"].replace("Z", "+00:00"))).total_seconds() / 3600
         if age < a.max_age:
-            log("Google Scholar: fresh (%.1f h old) — skipped" % age)
+            # no search is spent: only the (free) account check, so a broken or missing key shows up in the log early
+            try:
+                acct = get("https://serpapi.com/account.json", {})
+                note = "key OK, %s of %s searches left this month" % (acct.get("total_searches_left", acct.get("plan_searches_left")), acct.get("searches_per_month"))
+            except Exception as e:
+                note = "key check failed: %s" % e
+            log("Google Scholar: fresh (%.1f h old, next refresh after %.0f h) — skipped · SerpApi %s" % (age, a.max_age, note))
             return 0
     try:
         acct = get("https://serpapi.com/account.json", {})

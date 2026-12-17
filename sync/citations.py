@@ -11,7 +11,7 @@ NEEL Lab website · 논문 인용 분석 데이터
 사용법:
   python3 sync/citations.py                # DOI 채우기 + 인용 데이터 갱신
   python3 sync/citations.py --doi-only     # DOI 채우기만 (무료 · 빠름)
-  python3 sync/citations.py --max-age 20   # 인용 데이터가 20시간 안에 갱신됐으면 DOI 채우기만
+  python3 sync/citations.py --max-age 70   # 인용 데이터가 70시간(3일) 안에 갱신됐으면 DOI 채우기만
 
 데이터 출처 (모두 공개 API, 키 없이 동작)
   • Crossref          DOI 찾기·검증, Crossref 인용 수
