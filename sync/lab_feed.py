@@ -17,6 +17,8 @@ Sources (each optional; a failing source keeps its last good data in sync/feed.j
      so no calendar text is ever committed.
   3. SAINT news board (saint.skku.edu/05_01): posts whose title names the professor or the lab.
   4. sync/feed_seed.json "additions": hand-checked items with a source (e.g. a TSQE result).
+  5. 'NEEL 메일 수집' sheet (env NEEL_INBOX_URL): rows a person ticked '게시' after the private neel-inbox job
+     read them from NAVER WORKS mail. Talks, chair/judge roles and awards; nothing unticked leaves the sheet.
 
 Output: sync/feed.json — merged into data/content.json by sync_site.py (merge_feed).
 
@@ -342,6 +344,47 @@ def saint_news(pages=2):
     return found
 
 
+# ---------------------------------------------------------------- 5. mail inbox (NEEL 메일 수집 sheet)
+def read_inbox():
+    """Rows ticked '게시' in the 'NEEL 메일 수집' sheet (filled from NAVER WORKS mail by the private neel-inbox job).
+    Only public fields come back (kind, dates, event, place, who, homepage lines); None without the secret."""
+    url = os.environ.get("NEEL_INBOX_URL", "").strip()
+    if not url:
+        return None
+    out = json.loads(get(url + ("&" if "?" in url else "?") + "action=published").decode("utf-8"))
+    if not isinstance(out, dict) or "rows" not in out:
+        raise RuntimeError((out or {}).get("error") if isinstance(out, dict) else "bad answer")
+    return out["rows"]
+
+
+def inbox_items(rows):
+    """Ticked rows → the same shapes as calendar talks / roles and hand-checked award additions."""
+    talks, roles, awards = [], [], []
+    for r in rows:
+        m = re.match(r"(\d{4})-(\d{2})-(\d{2})$", (r.get("date") or "").strip())
+        if not m:
+            continue
+        y, mo = int(m.group(1)), int(m.group(2))
+        date = "%s.%s.%s" % m.groups()
+        e = re.match(r"(\d{4})-(\d{2})-(\d{2})$", (r.get("date_end") or "").strip())
+        if e and e.group(0) > r["date"] and e.group(1, 2) == m.group(1, 2):
+            date += "-" + e.group(3)
+        kind, title = r.get("kind"), (r.get("title") or "").strip()
+        en, ko = (r.get("text_en") or "").strip(), (r.get("text_ko") or "").strip()
+        if kind in ("invited_talk", "conference_talk"):
+            invited = kind == "invited_talk"
+            talks.append({"src": "mail", "date": date, "year": y, "month": mo, "invited": invited,
+                          "type": "Invited Seminar" if invited else "Conference Presentation",
+                          "text": en or "Uk Sim, %s, %s" % (title, date), "text_ko": ko or title})
+        elif kind in ("session_chair", "judge"):
+            roles.append({"src": "mail", "date": date, "year": y, "who": (r.get("who") or "Uk Sim").strip(),
+                          "role": "Session Chair" if kind == "session_chair" else "Judge", "event": title or en})
+        elif kind == "award":
+            awards.append({"src": "mail", "year": y, "date": date[:7], "recipient": (r.get("who") or "").strip(),
+                           "category": "", "headline": en or title, "headline_ko": ko})
+    return {"talks": talks, "roles": roles, "awards": awards}
+
+
 # ---------------------------------------------------------------- main
 def main():
     old = {}
@@ -410,6 +453,20 @@ def main():
             feed["sources"]["calendar"] = "seed (%s)" % e
     else:
         feed["sources"]["calendar"] = "seed (no NEEL_CALENDAR_ICS secret)"
+    try:
+        rows = read_inbox()
+        if rows is None:
+            feed["inbox"] = old.get("inbox", {})
+            feed["sources"]["inbox"] = "kept (no NEEL_INBOX_URL secret)"
+        else:
+            feed["inbox"] = inbox_items(rows)
+            feed["sources"]["inbox"] = "ok: %d ticked rows" % len(rows)
+    except Exception as e:
+        log("   ! mail inbox failed, keeping last data:", e)
+        feed["inbox"] = old.get("inbox", {})
+        feed["sources"]["inbox"] = "kept (%s)" % e
+    ib = feed.get("inbox") or {}
+    cal = dict(cal, talks=cal.get("talks", []) + ib.get("talks", []), roles=cal.get("roles", []) + ib.get("roles", []))
     feed["calendar"] = cal
 
     try:
@@ -420,7 +477,9 @@ def main():
         feed["saint"] = old.get("saint", [])
         feed["sources"]["saint"] = "kept (%s)" % e
 
-    feed["additions"] = seed.get("additions", {})
+    adds = dict(seed.get("additions", {}))
+    adds["awards"] = list(adds.get("awards", [])) + list((feed.get("inbox") or {}).get("awards", []))
+    feed["additions"] = adds
     json.dump(feed, open(FEED, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     log("feed →", FEED, json.dumps(feed["sources"], ensure_ascii=False))
     return 0  # a source that is down keeps its last data; it never stops the site sync

@@ -149,10 +149,11 @@ def _merge_presentations(data, feed, ko2en, log):
                   for _, full, d, fa, it in index)
         if dup:
             continue
-        if not text.startswith("Uk Sim"):
+        src = t.get("src", "calendar")
+        if not text.startswith("Uk Sim") and src == "calendar":  # a mail row names its own presenter
             text = "Uk Sim, %s, %s" % (text, t["date"])
         it = {"num": 0, "type": t.get("type") or "Invited Seminar", "html": html.escape(text, quote=False), "text": text,
-              "invited": bool(t.get("invited", True)), "year": y, "src": "calendar", "fmt": "", "date": t["date"]}
+              "invited": bool(t.get("invited", True)), "year": y, "src": src, "fmt": "", "date": t["date"]}
         if t.get("text_ko"):
             it["text_ko"] = t["text_ko"]
         added.append(it)
@@ -276,7 +277,7 @@ def _merge_awards(data, feed, ko2en, log):
         if any(k == hk for _, k, _, _ in known):
             continue
         a = {"num": 0, "year": str(x["year"]), "headline": x["headline"], "headline_html": "<b>%s</b>" % html.escape(x["headline"], quote=False),
-             "details": [], "images": [], "recipient": x.get("recipient", ""), "src": "seed", "date": x.get("date", ""), "category": x.get("category", "")}
+             "details": [], "images": [], "recipient": x.get("recipient", ""), "src": x.get("src", "seed"), "date": x.get("date", ""), "category": x.get("category", "")}
         if x.get("source"):
             a["source"] = x["source"]
         new.append(a)
