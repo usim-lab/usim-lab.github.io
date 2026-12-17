@@ -322,6 +322,23 @@ def _merge_news(data, feed, log):
     return add
 
 
+def _merge_articles(data, feed, log):
+    """Hand-added news articles (title, photos, body, source) go in front of the Google Site's, newest first."""
+    N = data.get("news")
+    if not isinstance(N, dict):
+        return 0
+    arts = N.setdefault("articles", [])
+    add = []
+    for x in sorted((feed.get("additions") or {}).get("articles", []), key=lambda a: a.get("date", ""), reverse=True):
+        if any(_norm(a.get("title"))[:30] == _norm(x["title"])[:30] or (x.get("source") and a.get("source") == x["source"]) for a in arts):
+            continue
+        add.append({"title": x["title"], "images": list(x.get("images", [])), "body": list(x.get("body", [])),
+                    "source": x.get("source", ""), "date": x.get("date", ""), "src": x.get("src", "seed")})
+    N["articles"] = add + arts
+    log("   feed → articles +%d" % len(add))
+    return len(add)
+
+
 # ------------------------------------------------------------------ courses
 def _merge_courses(data, feed, log):
     cal = feed.get("calendar") or {}
@@ -464,6 +481,7 @@ def merge(data, log=print):
     _merge_presentations(data, feed, ko2en, log)
     _merge_awards(data, feed, ko2en, log)
     _merge_news(data, feed, log)
+    _merge_articles(data, feed, log)
     _merge_courses(data, feed, log)
     _updates(data, feed, ko2en, log)
     data.setdefault("meta", {})["feed"] = {"updated": feed.get("updated", ""), "sources": feed.get("sources", {})}

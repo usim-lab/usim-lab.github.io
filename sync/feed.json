@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:19Z",
+ "updated": "2026-12-17T07:22Z",
  "sources": {
   "sheet": "ok",
   "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
@@ -5151,6 +5151,25 @@
     "url": "https://saint.skku.edu/03_02/151",
     "src": "seed",
     "note": "Prof. Uk Sim was in the SKKU delegation (Bangkok, 2026.07.06-08) with Prof. Il Jeon et al. (S-PRESS 2026-07-23, already listed); the SAINT post does not name the professors"
+   }
+  ],
+  "articles": [
+   {
+    "date": "2026-07-23",
+    "title": "심욱 교수, 성균관대 총장단 태국 방문 동행 — SAINT·NANOTEC 연구협력 MOU 체결, 초청강연",
+    "images": [
+     "assets/img/523671dcb65f.jpg",
+     "assets/img/3a6b9b090af8.jpg",
+     "assets/img/bfc8251cef94.jpg"
+    ],
+    "body": [
+     "심욱 교수가 2026년 7월 6일부터 8일까지 성균관대학교 총장단의 태국 방콕 방문에 함께했습니다. 방문단에는 이성주 성균나노과학기술원(SAINT) 원장, 김용호 학과장, 전일·권오석·최충석 교수가 동행했습니다.",
+     "방문단은 출라롱콘대학교와 마히돌대학교를 찾아 나노과학기술, 반도체, 인공지능, 양자기술, 바이오메디컬 분야의 공동연구 방안을 논의했습니다. 또 태국 부총리 겸 고등교육·과학·연구·혁신부 장관을 만나 국가나노기술연구센터(NSTDA-NANOTEC)와의 중장기 연구협력을 넓히기로 뜻을 모았습니다.",
+     "7~8일에는 NANOTEC과 공동 학술대회가 열렸고, 심욱 교수는 수소 운반체 생산을 위한 촉매 소재와 시스템 통합을 주제로 초청강연을 했습니다. 7월 8일에는 SAINT와 NANOTEC이 태국 사이언스파크에서 센서·기능성 소재·지속가능 에너지·환경 나노기술·광학 분야의 공동연구와 연구자 교류를 위한 양해각서(MOU)를 체결했습니다 (<a href=\"https://saint.skku.edu/03_02/151\" target=\"_blank\" rel=\"noopener\">SAINT 소식</a>).",
+     "사진: 마히돌대학교 방문, 출라롱콘대학교 방문, 태국 부총리 겸 장관 접견 (에스프레스 S-PRESS 제공)"
+    ],
+    "source": "https://www.spressnews.com/news/articleView.html?idxno=138542",
+    "src": "seed"
    }
   ]
  }
