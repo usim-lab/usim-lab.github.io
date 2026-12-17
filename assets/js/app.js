@@ -1266,9 +1266,9 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
   function presRoles() {
     const R = (D.presentations && D.presentations.roles) || [];
     if (!R.length) return "";
-    const role = (r) => LANG === "en" ? r.role : r.role.replace("Session Chair & Judge", "좌장 · 심사").replace("Session Chair", "좌장").replace("Poster Judge", "포스터 심사").replace("Judge", "심사");
+    const role = (r) => LANG === "en" ? r.role : r.role.replace("Session Chair & Judge", "좌장 · 심사").replace("Session Chair", "좌장").replace("Poster Judge", "포스터 심사").replace("Judge", "심사").replace("Symposium Organizer", "심포지엄 조직");
     const who = (r) => r.who === "Uk Sim" ? L2("심욱 교수", "Prof. Uk Sim") : esc(r.who);
-    return `<details class="lg card flat pres-roles reveal"><summary><span class="kicker">${L2("좌장 · 심사", "Session chair · Judge")}</span><span class="cnt">${R.length}</span></summary>${R.map((r) => `<div class="press-row"><span class="dt">${esc(r.date)}</span><span><span class="tag gray" style="margin-right:6px">${esc(role(r))}</span>${who(r)} — ${esc(r.event)}</span></div>`).join("")}</details>`;
+    return `<details class="lg card flat pres-roles reveal"><summary><span class="kicker">${L2("좌장 · 심사 · 조직", "Session chair · Judge · Organizer")}</span><span class="cnt">${R.length}</span></summary>${R.map((r) => `<div class="press-row"><span class="dt">${esc(r.date)}</span><span><span class="tag gray" style="margin-right:6px">${esc(role(r))}</span>${who(r)} — ${esc(r.event)}</span></div>`).join("")}</details>`;
   }
   function mountPresentation() {
     const host = $("#pres-host"); if (!host) return;

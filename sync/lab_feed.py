@@ -17,7 +17,9 @@ Sources (each optional; a failing source keeps its last good data in sync/feed.j
      so no calendar text is ever committed.
   3. SAINT news board (saint.skku.edu/05_01): posts whose title names the professor or the lab.
   4. sync/feed_seed.json "additions": hand-checked items with a source (e.g. a TSQE result).
-  5. 'NEEL 메일 수집' sheet (env NEEL_INBOX_URL): rows a person ticked '게시' after the private neel-inbox job
+  5. the same sheet's '진행 학회 리스트' tab (conflist.py): the professor's invited talks written there
+     ("심욱 (Invited)", "invited speaker: 심욱", "심욱 (초청강연)"; not when 취소).
+  6. 'NEEL 메일 수집' sheet (env NEEL_INBOX_URL): rows a person ticked '게시' after the private neel-inbox job
      read them from NAVER WORKS mail. Talks, chair/judge roles and awards; nothing unticked leaves the sheet.
 
 Output: sync/feed.json — merged into data/content.json by sync_site.py (merge_feed).
@@ -33,6 +35,8 @@ import os
 import re
 import sys
 import urllib.request
+
+import conflist
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FEED = os.path.join(HERE, "feed.json")
@@ -109,6 +113,9 @@ def ym_of(v, fallback_year):
 
 
 # ---------------------------------------------------------------- 1. sheet
+CONFS = None  # conflist.parse() of the '진행 학회 리스트' tab, filled by read_sheet()
+
+
 def read_sheet():
     if not SHEET_ID:
         log("   ! LAB_SHEET_ID not set → sheet skipped (last data kept)")
@@ -126,6 +133,11 @@ def read_sheet():
     if SHEET_TAB not in wb.sheetnames:
         log("   ! sheet tab %r not found" % SHEET_TAB)
         return None
+    global CONFS
+    try:  # the '진행 학회 리스트' tab of the same workbook (the professor's invited talks; see conflist.py)
+        CONFS = conflist.parse(wb)
+    except Exception as e:
+        log("   ! conference list unreadable:", e)
     rows = list(wb[SHEET_TAB].iter_rows(values_only=True))
     # header: the row holding "학술대회명" names the conference columns; the row above it the rest
     hi = next((i for i, r in enumerate(rows) if any(str(c or "").strip() == "학술대회명" for c in r)), None)
@@ -465,6 +477,15 @@ def main():
         log("   ! mail inbox failed, keeping last data:", e)
         feed["inbox"] = old.get("inbox", {})
         feed["sources"]["inbox"] = "kept (%s)" % e
+    if CONFS is not None:
+        feed["conflist"] = {"talks": conflist.invited_talks(CONFS, conf_en), "roles": conflist.roles(CONFS, conf_en)}
+        feed["sources"]["conflist"] = "ok: %d conferences, %d invited talks and %d organizer roles of the professor" % (
+            len(CONFS), len(feed["conflist"]["talks"]), len(feed["conflist"]["roles"]))
+    else:
+        feed["conflist"] = old.get("conflist", {})
+        feed["sources"]["conflist"] = "kept"
+    cl = feed.get("conflist") or {}
+    cal = dict(cal, talks=cal.get("talks", []) + cl.get("talks", []), roles=cal.get("roles", []) + cl.get("roles", []))
     ib = feed.get("inbox") or {}
     cal = dict(cal, talks=cal.get("talks", []) + ib.get("talks", []), roles=cal.get("roles", []) + ib.get("roles", []))
     feed["calendar"] = cal

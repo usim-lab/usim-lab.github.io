@@ -461,12 +461,13 @@
   "awards": [
    {
     "year": 2026,
-    "date": "2026.09",
+    "date": "2026.11",
     "recipient": "Seonghyeon Park",
     "category": "academic",
     "headline": "Seonghyeon Park. 1st Place, Thesis Submission Qualification Exam (TSQE), 2026 Fall, Dept. of Nano Science and Technology, SKKU",
     "headline_ko": "박성현, 나노과학기술학과 논문제출자격시험(TSQE) 2026학년도 2학기 1위",
-    "source": "https://saint.skku.edu/05_03/472"
+    "source": "https://saint.skku.edu/05_03/472",
+    "note": "exam taken in November 2026 (user, 2026-12-17)"
    }
   ],
   "press": []
