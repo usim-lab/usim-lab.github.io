@@ -25,7 +25,6 @@ PROF = re.compile(r"심\s*욱|Uk\s*Sim", re.I)
 INVITED = re.compile(r"invited|초청|keynote|plenary|기조", re.I)
 CANCEL = re.compile(r"취소|cancel", re.I)
 ORGANIZER = re.compile(r"(심\s*욱|Uk\s*Sim)\s*\(\s*(organi[sz]er|오거나이저)[^)]*\)\s*(?:/\s*)?([^/\n]*)", re.I)
-ATTENDED_BY = re.compile(r"참석자\s*:?\s*([^\n/]*)")  # "invited speaker: 심욱 (초청일 …), 참석자 홍길동": someone else went
 
 
 def s(v):
@@ -123,7 +122,6 @@ def parse(wb):
         start, end = rng if rng else (None, None)
         att, act = s(get("attendee")), s(get("activities"))
         prof_text = " ".join(x for x in (att, act) if PROF.search(x))
-        went = ATTENDED_BY.search(att)
         org = ORGANIZER.search(att + "\n" + act)
         out.append({
             "year": year, "scope": next((x for x in cells[1:4] if x in ("국내", "국제")), ""),
@@ -133,9 +131,8 @@ def parse(wb):
             "abstract_raw": s(get("abstract")), "abstract": deadline(get("abstract"), start),
             "prereg_raw": s(get("prereg")), "prereg": deadline(get("prereg"), start),
             "important": "중요" in att,
-            # the professor's own invited talk: invited, not cancelled, and not "참석자 <someone else>"
-            "prof_invited": bool(prof_text and INVITED.search(prof_text) and not CANCEL.search(prof_text)
-                                 and not (went and not PROF.search(went.group(1)))),
+            # the professor's invited talk unless cancelled ("invited speaker: 심욱 …, 참석자 <student>": both went)
+            "prof_invited": bool(prof_text and INVITED.search(prof_text) and not CANCEL.search(prof_text)),
             "prof_organizer": org.group(3).strip(" ,") if org else None,
         })
     return out
