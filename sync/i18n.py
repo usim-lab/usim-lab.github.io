@@ -33,7 +33,8 @@ OUT_JS = os.path.join(ROOT, "data", "i18n.js")
 HANGUL = re.compile(r"[가-힣]")
 # never translated: file/URL refs, ids, and fields that already exist in both languages
 SKIP_KEYS = {"key", "ref", "file", "src", "href", "url", "doi", "pdf", "image", "images", "banner", "photo", "slides",
-             "thumb", "id", "slug", "date", "name", "name_ko", "name_en", "nick", "title_ko", "title_en", "image_dims"}
+             "thumb", "id", "slug", "date", "name", "name_ko", "name_en", "nick", "title_ko", "title_en", "image_dims",
+             "text_ko", "style_ko"}
 # Google-Sites pages that have their own renderer in app.js — their raw blocks are never shown
 RENDERED = {"home", "news", "news/research-news", "course", "members", "professor", "publication", "publication/cover",
             "research", "program", "project", "patent", "presentation", "award", "neelstagram", "contact"}

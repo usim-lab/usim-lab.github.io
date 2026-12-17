@@ -1,0 +1,45 @@
+{
+ "_about": "Hand-checked items for sync/lab_feed.py. calendar.* = read from the NEEL Google Calendar on 2026-12-17 (only the professor's own talks, chair/judge roles and class entries; nothing else from that calendar). With the NEEL_CALENDAR_ICS secret set, lab_feed.py reads the calendar itself and uses talks[].raw here only to keep this wording (or skip:true to hide one). additions = items with a public source.",
+ "calendar": {
+  "talks": [
+   {"raw": "욱 GPVC Invited Talk", "date": "2023.09.06", "text_ko": "GPVC 2023 초청강연", "year": 2023, "month": 9, "type": "Invited Conference Presentation", "text": "Uk Sim, Invited Talk, Global Photovoltaic Conference 2023 (GPVC 2023), 2023.09.06"},
+   {"raw": "욱 수소전주기강연(저장/운송)", "date": "2024.02.19", "text_ko": "수소 전주기(저장·운송) 초청강연", "year": 2024, "month": 2, "type": "Invited Lecture", "text": "Uk Sim, Invited Lecture on the Hydrogen Value Chain (Storage and Transport), 2024.02.19"},
+   {"raw": "욱 삼성종기원 수소세미나 발표", "date": "2025.09.11", "text_ko": "삼성종합기술원(SAIT) 수소 세미나 발표", "year": 2025, "month": 9, "type": "Invited Seminar", "text": "Uk Sim, Hydrogen Seminar, Samsung Advanced Institute of Technology (SAIT), 2025.09.11, Rep. of Korea"},
+   {"raw": "대만 한국 초청발표 욱/ 오후 서울대", "date": "2026.03.30", "text_ko": "대만–한국 초청발표", "year": 2026, "month": 3, "type": "Invited Conference Presentation", "text": "Uk Sim, Invited Talk (Taiwan–Korea), 2026.03.30"},
+   {"raw": "현대제철 수전해 강의", "date": "2026.09.11", "text_ko": "현대제철 수전해 강의", "year": 2026, "month": 9, "type": "Invited Lecture", "text": "Uk Sim, Lecture on Water Electrolysis, Hyundai Steel, 2026.09.11, Rep. of Korea"},
+   {"raw": "욱 한밭대 초청강의", "date": "2026.09.17", "text_ko": "한밭대학교 초청강의", "year": 2026, "month": 9, "type": "Invited Lecture", "text": "Uk Sim, Invited Lecture, Hanbat National University, 2026.09.17, Daejeon, Rep. of Korea"},
+   {"raw": "욱 대만 iseed& 초청발표", "date": "2026.12.06-08", "text_ko": "대만 ISEED 2026 초청강연", "year": 2026, "month": 12, "type": "Invited Conference Presentation", "text": "Uk Sim, Invited Talk, ISEED 2026, 2026.12.06-08, Taiwan"},
+   {"raw": "욱 gpvc 초청강연", "skip": true, "why": "same talk as the sheet's GPVC 2022 invited talk"},
+   {"raw": "욱 China-Korea Frontier Conference on Nano-Bio-Energy/ Uk invited Yangzhou Univ", "skip": true, "why": "in the sheet"},
+   {"raw": "욱 발표 국제세미나 rlrc", "skip": true, "why": "in the sheet (International Symposium of Hydrogen Energy Innovative Technology)"}
+  ],
+  "roles": [
+   {"src": "seed", "date": "2023.07.06", "year": 2023, "who": "Uk Sim", "role": "Session Chair", "event": "NANO KOREA 2023"},
+   {"src": "seed", "date": "2026.04.02", "year": 2026, "who": "Uk Sim", "role": "Session Chair & Judge", "event": "Student Presentation Competition, Korean Electrochemical Society (KECS) 2026 Spring Meeting"},
+   {"src": "seed", "date": "2026.04.08", "year": 2026, "who": "Gyoung Hwa Jeong", "role": "Session Chair", "event": "Session G03, Korean Ceramic Society (KCerS) 2026 Spring Meeting"}
+  ],
+  "classes": [
+   {"term": "2026 Spring", "level": "UG", "name": "재료과학1(금속재료)", "style": "플립러닝수업", "when": "MON 10:30"},
+   {"term": "2026 Spring", "level": "G", "name": "나노공학입문", "style": "PBL", "when": "TUE 10:00, THU 10:00"},
+   {"term": "2026 Fall", "level": "UG", "name": "재료과학2(비금속재료)", "style": "플립러닝수업", "when": "WED 13:30"},
+   {"term": "2026 Fall", "level": "G", "name": "전문가초청특강2", "style": "", "when": "THU 16:00"}
+  ],
+  "course_names": {
+   "재료과학1(금속재료)": "Materials Science I (Metallic Materials)",
+   "재료과학2(비금속재료)": "Materials Science II (Non-metallic Materials)",
+   "나노공학입문": "Introduction to Nano-Engineering",
+   "전문가초청특강2": "Special Lectures by Invited Experts II",
+   "플립러닝수업": "Flipped learning",
+   "PBL": "Project-based learning (PBL)"
+  }
+ },
+ "additions": {
+  "awards": [
+   {"year": 2026, "date": "2026.09", "recipient": "Seonghyeon Park", "category": "academic",
+    "headline": "Seonghyeon Park. 1st Place, Thesis Submission Qualification Exam (TSQE), 2026 Fall, Dept. of Nano Science and Technology, SKKU",
+    "headline_ko": "박성현, 나노과학기술학과 논문제출자격시험(TSQE) 2026학년도 2학기 1위",
+    "source": "https://saint.skku.edu/05_03/472"}
+  ],
+  "press": []
+ }
+}

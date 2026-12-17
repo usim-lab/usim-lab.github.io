@@ -172,6 +172,10 @@
    "s": "*2021년 10월*",
    "t": "*October 2021*"
   },
+  "0e1afd76": {
+   "s": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"탄소중립을 위한 폐질산염 활용 전기화학적 암모니아 생산 고엔트로피 촉매 개발\", 2026.10, Korean Institute of Metals and Materials (KIM) 2026 Fall Meeting, Rep. of Korea",
+   "t": "Hyojung Lim, Jinuk Choi, Uk Sim*, \"High-Entropy Catalysts for Electrochemical Ammonia Production from Waste Nitrate toward Carbon Neutrality\", 2026.10, Korean Institute of Metals and Materials (KIM) 2026 Fall Meeting, Rep. of Korea"
+  },
   "0e517636": {
    "s": "색 재현성을 극대화 시키는 디스플레이용 소재로 활용",
    "t": "Used as a display material that maximizes color reproducibility"
@@ -1572,6 +1576,10 @@
    "s": "\"㈜닐사이언스 대표인 심욱 교수(前 전남대학교, 現 한국에너지공과대학교) 연구팀은 아연공기전지 및 수전해를 포함한 다기능성 산화물 전극소재를 개발하고 최근 관련 연구성과를 발표했다. 심교수 연구팀은 리튬이온 이차전지의 대안 중 하나로 각광받는 아연공기전지의 양극 소재와 친환경 수소, 산소 생산에 사용되는 수전해 시스템의 음극, 양극 소재에 동시 사용 가능한 다기능성 CoMn2O4 전극을 개발했다고 지난 11월 25일 밝혔다.\"",
    "t": "\"The research team of Prof. Uk Sim (formerly Chonnam National University, currently KENTECH (Korea Institute of Energy Technology)), CEO of NEEL Sciences Inc., has developed multifunctional oxide electrode materials for applications including zinc-air batteries and water electrolysis, and recently announced the related research results. Prof. Sim's research team announced on November 25 that it had developed a multifunctional CoMn2O4 electrode that can be used simultaneously as the cathode material of zinc-air batteries, which are attracting attention as an alternative to lithium-ion secondary batteries, and as the cathode and anode materials of water electrolysis systems used to produce eco-friendly hydrogen and oxygen.\""
   },
+  "744239d9": {
+   "s": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Tae-Yong An, Uk Sim, \"조성 제어 기반 마이크로큐브형 니켈-코발트 산화물 전극의 물질전달 향상을 통한 고효율 전기화학적 질산염-암모니아 전환\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
+   "t": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Tae-Yong An, Uk Sim, \"Composition-Controlled Microcube Nickel–Cobalt Oxide Electrodes with Enhanced Mass Transport for Highly Efficient Electrochemical Nitrate-to-Ammonia Conversion\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea"
+  },
   "74cb4180": {
    "s": "<b>그리고 그 공을 막는 킹구</b>",
    "t": "<b>And King-gu blocking that ball</b>"
@@ -2512,9 +2520,17 @@
    "s": "연구팀은 황이 풍부한 Co-NiO 헤테로구조를 전기방사법으로 질소가 풍부한 탄소 나노섬유에 캡슐화시켜 비귀금속 촉매 (SCNO@N-CNF)를 제작하였다. 니켈 산화물의 우수한 전기화학 활성을 기반으로 3방향 산화 환원 활성 중심, 즉 전자 재분배 활성 Co-NiO 계면, 전자 밀도가 변형된 황-도펀트 사이트, 질소가 풍부한 다공성 탄소나노섬유 매트릭스 구조로 인해 제조된 전기 촉매의 산소 발생 반응(OER) 및 수소 발생 반응(HER) 성능이 향상되었다. 또한, SCNO@N-CNF는 전체 전기화학적 물분해에서 이원적 전기촉매로 분석되었으며, 1.58 V에서 10 mA cm-2를 나타냈다.",
    "t": "The research team fabricated a non-precious-metal catalyst (SCNO@N-CNF) by encapsulating sulfur-rich Co-NiO heterostructures in nitrogen-rich carbon nanofibers via electrospinning. Building on the excellent electrochemical activity of nickel oxide, the oxygen evolution reaction (OER) and hydrogen evolution reaction (HER) performance of the resulting electrocatalyst was enhanced by three types of redox-active centers: the electron-redistributing active Co-NiO interface, sulfur-dopant sites with modified electron density, and the nitrogen-rich porous carbon nanofiber matrix. In addition, SCNO@N-CNF was evaluated as a bifunctional electrocatalyst for overall electrochemical water splitting, delivering 10 mA cm-2 at 1.58 V."
   },
+  "bd83ea27": {
+   "s": "플립러닝수업",
+   "t": "Flipped learning"
+  },
   "be1178d0": {
    "s": "22.05.18 한국재료학회 안태용 발표",
    "t": "22.05.18 Tae-Yong An presenting at the Materials Research Society of Korea"
+  },
+  "be185648": {
+   "s": "Junho Shim, Seonghyeon Park, Tae-Yong An, Uk Sim, \"그린 수소 생산을 위한 선택적 전기화학적 질산염-암모니아 전환용 망간 산화물 상 리튬 부화 니켈-철 나노 합금의 데이터 주도형 기계학습 유도 설계\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea",
+   "t": "Junho Shim, Seonghyeon Park, Tae-Yong An, Uk Sim, \"Data-Driven, Machine-Learning-Guided Design of Li-Rich Ni–Fe Nanoalloys on Manganese Oxide for Selective Electrochemical Nitrate-to-Ammonia Conversion toward Green Hydrogen Production\", 2026.10, Korean Solar Energy Society (KSES) 2026 Fall Meeting, Rep. of Korea"
   },
   "be2d4670": {
    "s": "*2020년 11월*",
@@ -3379,6 +3395,10 @@
   "fd67c04e": {
    "s": "심욱 교수 자동차 배터리용 납-탄소 전극의 사이클 성능 보고",
    "t": "Prof. Uk Sim reports the cycling performance of lead–carbon electrodes for automotive batteries"
+  },
+  "fdd58595": {
+   "s": "SAINT 심욱 교수, 스승의 날 교육부장관 표창 수상",
+   "t": "SAINT Prof. Uk Sim receives the Minister of Education's Commendation on Teachers' Day"
   },
   "fe011152": {
    "s": "질소 및 질산염 등 질소산화물의 전기화학적 환원(NRR, NO3RR)을 통한 암모니아 생산",

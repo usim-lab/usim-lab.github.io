@@ -5,6 +5,7 @@
 # - 매주 일요일 새벽(03:30 KST): 사진까지 전부 다시 받아 "같은 자리에서 교체된 사진"도 반영합니다.
 # - 논문 인용 수(Google Scholar · SerpApi)와 인용 분석(OpenAlex 등)은 3일에 한 번만 새로 받습니다 (6시간마다 도는 동기화 중 마지막 갱신 뒤 70시간이 지난 첫 실행).
 #   SerpApi 는 무료 플랜 월 250회라 아껴 씁니다: 한 번에 3회 → 한 달 약 30회. 구글 사이트 동기화는 그대로 6시간마다.
+# - 연구실 공용 시트·NEEL 캘린더·SAINT 소식도 6시간마다 함께 반영합니다 (sync/lab_feed.py → sync/feed_merge.py).
 # - Actions 탭 → "Sync & Deploy" → Run workflow 로 즉시 동기화 + 배포할 수 있습니다 (full 체크 시 사진 전체 갱신).
 name: Sync & Deploy
 
@@ -48,7 +49,19 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: pip install beautifulsoup4 lxml pillow
+      - run: pip install beautifulsoup4 lxml pillow openpyxl
+      - name: Lab records (shared sheet · NEEL calendar · SAINT news)
+        # 연구실 공용 시트(NEEL-학회발표)·NEEL 캘린더(교수 초청강연·좌장·수업)·SAINT 소식 → sync/feed.json.
+        # sync_site.py 가 구글 사이트에 아직 없는 발표·수상·보도·강의를 합칩니다 (sync/feed_merge.py).
+        # 시트 주소(LAB_SHEET_ID)와 캘린더 주소는 공개 저장소에 두지 않고 비밀값으로만 씁니다.
+        # 캘린더는 NEEL_CALENDAR_ICS 비밀값(캘린더 설정 → "iCal 형식의 비공개 주소")이 있을 때만 직접 읽고,
+        # 없으면 sync/feed_seed.json 의 확인된 항목을 씁니다. 한 곳이 실패해도 마지막 데이터를 두고 계속합니다.
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          LAB_SHEET_ID: ${{ secrets.LAB_SHEET_ID }}
+          NEEL_CALENDAR_ICS: ${{ secrets.NEEL_CALENDAR_ICS }}
+        run: python3 sync/lab_feed.py
       - run: python3 sync/sync_site.py --workers 8 ${{ (github.event.schedule == '30 18 * * 6' || inputs.full) && '--full' || '' }}
       - name: Translate new text (KO ⇄ EN, free Workers AI)
         # new sentences added on the Google Site get an English/Korean version automatically
@@ -81,7 +94,7 @@ jobs:
         run: |
           git config user.name "neel-sync-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data assets/img sync/doi_map.json sync/cite_cache
+          git add -A data assets/img sync/doi_map.json sync/cite_cache sync/feed.json
           if git diff --cached --quiet; then
             echo "no changes"
             exit 0

@@ -1055,6 +1055,12 @@ COVER_LINK_KEYS = (
     "admt.202200882",   # #073 Advanced Materials Technologies 표지 (논문 목록 사진은 그림 초록)
     "cnma.202300092",   # #086 ChemNanoMat (갤러리에는 첫 페이지)
 )
+# 논문 목록에 붙은 사진 자체가 저널 표지인데 구글 사이트 표지 갤러리(publication/cover)에는 아직 없는 논문.
+# 논문 DOI·링크에 이 문자열이 있으면 표지 논문으로 표시하고, 그 사진을 표지 갤러리 맨 앞에 넣음.
+# 나중에 갤러리에 같은 표지가 올라오면 사진 대조로 알아보고 중복으로 넣지 않음.
+COVER_FROM_PAPER_KEYS = (
+    "smll.202600060",   # #156 Small Vol.22 No.63 (2026.11) 표지 — 2026-12-17 교수 요청
+)
 # 16x16 dHash 해밍거리(256비트). 2026-11-12 측정: 같은 표지 0–39, 다른 사진 70 이상.
 COVER_DHASH_MAX = 50
 COVER_AHASH_MAX = 50
@@ -1091,30 +1097,43 @@ def mark_gallery_covers(pubs, covers, out_dir):
             it["cover"] = True
             newly.append("#%d(%s)" % (it["num"], why))
 
+    ham = lambda x, y: bin(x ^ y).count("1")
+    cache = {}
+
+    def h(f):
+        if not HAS_PIL:
+            return None
+        if f not in cache:
+            p = os.path.join(out_dir, f)
+            try:
+                cache[f] = _img_hashes(p) if os.path.exists(p) else None
+            except Exception:
+                cache[f] = None
+        return cache[f]
+
+    def same(a, b):
+        return ham(a[0], b[0]) <= COVER_DHASH_MAX and ham(a[1], b[1]) <= COVER_AHASH_MAX
+
     for it in items:
         hay = " ".join([it.get("doi", "")] + it.get("links", [])).lower()
         if any(k in hay for k in COVER_LINK_KEYS):
             mark(it, "link")
+        if any(k in hay for k in COVER_FROM_PAPER_KEYS):
+            mark(it, "paper image")
+            img = (it.get("images") or [None])[0]
+            if img and covers is not None and img not in covers:
+                ih = h(img)
+                if not (ih and any(same(ih, c) for c in (h(x) for x in covers) if c)):
+                    covers.insert(0, img)
+                    log("   cover gallery += #%d %s" % (it["num"], img))
     if HAS_PIL and covers:
-        ham = lambda x, y: bin(x ^ y).count("1")
-        cache = {}
-
-        def h(f):
-            if f not in cache:
-                p = os.path.join(out_dir, f)
-                try:
-                    cache[f] = _img_hashes(p) if os.path.exists(p) else None
-                except Exception:
-                    cache[f] = None
-            return cache[f]
-
         ch = [x for x in (h(c) for c in covers) if x]
         for it in items:
             if it["cover"]:
                 continue
             for f in it.get("images", []):
                 ih = h(f)
-                if ih and any(ham(ih[0], c[0]) <= COVER_DHASH_MAX and ham(ih[1], c[1]) <= COVER_AHASH_MAX for c in ch):
+                if ih and any(same(ih, c) for c in ch):
                     mark(it, "image")
                     break
     if newly:
@@ -1701,6 +1720,15 @@ def main():
         mark_gallery_covers(data.get("publications"), data.get("covers"), out)
     except Exception as e:
         log("   ! cover marking failed:", e)
+    # lab records the Google Site does not list yet (shared sheet, NEEL calendar, SAINT news) — sync/lab_feed.py
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import feed_merge
+        feed_merge.merge(data, log)
+    except Exception as e:
+        import traceback
+        log("   ! feed merge failed:", e)
+        traceback.print_exc()
 
     # stats
     st = {}

@@ -16,6 +16,7 @@
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const jname = (p) => String((p && p.journal) || "").replace(/[\s,\u00a0]+(19|20)\d{2}\s*$/, "").trim(); // the Google Site writes "Journal 2025"; the year is shown on its own
   const txt = (h) => String(h || "").replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, " ").trim();
   const yearOf = (s) => { const m = String(s || "").match(/(19|20)\d\d/); return m ? m[0] : ""; };
   const PAL = [["#a8c6ff", "#5e5ce6", "#bf5af2"], ["#ffb3e6", "#bf5af2", "#5e5ce6"], ["#b4f4c8", "#34c759", "#00c7be"], ["#fff0a6", "#ff9500", "#ff2d55"], ["#a8c6ff", "#00c7be", "#34c759"], ["#ffc3a0", "#ff2d55", "#bf5af2"], ["#c6b3ff", "#0a84ff", "#00c7be"], ["#fff0a6", "#ffb3e6", "#bf5af2"]];
@@ -100,7 +101,7 @@
      The mirrored Google-Sites data keeps its original wording; on a language switch every displayed
      string is swapped for its translation (looked up by a hash of the original) and restored again. */
   const I18N = window.NEEL_I18N || { en: {}, ko: {} };
-  const I18N_SKIP = new Set(["key", "ref", "file", "src", "href", "url", "doi", "pdf", "image", "images", "banner", "photo", "slides", "thumb", "id", "slug", "date", "name", "name_ko", "name_en", "nick", "title_ko", "title_en", "image_dims"]);
+  const I18N_SKIP = new Set(["key", "ref", "file", "src", "href", "url", "doi", "pdf", "image", "images", "banner", "photo", "slides", "thumb", "id", "slug", "date", "name", "name_ko", "name_en", "nick", "title_ko", "title_en", "image_dims", "text_ko", "style_ko"]);
   const ENC = new TextEncoder(), HCACHE = new Map(), ORIG = new WeakMap();
   function hkey(s) {
     let h = HCACHE.get(s); if (h) return h;
@@ -326,7 +327,7 @@
     <div class="hero-stats">${statCards("")}</div>
     <div class="reveal d-6 hero-frame">
       <div class="lg lg-thick refract frame shine"><div class="img">${GROUP_PHOTO ? `<img src="${esc(GROUP_PHOTO)}" alt="NEEL Lab" fetchpriority="high">` : ""}</div></div>
-      ${latest ? `<div class="lg spec float" style="top:-18px;left:-22px;--r:-3deg"><div class="lbl">${L2("최신 논문", "Latest paper")}</div><div class="val ink-grad" style="font-size:16px;line-height:1.3">${esc(latest.journal)}</div><div class="sub">${latest.year} · #${latest.num}</div></div>` : ""}
+      ${latest ? `<div class="lg spec float" style="top:-18px;left:-22px;--r:-3deg"><div class="lbl">${L2("최신 논문", "Latest paper")}</div><div class="val ink-grad" style="font-size:16px;line-height:1.3">${esc(jname(latest))}</div><div class="sub">${latest.year} · #${latest.num}</div></div>` : ""}
       <div class="lg spec float" style="bottom:-22px;right:-18px;--r:2deg;animation-delay:-2s"><div class="lbl">${t("cover_articles")}</div><div class="val green-grad">${stats.covers}</div><div class="sub">${L2("저널 표지", "journal covers")}</div></div>
       <div class="lg spec float" style="top:44%;right:-30px;--r:4deg;animation-delay:-4s;width:160px"><div class="lbl">${t("members")}</div><div class="val blue-grad">${stats.members}</div><div class="sub">${L2("현재 구성원", "current")}</div></div>
     </div>
@@ -411,6 +412,7 @@ ${contactCTA()}`;
 
   function newsHighlights() {
     const cards = [];
+    ((NEWS.updates && NEWS.updates.items) || []).filter((u) => u.kind === "cover" && u.num).forEach((u) => { const p = PUBS.find((x) => x.num === u.num); const img = p && p.images && p.images[0]; if (img) cards.push({ tag: L2("표지", "COVER"), title: `${jname(p)} — ${txt(p.title || "").replace(/^"|"$/g, "")}`, img, date: u.date, href: "#/publication#pub-" + u.num }); });
     (NEWS.latest || []).forEach((cap, i) => { const img = NEWS.latest_images[i * 2] || NEWS.latest_images[i]; if (img) cards.push({ tag: L2("하이라이트", "HIGHLIGHT"), title: txt(cap), img, date: yearOf(cap), href: "#/news" }); });
     (NEWS.articles || []).forEach((a, i) => { if (a.images[0]) cards.push({ tag: L2("뉴스", "NEWS"), title: a.title, img: a.images[0], date: "", href: "#/news#news-" + i }); });
     RNEWS.slice(0, 4).forEach((a, i) => { if (a.images[0]) cards.push({ tag: L2("연구 성과", "RESEARCH"), title: a.title, img: a.images[0], date: "", href: "#/news/research-news#rn-" + i }); });
@@ -667,7 +669,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     const all = people().list, k = all.indexOf(p), prev = all[(k - 1 + all.length) % all.length], next = all[(k + 1) % all.length];
     const maxT = themes.length ? themes[0].n : 1;
     const pubLi = ({ pb, first, corr }) => `<li class="pf-pub"><div class="pf-pub-t">${pb.doi ? `<a href="${esc(pb.doi)}" target="_blank" rel="noopener">${esc(pb.title)}</a>` : esc(pb.title)}</div>
-        <div class="pf-pub-m"><span class="journal">${esc(pb.journal)}</span><span class="mono">${esc(pb.year || "")}</span>${citeN(pb) ? (citeOf(pb) ? `<button type="button" class="tag" data-cite="${pb.num}" title="${L2("인용 분석 보기", "Citation analysis")}">${L2("인용", "cited")} ${fmtN(citeN(pb))}</button>` : `<a class="tag" href="${esc(gsOf(pb).u)}" target="_blank" rel="noopener" title="Google Scholar">${L2("인용", "cited")} ${fmtN(citeN(pb))}</a>`) : ""}${first ? `<span class="tag">${L2("1저자", "1st author")}</span>` : ""}${corr ? `<span class="tag pink">${L2("교신", "Corresp.")}</span>` : ""}${pb.cover ? `<span class="tag gold">★ Cover</span>` : ""}<a class="pf-num" href="#/publication#pub-${pb.num}">#${pb.num}</a></div></li>`;
+        <div class="pf-pub-m"><span class="journal">${esc(jname(pb))}</span><span class="mono">${esc(pb.year || "")}</span>${citeN(pb) ? (citeOf(pb) ? `<button type="button" class="tag" data-cite="${pb.num}" title="${L2("인용 분석 보기", "Citation analysis")}">${L2("인용", "cited")} ${fmtN(citeN(pb))}</button>` : `<a class="tag" href="${esc(gsOf(pb).u)}" target="_blank" rel="noopener" title="Google Scholar">${L2("인용", "cited")} ${fmtN(citeN(pb))}</a>`) : ""}${first ? `<span class="tag">${L2("1저자", "1st author")}</span>` : ""}${corr ? `<span class="tag pink">${L2("교신", "Corresp.")}</span>` : ""}${pb.cover ? `<span class="tag gold">★ Cover</span>` : ""}<a class="pf-num" href="#/publication#pub-${pb.num}">#${pb.num}</a></div></li>`;
     const acc = (title, n, body, open) => `<details class="pf-acc"${open ? " open" : ""}><summary><span>${title}</span><span class="mono muted">${n}</span></summary><div class="pf-acc-b">${body}</div></details>`;
     const LIM = 6;
     return `<div class="pf-top">
@@ -736,7 +738,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
       <div class="pub-title">${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(p.title || txt(p.journal_html))}</a>` : esc(p.title || txt(p.journal_html))}${p.cover ? ` <span class="tag gold">★ Cover</span>` : ""}${p.accepted ? ` <span class="tag green">Accepted</span>` : ""}</div>
       <div class="pub-authors rich">${hl(p.authors)}</div>
       ${compact ? "" : pubPeopleRow(p)}
-      <div class="pub-meta"><span class="journal">${esc(p.journal)}</span><span class="year">${p.year || ""}</span>${p.impact ? `<span>${esc(p.impact)}</span>` : ""}${p.publisher ? `<span>${esc(p.publisher)}</span>` : ""}${p.doi ? `<a href="${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}${p.pdf ? `<a href="${esc(p.pdf)}" target="_blank" rel="noopener">PDF</a>` : ""}${(p.links || []).filter((u) => !/doi\.org|drive\.google/.test(u) && !(p.news || []).some((n) => n.url === u)).slice(0, 1).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">Link</a>`).join("")}</div>
+      <div class="pub-meta"><span class="journal">${esc(jname(p))}</span><span class="year">${p.year || ""}</span>${p.impact ? `<span>${esc(p.impact)}</span>` : ""}${p.publisher ? `<span>${esc(p.publisher)}</span>` : ""}${p.doi ? `<a href="${esc(p.doi)}" target="_blank" rel="noopener">DOI</a>` : ""}${p.pdf ? `<a href="${esc(p.pdf)}" target="_blank" rel="noopener">PDF</a>` : ""}${(p.links || []).filter((u) => !/doi\.org|drive\.google/.test(u) && !(p.news || []).some((n) => n.url === u)).slice(0, 1).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">Link</a>`).join("")}</div>
       ${!compact && ((p.ack && p.ack.length) || (p.notes && p.notes.length)) ? `<div class="pub-extra">${p.notes && p.notes.length ? `<div class="rich">${p.notes.join("<br>")}</div>` : ""}${p.ack && p.ack.length ? `<div><span class="lbl">Acknowledgment</span><span class="rich">${p.ack.join(" ")}</span></div>` : ""}</div>` : ""}
       ${!compact && p.news && p.news.length ? `<div class="pub-news">${p.news.map((n) => `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>`).join("")}</div>` : ""}
     </div>${thumbs}${citeBadge(p)}</div>`;
@@ -794,7 +796,6 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
   const gsDate = () => (GS && GS.updated ? GS.updated.slice(0, 10) : "");
   const fmtN = (n) => (n == null || n === "" ? "—" : Number(n).toLocaleString(LANG === "en" ? "en-US" : "ko-KR"));
   const CY = new Date().getFullYear();
-  const jname = (p) => String(p.journal || "").replace(/[\s,]+(19|20)\d{2}\s*$/, ""); // some journal strings end with the year
   const flagOf = (cc) => (/^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(...[...cc].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65)) : "🌐");
   let REGION = null;
   const countryName = (cc) => { try { if (!REGION || REGION.lang !== LANG) REGION = { lang: LANG, dn: new Intl.DisplayNames([LANG === "en" ? "en" : "ko"], { type: "region" }) }; return REGION.dn.of(cc) || cc; } catch (e) { return cc; } };
@@ -1255,8 +1256,16 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
 <section class="sec tight"><div class="container">
   <div class="toolbar reveal"><div class="searchbar"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg><input id="pres-q" type="text" placeholder="${t("search")} · presenter, title, venue…" autocomplete="off"></div>
     <div class="chips" id="pres-type"><button class="chip active" data-k="all">${t("all")}</button><button class="chip" data-k="invited">★ ${t("invited")}</button><button class="chip" data-k="conf">${t("conference")}</button></div></div>
+  ${presRoles()}
   <div id="pres-host"></div><p class="count-note" id="pres-count"></p>
 </div></section>`;
+  }
+  function presRoles() {
+    const R = (D.presentations && D.presentations.roles) || [];
+    if (!R.length) return "";
+    const role = (r) => LANG === "en" ? r.role : r.role.replace("Session Chair & Judge", "좌장 · 심사").replace("Session Chair", "좌장").replace("Judge", "심사");
+    const who = (r) => r.who === "Uk Sim" ? L2("심욱 교수", "Prof. Uk Sim") : esc(r.who);
+    return `<details class="lg card flat pres-roles reveal"><summary><span class="kicker">${L2("좌장 · 심사", "Session chair · Judge")}</span><span class="cnt">${R.length}</span></summary>${R.map((r) => `<div class="press-row"><span class="dt">${esc(r.date)}</span><span><span class="tag gray" style="margin-right:6px">${esc(role(r))}</span>${who(r)} — ${esc(r.event)}</span></div>`).join("")}</details>`;
   }
   function mountPresentation() {
     const host = $("#pres-host"); if (!host) return;
@@ -1305,25 +1314,41 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
   function pageAward() {
     return hero({ kicker: t("award"), title: `${stats.awards} ${L2("건의 수상.", "Awards.")}`, lead: L2("학생 · 연구원 · 교수의 수상 및 장학 내역", "Awards and scholarships of students, researchers and the PI"), b1: "bd", b2: "bf" }) + `
 <section class="sec tight"><div class="container">
-  <div class="toolbar reveal"><div class="searchbar"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg><input id="aw-q" type="text" placeholder="${t("search")} · recipient, award, year…" autocomplete="off"></div></div>
+  <div class="toolbar reveal"><div class="searchbar"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg><input id="aw-q" type="text" placeholder="${t("search")} · recipient, award, year…" autocomplete="off"></div>
+    <div class="chips hscroll" id="aw-cat"><button class="chip active" data-k="all">${t("all")} · ${AWARDS.length}</button>${AW_CATS.filter(([k]) => AWARDS.some((a) => a.category === k)).map(([k, ko, en]) => `<button class="chip" data-k="${k}">${L2(ko, en)} · ${AWARDS.filter((a) => a.category === k).length}</button>`).join("")}</div></div>
   <div class="lg reveal d-1" style="padding:6px 22px" id="aw-host"></div><p class="count-note" id="aw-count"></p>
 </div></section>`;
   }
+  const AW_CATS = [["conference", "학회 발표상", "Conference awards", ""], ["academic", "학업 · 장학", "Academic & scholarships", "green"], ["research", "연구 · 공로", "Research & honors", "orange"], ["pi", "교수", "PI", "gold"]];
   function mountAward() {
-    const host = $("#aw-host"); if (!host) return; const q = $("#aw-q");
+    const host = $("#aw-host"); if (!host) return; const q = $("#aw-q"); let cat = "all";
+    const catTag = (a) => { const c = AW_CATS.find(([k]) => k === a.category); return c ? `<span class="tag ${c[3]}" style="margin-right:8px">${L2(c[1], c[2])}</span>` : ""; };
     function render() {
       const terms = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-      const list = AWARDS.filter((a) => !terms.length || terms.every((x) => (a.headline + " " + a.year + " " + a.details.map(txt).join(" ")).toLowerCase().includes(x)));
-      host.innerHTML = list.map((a) => `<div class="row-item" id="award-${a.num}"${aiAttr("award:" + a.num, a.headline)}><div class="row-date">${esc(a.year)}<br><span class="muted">#${a.num}</span></div><div class="row-body"><div class="row-title rich">${a.headline_html}</div>${a.details.length ? `<div class="row-sub rich">${a.details.join("<br>")}</div>` : ""}</div>${a.images && a.images[0] ? `<div class="row-thumb" data-lb="award-${a.num}" data-src="${esc(a.images[0])}" data-cap="${esc(a.headline)}"><img loading="lazy" decoding="async" src="${esc(a.images[0])}" alt=""></div>` : ""}</div>`).join("") || `<div class="empty">${t("no_results")}</div>`;
+      const list = AWARDS.filter((a) => (cat === "all" || a.category === cat) && (!terms.length || terms.every((x) => (a.headline + " " + a.year + " " + a.details.map(txt).join(" ")).toLowerCase().includes(x))));
+      host.innerHTML = list.map((a) => `<div class="row-item" id="award-${a.num}"${aiAttr("award:" + a.num, a.headline)}><div class="row-date">${esc(a.year)}<br><span class="muted">#${a.num}</span></div><div class="row-body"><div class="row-title rich">${catTag(a)}${a.headline_html}</div>${a.details.length ? `<div class="row-sub rich">${a.details.join("<br>")}</div>` : ""}${a.source ? `<a class="link-arrow small" href="${esc(a.source)}" target="_blank" rel="noopener">${L2("출처", "Source")} →</a>` : ""}</div>${a.images && a.images[0] ? `<div class="row-thumb" data-lb="award-${a.num}" data-src="${esc(a.images[0])}" data-cap="${esc(a.headline)}"><img loading="lazy" decoding="async" src="${esc(a.images[0])}" alt=""></div>` : ""}</div>`).join("") || `<div class="empty">${t("no_results")}</div>`;
       $("#aw-count").textContent = `${list.length} / ${AWARDS.length}`;
     }
-    q.addEventListener("input", render); render();
+    q.addEventListener("input", render);
+    $("#aw-cat").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (!b) return; $$("#aw-cat .chip").forEach((c) => c.classList.remove("active")); b.classList.add("active"); cat = b.dataset.k; render(); });
+    render();
   }
 
   /* ---------- Courses / Programs ---------- */
   function pageCourse() {
     return hero({ kicker: t("course"), title: `${t("course")}.`, lead: L2("교수님이 개설한 학부 · 대학원 강의", "Undergraduate and graduate courses taught by Prof. Sim"), b1: "bc", b2: "be" }) +
-      `<section class="sec tight"><div class="container"><div class="grid grid-3">${(D.courses || []).map((g, i) => `<div class="lg card course-card reveal d-${i + 1}"${aiAttr("course:" + i, g.institution)}><h3 class="subhead">${esc(g.institution)}</h3>${g.levels.map((l) => `<div class="lvl">${esc(l.name)}</div><ul>${l.courses.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`).join("")}</div>`).join("")}</div></div></section>`;
+      `<section class="sec tight"><div class="container">${coursesNow()}<div class="grid grid-3">${(D.courses || []).map((g, i) => `<div class="lg card course-card reveal d-${i + 1}"${aiAttr("course:" + i, g.institution)}><h3 class="subhead">${esc(g.institution)}</h3>${g.levels.map((l) => `<div class="lvl">${esc(l.name)}</div><ul>${l.courses.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`).join("")}</div>`).join("")}</div></div></section>`;
+  }
+  function coursesNow() {
+    const C = D.courses_now || [];
+    if (!C.length) return "";
+    const d = new Date(), y = d.getFullYear(), m = d.getMonth() + 1;
+    const cur = m >= 8 ? `${y} Fall` : m >= 3 ? `${y} Spring` : `${y - 1} Fall`;
+    const termName = (tm) => { const [yy, ss] = tm.split(" "); return L2(`${yy}학년도 ${ss === "Fall" ? "2학기" : "1학기"}`, `${ss} ${yy}`); };
+    const day = { MON: ["월", "Mon"], TUE: ["화", "Tue"], WED: ["수", "Wed"], THU: ["목", "Thu"], FRI: ["금", "Fri"], SAT: ["토", "Sat"], SUN: ["일", "Sun"] };
+    const when = (w) => String(w || "").replace(/\b(MON|TUE|WED|THU|FRI|SAT|SUN)\b/g, (k) => L2(day[k][0], day[k][1]));
+    const terms = Array.from(new Set(C.map((c) => c.term)));
+    return `<div class="lg card course-now reveal">${terms.map((tm) => `<div class="cn-term"><p class="kicker">${tm === cur ? L2("이번 학기", "This semester") + " · " : ""}${termName(tm)}</p><ul>${C.filter((c) => c.term === tm).map((c) => `<li><span class="tag ${c.level === "UG" ? "" : "green"}">${c.level === "UG" ? L2("학부", "UG") : L2("대학원", "Grad")}</span><b>${esc(LANG === "en" ? c.name_en : c.name_ko)}</b>${(LANG === "en" ? c.style_en : c.style_ko) ? `<span class="muted"> · ${esc(LANG === "en" ? c.style_en : c.style_ko)}</span>` : ""}${c.when ? `<span class="mono muted cn-when">${esc(when(c.when))}</span>` : ""}</li>`).join("")}</ul></div>`).join("")}<p class="cn-src muted">${L2("SKKU SAINT · NEEL 캘린더 기준", "SKKU SAINT · from the NEEL calendar")}</p></div>`;
   }
   function pageProgram() {
     const first = ((D.programs || [])[0] || {}).images || [];
@@ -1337,11 +1362,34 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     const caps = latestImgs.map((_, i) => txt(NEWS.latest[Math.floor(i / Math.max(1, latestImgs.length / Math.max(1, NEWS.latest.length)))] || ""));
     return hero({ kicker: t("news"), title: `${t("news")}.`, lead: esc(NEWS.latest_title || ""), photo: latestImgs[0], b1: "ba", b2: "bb" }) + `
 <section class="sec tight"><div class="container">
+  ${newsUpdates()}
   ${latestImgs.length ? `<div class="reveal">${gallery(latestImgs, "news-latest", { caps })}<div class="grid grid-2" style="margin-top:14px">${(NEWS.latest || []).map((c) => `<div class="lg card flat rich small" style="padding:16px 18px">${c}</div>`).join("")}</div></div><div class="divider"></div>` : ""}
   ${NEWS.articles && NEWS.articles.length ? `<p class="reveal kicker" style="margin:0 0 16px">${t("articles")}</p><div class="grid grid-3" style="margin-bottom:56px">${NEWS.articles.map((a, i) => `<div class="lg card news-card reveal d-${(i % 3) + 1}" id="news-${i}" data-toggle="news-body-${i}"${aiAttr("news:" + i, a.title)}>${tile(a.images[0], { i, glyph: "N", lb: "news-" + i })}<div class="body"><div class="ttl">${esc(a.title)}</div><div class="exc rich" id="news-exc-${i}">${a.body.join(" ")}</div><div class="hidden rich small" id="news-body-${i}" style="color:var(--ink-2);line-height:1.7">${a.body.map((b) => `<p>${b}</p>`).join("")}</div>${a.source ? `<a href="${esc(a.source)}" target="_blank" rel="noopener" class="link-arrow small">${t("read_source")}</a>` : ""}</div></div>`).join("")}</div>` : ""}
   <div class="sec-head row" style="margin-bottom:16px"><div><p class="reveal kicker">${t("press")}</p><h2 class="reveal d-1 display" style="font-size:clamp(26px,3.6vw,40px)">${t("press")} · ${NEWS.press.length}</h2></div><a href="#/news/research-news" class="btn btn-ghost">${t("research_news")} →</a></div>
   <div class="lg reveal" style="padding:6px 22px">${(NEWS.press || []).map((p) => `<div class="press-row"><span class="dt">${esc(p.date)}</span><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></div>`).join("")}</div>
 </div></section>`;
+  }
+  const UP_KIND = { conference: ["학회", "Conference", "", "presentation"], talk: ["초청강연", "Invited talk", "gold", "presentation"], award: ["수상", "Award", "orange", "award"], academic: ["학업", "Academic", "green", "award"], cover: ["표지", "Cover", "gold", "publication"], press: ["언론", "Press", "gray", ""] };
+  function newsUpdates() {
+    const U = NEWS.updates;
+    if (!U || !U.items || !U.items.length) return "";
+    const year = (U.since || "2026").slice(0, 4);
+    const pres = PRES.filter((y) => String(y.year) === year).reduce((n, y) => n + y.items.length, 0);
+    const talks = U.items.filter((u) => u.kind === "talk").length;
+    const aw = AWARDS.filter((a) => String(a.year).startsWith(year)).length;
+    const tiles = [[U.papers_2026, L2("논문", "Papers"), "#/publication"], [U.covers_2026, L2("표지 논문", "Covers"), "#/publication/cover"], [pres, L2("학회 발표", "Presentations"), "#/presentation"], [talks, L2("교수 초청강연", "Invited talks"), "#/presentation"], [aw, L2("수상", "Awards"), "#/award"]].filter((x) => x[0]);
+    const row = (u) => {
+      const k = UP_KIND[u.kind] || ["", u.kind, "gray", ""];
+      const text = LANG === "ko" && u.text_ko ? u.text_ko : u.text;
+      const href = u.link || (u.num ? `#/publication#pub-${u.num}` : k[3] ? `#/${k[3]}` : "");
+      const ext = /^https?:/.test(href);
+      return `<div class="up-row"><span class="dt">${esc(u.date)}</span><span class="tag ${k[2]}">${L2(k[0], k[1])}</span>${href ? `<a href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(text)}</a>` : `<span>${esc(text)}</span>`}</div>`;
+    };
+    return `<div class="sec-head" style="margin-bottom:16px"><p class="reveal kicker">SKKU SAINT · ${esc(U.since.replace(".", "."))} –</p><h2 class="reveal d-1 display" style="font-size:clamp(26px,3.6vw,40px)">${L2("NEEL 소식", "Lab updates")}</h2></div>
+  <div class="up-tiles reveal">${tiles.map(([n, l, h]) => `<a class="lg up-tile" href="${h}"><b>${fmtN(n)}</b><span>${l} · ${year}</span></a>`).join("")}</div>
+  <div class="lg reveal up-list" style="padding:6px 22px">${U.items.map(row).join("")}</div>
+  <p class="count-note">${L2("공용 시트 · NEEL 캘린더 · SAINT 소식을 매일 반영합니다", "Updated daily from the lab sheet, the NEEL calendar and SAINT news")}</p>
+  <div class="divider"></div>`;
   }
   function pageResearchNews() {
     return hero({ kicker: t("news"), title: `${t("research_news")}.`, lead: L2(`연구 성과 보도 · ${RNEWS.length}건`, `${RNEWS.length} research highlights`), photo: (RNEWS[0] || {}).images && RNEWS[0].images[0], b1: "bc", b2: "ba" }) + `

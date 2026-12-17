@@ -937,8 +937,10 @@ body.ai-lens [data-ai]:hover { outline: 1.5px dashed rgba(10,132,255,.45); outli
 .tabbar { display: none; }
 @media (max-width: 999px) {
   :root { --tab-h: 60px; }
+  /* the blur behind the bars did not apply on iPhone Safari (page text showed through, 2026-12-17) → solid bars on phones */
+  .nav { background: rgb(251,251,253); }
   .tabbar { display: grid; grid-template-columns: repeat(5, 1fr); align-items: end; position: fixed; left: 0; right: 0; bottom: 0; z-index: 58;
-    padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: rgba(251,251,253,.84);
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: rgb(251,251,253);
     backdrop-filter: blur(28px) saturate(190%); -webkit-backdrop-filter: blur(28px) saturate(190%); border-top: .5px solid var(--line); }
   .tabbar .tab { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 4px 0 2px; font-size: 10.5px; font-weight: 600; color: var(--ink-3); letter-spacing: -.01em; transition: color .2s, transform .15s; min-width: 0; }
   .tabbar .tab > span:not(.ai-orb) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
@@ -1004,11 +1006,21 @@ body.ai-lens [data-ai]:hover { outline: 1.5px dashed rgba(10,132,255,.45); outli
 .pc-spark i.now { background: #257de0; }
 .pc-top { margin-top: 3px; padding: 1px 6px; border-radius: 6px; font-size: 9px; font-weight: 800; letter-spacing: .04em; background: #fff4d6; color: #8a5a00; }
 .pc-top.t10 { background: rgba(10,132,255,.1); color: var(--blue); }
+/* phones: no floating badge over the title. The row becomes a grid —
+   [cover/figure] / [#num ……… citation chip] / [title, authors, meta] — so the badge has its own line */
 @media (max-width: 768px) {
-  .pub-cite { position: absolute; top: 16px; right: 4px; margin: 0; min-width: 0; padding: 6px 9px; grid-template-columns: auto auto; align-items: baseline; column-gap: 4px; }
-  .pub-cite .pc-n { font-size: 16px; }
-  .pub-cite .pc-spark, .pub-cite .pc-top { grid-column: 1 / -1; justify-self: end; }
-  .pub-row:has(.pub-cite) .pub-num { padding-right: 96px; }
+  .pub-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "num cite" "body body"; align-items: center; column-gap: 12px; row-gap: 8px; }
+  .pub-row:has(.pub-thumbs) { grid-template-areas: "thumbs thumbs" "num cite" "body body"; }
+  .pub-row > .pub-thumbs { grid-area: thumbs; }
+  .pub-row > .pub-num { grid-area: num; padding-top: 0; }
+  .pub-row > .pub-body { grid-area: body; }
+  .pub-row > .pub-cite { grid-area: cite; position: static; margin: 0; display: inline-flex; align-items: center; justify-self: end; gap: 6px; min-width: 0; padding: 5px 11px; border-radius: 9999px; white-space: nowrap; }
+  .pub-cite .pc-n { font-size: 15px; }
+  .pub-cite .pc-l { font-size: 11px; }
+  .pub-cite .pc-spark { height: 12px; margin-top: 0; }
+  .pub-cite .pc-spark i { width: 3px; }
+  .pub-cite .pc-top { margin-top: 0; }
+  .rank-row .pub-num b { display: inline; margin-right: 8px; }
 }
 
 /* ---- sort switch in the publication toolbar ---- */
@@ -1254,3 +1266,52 @@ a.mm-leaf:hover, button.mm-leaf:hover, a.mm-leaf:focus-visible, button.mm-leaf:f
 .cv-rule .note { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); }
 .cite-ov .cv-basis { margin-top: 12px; background: rgba(255,255,255,.75); border: .5px solid var(--line); }
 .cv-basis .gs { margin: 2px 0 0; font-size: 12.5px; color: var(--ink-2); }
+@media (prefers-reduced-transparency: reduce) { .nav, .tabbar, .mobile-menu { background: rgb(251,251,253) !important; } }
+
+/* ================================================================
+   Lab feed blocks (2026-12-17): News "NEEL 소식" timeline, award categories,
+   session chair/judge box, this semester's classes. Rows wrap instead of overflowing on phones.
+   ================================================================ */
+.up-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 12px; margin: 0 0 16px; }
+.up-tile { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 18px; color: var(--ink); text-decoration: none; transition: transform .25s; }
+.up-tile:hover { transform: translateY(-2px); }
+.up-tile b { font-size: 30px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
+.up-tile span { font-size: 12px; color: var(--ink-3); }
+.up-row { display: grid; grid-template-columns: 96px auto minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 12px 6px; border-top: .5px solid var(--line); }
+.up-row:first-child { border-top: none; }
+.up-row .dt { font-family: var(--mono); font-size: 11px; color: var(--ink-3); }
+.up-row .tag { justify-self: start; white-space: nowrap; }
+.up-row a, .up-row > span:last-child { color: var(--ink); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.up-row a:hover { color: var(--blue); }
+.pres-roles { padding: 4px 22px; margin: 0 0 20px; }
+.pres-roles summary { display: flex; align-items: center; gap: 10px; padding: 14px 0; cursor: pointer; list-style: none; }
+.pres-roles summary::-webkit-details-marker { display: none; }
+.pres-roles summary::after { content: "▾"; margin-left: auto; color: var(--ink-3); transition: transform .25s; }
+.pres-roles[open] summary::after { transform: rotate(180deg); }
+.pres-roles summary .kicker { margin: 0; }
+.pres-roles summary .cnt { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+.pres-roles .press-row > span:last-child { font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.course-now { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 32px; padding: 22px 24px; margin: 0 0 24px; }
+.course-now .kicker { margin: 0 0 10px; }
+.course-now ul { list-style: none; margin: 0; padding: 0; }
+.course-now li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; padding: 8px 0; border-top: .5px solid var(--line); font-size: 14px; line-height: 1.45; }
+.course-now li:first-child { border-top: none; }
+.course-now .cn-when { margin-left: auto; font-size: 12px; }
+.course-now .cn-src { grid-column: 1 / -1; margin: 4px 0 0; font-size: 11px; }
+#aw-cat { margin-top: 0; }
+@media (max-width: 768px) {
+  .up-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .up-tile { padding: 12px 12px; border-radius: 14px; }
+  .up-tile b { font-size: 22px; }
+  .up-tile span { font-size: 11px; }
+  /* date + tag on one line, the text under them at full width */
+  .up-row { grid-template-columns: auto minmax(0, 1fr); gap: 6px 10px; }
+  .up-row .dt { grid-column: 1; }
+  .up-row .tag { grid-column: 2; }
+  .up-row a, .up-row > span:last-child { grid-column: 1 / -1; }
+  .pres-roles { padding: 2px 16px; }
+  .pres-roles .press-row { flex-direction: column; gap: 4px; }
+  .pres-roles .press-row .dt { width: auto; }
+  .course-now { padding: 18px 18px; }
+  .course-now .cn-when { margin-left: 0; width: 100%; }
+}
