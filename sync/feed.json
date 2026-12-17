@@ -3,7 +3,7 @@
  "sources": {
   "sheet": "ok",
   "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
-  "inbox": "kept (unknown url type: '! pbpaste | gh secret set NEEL_INBOX_URL -R usim-lab/neel-inbox\\n! pbpaste | gh secret set NEEL_INBOX_URL -R usim-lab/usim-lab.github.io?action=published')",
+  "inbox": "kept (ValueError)",
   "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
   "saint": "ok"
  },

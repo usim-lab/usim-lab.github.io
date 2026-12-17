@@ -47,6 +47,12 @@ SHEET_TAB = "NEEL-학회발표"
 UA = "Mozilla/5.0 (NEEL lab site sync; +https://usim-lab.github.io)"
 
 
+def safe_err(e):
+    """An error for feed.json (public): its type and HTTP status only. A message can hold a secret URL."""
+    code = getattr(e, "code", None)
+    return type(e).__name__ + (" %s" % code if isinstance(code, int) else "")
+
+
 def log(*a):
     print(*a, flush=True)
 
@@ -415,9 +421,9 @@ def main():
         feed["sheet"] = pres
         feed["sources"]["sheet"] = "ok"
     except Exception as e:
-        log("   ! sheet failed, keeping last data:", e)
+        log("   ! sheet failed, keeping last data:", safe_err(e))
         feed["sheet"] = old.get("sheet", [])
-        feed["sources"]["sheet"] = "kept (%s)" % e
+        feed["sources"]["sheet"] = "kept (%s)" % safe_err(e)
 
     ics = os.environ.get("NEEL_CALENDAR_ICS", "").strip()
     cal = seed.get("calendar", {})
@@ -461,8 +467,8 @@ def main():
             feed["sources"]["calendar"] = ("calendar: %d new talks, %d new chair/judge lines, %d classes; %d evaluation-type lines left out"
                                            % (len(new), len(new_roles), len(classes), held))
         except Exception as e:
-            log("   ! calendar failed, using seed:", e)
-            feed["sources"]["calendar"] = "seed (%s)" % e
+            log("   ! calendar failed, using seed:", safe_err(e))
+            feed["sources"]["calendar"] = "seed (%s)" % safe_err(e)
     else:
         feed["sources"]["calendar"] = "seed (no NEEL_CALENDAR_ICS secret)"
     try:
@@ -474,9 +480,9 @@ def main():
             feed["inbox"] = inbox_items(rows)
             feed["sources"]["inbox"] = "ok: %d ticked rows" % len(rows)
     except Exception as e:
-        log("   ! mail inbox failed, keeping last data:", e)
+        log("   ! mail inbox failed, keeping last data:", safe_err(e))
         feed["inbox"] = old.get("inbox", {})
-        feed["sources"]["inbox"] = "kept (%s)" % e
+        feed["sources"]["inbox"] = "kept (%s)" % safe_err(e)
     if CONFS is not None:
         feed["conflist"] = {"talks": conflist.invited_talks(CONFS, conf_en), "roles": conflist.roles(CONFS, conf_en)}
         feed["sources"]["conflist"] = "ok: %d conferences, %d invited talks and %d organizer roles of the professor" % (
@@ -494,9 +500,9 @@ def main():
         feed["saint"] = saint_news()
         feed["sources"]["saint"] = "ok"
     except Exception as e:
-        log("   ! SAINT news failed, keeping last data:", e)
+        log("   ! SAINT news failed, keeping last data:", safe_err(e))
         feed["saint"] = old.get("saint", [])
-        feed["sources"]["saint"] = "kept (%s)" % e
+        feed["sources"]["saint"] = "kept (%s)" % safe_err(e)
 
     adds = dict(seed.get("additions", {}))
     adds["awards"] = list(adds.get("awards", [])) + list((feed.get("inbox") or {}).get("awards", []))
