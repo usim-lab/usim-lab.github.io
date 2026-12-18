@@ -6,6 +6,8 @@
 # - 논문 인용 수(Google Scholar · SerpApi)와 인용 분석(OpenAlex 등)은 3일에 한 번만 새로 받습니다 (6시간마다 도는 동기화 중 마지막 갱신 뒤 70시간이 지난 첫 실행).
 #   SerpApi 는 무료 플랜 월 250회라 아껴 씁니다: 한 번에 3회 → 한 달 약 30회. 구글 사이트 동기화는 그대로 6시간마다.
 # - 연구실 공용 시트·NEEL 캘린더·SAINT 소식도 6시간마다 함께 반영합니다 (sync/lab_feed.py → sync/feed_merge.py).
+# - 저널 Impact Factor(JCR)는 data/jcr.js 한 곳에서 관리합니다(무료 API 가 없어 1년에 한 번 갱신, 7월에 갱신 알림 이슈).
+#   논문 → 저널 연결·ORCID 심사 기록·Rankless 분야 순위는 sync/metrics.py 가 자동으로 받습니다.
 # - Actions 탭 → "Sync & Deploy" → Run workflow 로 즉시 동기화 + 배포할 수 있습니다 (full 체크 시 사진 전체 갱신).
 name: Sync & Deploy
 
@@ -33,6 +35,7 @@ on:
 permissions:
   actions: write
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -90,12 +93,45 @@ jobs:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
         run: python3 sync/citations.py --max-age ${{ inputs.refresh_cites && '0' || '70' }}
+      - name: Journal metrics · ORCID peer reviews · Rankless field ranking
+        # 새 논문의 저널(ISSN)을 찾아 data/jcr.js 의 Impact Factor 와 이어 줍니다(data/metrics.js, 매번 · 새 DOI 만 조회).
+        # 교수님 ORCID 공개 심사 기록과 rankless.org 분야 순위, OpenAlex 저널 지표는 3일에 한 번 새로 받습니다.
+        # 새 저널이 생기면 data/jcr.js 에 빈 칸만 추가합니다 (값은 바꾸지 않음). 실패해도 기존 값을 그대로 둡니다.
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python3 sync/metrics.py --max-age ${{ inputs.refresh_cites && '0' || '70' }}
+      - name: Remind when a new JCR is out
+        # JCR(Impact Factor)은 매년 6월 말에 나오고 무료 API 가 없어, data/jcr.js 를 1년에 한 번 갱신합니다
+        # (sync/jcr_import.py 설명 참고). 7월 이후에도 작년 JCR 이면 이슈를 하나 열어 알립니다 (같은 이슈가 열려 있으면 다시 안 엶).
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          state=$(python3 sync/metrics.py --check-jcr)
+          echo "data/jcr.js: $state"
+          case "$state" in
+            stale*)
+              y=${state#stale }
+              title="JCR $y 발표 — data/jcr.js Impact Factor 갱신 필요"
+              open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq length || echo 0)
+              if [ "${open:-0}" = 0 ]; then
+                gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "JCR $y (Journal Citation Reports)이 발표됐지만 홈페이지의 data/jcr.js 는 아직 이전 값입니다.
+
+          1. 학교 계정으로 https://jcr.clarivate.com 에서 저널 목록(분야별 또는 즐겨찾기)을 CSV/XLSX 로 내보내기
+          2. \`python3 sync/jcr_import.py 내려받은파일들 --write\` → data/jcr.js 커밋·push (원본 파일은 올리지 마세요)
+          한 저널만 고칠 때는 data/jcr.js 의 그 줄을 직접 고쳐도 됩니다. 갱신하면 이 이슈를 닫아 주세요." || true
+              fi
+              ;;
+            broken*) echo "::warning::$state" ;;
+          esac
       - name: Commit changes
         # GitHub 쪽 일시 오류로 push 가 거부되면 기다렸다가 다시 시도합니다. 끝내 안 되면 실패로 끝납니다.
         run: |
           git config user.name "neel-sync-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data assets/img sync/doi_map.json sync/cite_cache sync/feed.json
+          git add -A data assets/img sync/doi_map.json sync/cite_cache sync/feed.json sync/journal_map.json
           if git diff --cached --quiet; then
             echo "no changes"
             exit 0

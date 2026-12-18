@@ -1,0 +1,1207 @@
+{
+ "_about": "DOI → journal (OpenAlex source) for the NEEL paper list, kept by sync/metrics.py. dois: doi → source id ('' = not in OpenAlex). names: journal name key → source id (papers without a DOI). sources: id → name, ISSN-L, ISSNs, publisher. Edit by hand if a journal is wrong; set lock true to keep an entry as is.",
+ "dois": {
+  "10.1002/9781118991978.hces223": "S4306464293",
+  "10.1002/9783527830084.ch11": "S4306464293",
+  "10.1002/adfm.201502751": "S135204980",
+  "10.1002/adfm.202422585": "S135204980",
+  "10.1002/adfm.202521020": "S135204980",
+  "10.1002/adfm.80291": "S135204980",
+  "10.1002/adma.201306287": "S99352657",
+  "10.1002/adma.201605327": "S99352657",
+  "10.1002/admt.202200572": "S2765038284",
+  "10.1002/admt.202200882": "S2765038284",
+  "10.1002/adsu.202400059": "S4210217307",
+  "10.1002/advs.202514504": "S2737737698",
+  "10.1002/aenm.202301918": "S2502627819",
+  "10.1002/agt2.430": "S4210220553",
+  "10.1002/agt2.444": "S4210220553",
+  "10.1002/bkcs.11394": "S77209346",
+  "10.1002/cey2.207": "S4210201120",
+  "10.1002/cey2.70006": "S4210201120",
+  "10.1002/chem.201803615": "S68911691",
+  "10.1002/cnl2.78": "S4387281792",
+  "10.1002/cnma.202300092": "S4210190284",
+  "10.1002/er.7414": "S32776067",
+  "10.1002/exp.20240054": "S4210208535",
+  "10.1002/slct.201802709": "S4210221416",
+  "10.1002/smll.201603893": "S94619837",
+  "10.1002/smll.202103613": "S94619837",
+  "10.1002/smll.202406539": "S94619837",
+  "10.1002/smll.202600060": "S94619837",
+  "10.1002/smll.75549": "S94619837",
+  "10.1002/solr.202400386": "S4210176222",
+  "10.1002/sus2.226": "S4210220548",
+  "10.1007/s11814-025-00507-z": "S197055754",
+  "10.1007/s13391-026-00659-y": "S177378842",
+  "10.1007/s13391-026-00665-0": "S177378842",
+  "10.1007/s13391-026-00672-1": "S177378842",
+  "10.1007/s13391-026-00677-w": "S177378842",
+  "10.1007/s41918-023-00186-6": "S4210169386",
+  "10.1007/s42114-024-00960-0": "S4210207107",
+  "10.1007/s42823-024-00781-7": "S2765060811",
+  "10.1007/s42823-024-00817-y": "S2765060811",
+  "10.1007/s42823-025-00874-x": "S2765060811",
+  "10.1007/s43207-021-00142-4": "S38732884",
+  "10.1007/s43207-021-00177-7": "S38732884",
+  "10.1007/s43207-023-00331-3": "S38732884",
+  "10.1007/s43207-024-00367-z": "S38732884",
+  "10.1007/s43207-025-00549-3": "S38732884",
+  "10.1007/s43207-026-00598-2": "S38732884",
+  "10.1007/s43207-026-00661-y": "S38732884",
+  "10.1007/s43979-025-00150-x": "S4387279780",
+  "10.1016/b978-0-443-21788-3.00011-1": "S4306463230",
+  "10.1016/j.apcatb.2023.122485": "S134307298",
+  "10.1016/j.apsusc.2019.07.162": "S42323631",
+  "10.1016/j.apsusc.2019.145157": "S42323631",
+  "10.1016/j.apsusc.2020.145424": "S42323631",
+  "10.1016/j.apsusc.2025.162352": "S42323631",
+  "10.1016/j.cartre.2024.100409": "S4210240045",
+  "10.1016/j.cej.2021.132086": "S149937609",
+  "10.1016/j.cej.2022.135503": "S149937609",
+  "10.1016/j.cej.2022.137789": "S149937609",
+  "10.1016/j.cej.2023.142314": "S149937609",
+  "10.1016/j.cej.2026.182663": "S149937609",
+  "10.1016/j.ceramint.2020.09.261": "S106928643",
+  "10.1016/j.chemosphere.2024.141233": "S203465130",
+  "10.1016/j.coelec.2023.101293": "S2764372282",
+  "10.1016/j.colsurfa.2024.134191": "S94313546",
+  "10.1016/j.compositesb.2019.107071": "S112674977",
+  "10.1016/j.corcom.2026.09.001": "S4210194379",
+  "10.1016/j.desal.2026.120445": "S86512602",
+  "10.1016/j.electacta.2023.142363": "S198339081",
+  "10.1016/j.enchem.2025.100173": "S4210219518",
+  "10.1016/j.energy.2024.131329": "S2497375143",
+  "10.1016/j.envres.2026.124419": "S173943867",
+  "10.1016/j.est.2023.109041": "S2764865925",
+  "10.1016/j.est.2025.116745": "S2764865925",
+  "10.1016/j.est.2026.120970": "S2764865925",
+  "10.1016/j.ijhydene.2023.11.307": "S48860480",
+  "10.1016/j.ijhydene.2025.153017": "S48860480",
+  "10.1016/j.jallcom.2020.156389": "S67716761",
+  "10.1016/j.jcat.2020.06.012": "S1959426",
+  "10.1016/j.jcis.2022.11.052": "S204609040",
+  "10.1016/j.jcis.2023.06.184": "S204609040",
+  "10.1016/j.jcis.2024.02.042": "S204609040",
+  "10.1016/j.jechem.2023.09.007": "S2500128275",
+  "10.1016/j.jechem.2024.01.049": "S2500128275",
+  "10.1016/j.jechem.2024.07.057": "S2500128275",
+  "10.1016/j.jelechem.2023.117947": "S143604795",
+  "10.1016/j.jiec.2025.05.013": "S145420111",
+  "10.1016/j.jpowsour.2023.233291": "S177147899",
+  "10.1016/j.matchemphys.2021.125613": "S5707928",
+  "10.1016/j.matlet.2022.131808": "S55626769",
+  "10.1016/j.matlet.2023.135593": "S55626769",
+  "10.1016/j.matre.2026.100404": "S4210186566",
+  "10.1016/j.nxmate.2025.100930": "S4387287712",
+  "10.1016/j.powtec.2022.118198": "S122730748",
+  "10.1016/j.pquantelec.2026.100657": "S83014014",
+  "10.1016/j.rser.2023.113227": "S68497187",
+  "10.1016/j.snb.2020.127748": "S98455728",
+  "10.1016/j.trechm.2025.09.012": "S4210210487",
+  "10.1016/j.tsf.2009.01.170": "S84339699",
+  "10.1016/j.tsf.2010.03.156": "S84339699",
+  "10.1021/acsaenm.3c00686": "S4387282792",
+  "10.1021/acsami.0c11086": "S164001016",
+  "10.1021/acsami.2c05653": "S164001016",
+  "10.1021/acsami.3c07947": "S164001016",
+  "10.1021/acsami.6b11750": "S164001016",
+  "10.1021/acsami.6c09892": "S164001016",
+  "10.1021/acscatal.2c01618": "S37391459",
+  "10.1021/acsestengg.6c00007": "S4210211913",
+  "10.1021/acssuschemeng.1c06514": "S2502047864",
+  "10.1021/ja5026529": "S111155417",
+  "10.1038/srep10279": "S196734849",
+  "10.1039/c2cc36216c": "S152760256",
+  "10.1039/c2cp44352j": "S181332294",
+  "10.1039/c3ee42106f": "S117082959",
+  "10.1039/c3ta00048f": "S2764437742",
+  "10.1039/c3ta13830e": "S2764437742",
+  "10.1039/c4ee03607g": "S117082959",
+  "10.1039/c8nr02262c": "S23181512",
+  "10.1039/c9se00265k": "S2764650158",
+  "10.1039/c9ta02405k": "S2764437742",
+  "10.1039/d1en00529d": "S2764968653",
+  "10.1039/d1ma01220g": "S4210182508",
+  "10.1039/d1nr03999g": "S23181512",
+  "10.1039/d2ta02584a": "S2764437742",
+  "10.1039/d3qm00291h": "S2765048856",
+  "10.1039/d4ta03595j": "S2764437742",
+  "10.1039/d5cp01408e": "S181332294",
+  "10.1039/d5im00116a": "S4387281483",
+  "10.1039/d6ob00016a": "S179810352",
+  "10.1039/d6ta04802a": "S2764437742",
+  "10.1063/1.3624665": "S187991544",
+  "10.1063/5.0049160": "S105243760",
+  "10.1088/978-0-7503-3999-5ch8": "S4306473083",
+  "10.1111/jace.70091": "S53162366",
+  "10.1149/1945-7111/abc593": "S138759888",
+  "10.1186/s40580-019-0182-5": "S2738500204",
+  "10.1557/mrs.2020.166": "S55806205",
+  "10.20517/energymater.2023.66": "S4210212614",
+  "10.20517/energymater.2023.67": "S4210212614",
+  "10.21218/cpr.2025.13.2.106": "S4306507457",
+  "10.21218/cpr.2025.13.4.200": "S4306507457",
+  "10.2320/matertrans.mt-mb2022011https://doi.org/10.2320/matertrans.mt-mb2022011": "",
+  "10.31613/ceramist.2023.26.3.07": "S4210195695",
+  "10.3389/fchem.2023.1122150": "S2764970645",
+  "10.3389/fchem.2023.1178787": "S2764970645",
+  "10.3390/app10093165": "S4210205812",
+  "10.3390/app8112046": "S4210205812",
+  "10.3390/app9010016": "S4210205812",
+  "10.3390/app9163259": "S4210205812",
+  "10.3390/ma13010012": "S18714766",
+  "10.3390/ma13010114": "S18714766",
+  "10.3390/ma13010210": "S18714766",
+  "10.3390/polym12040912": "S123288148",
+  "10.3390/vaccines9121507": "S4210226234",
+  "10.3938/jkps.52.34": "S28330355",
+  "10.5229/jkes.2019.22.1.1": "S4210187045"
+ },
+ "names": {
+  "acsappliedengineeringmaterials": "S4387282792",
+  "acsappliedmaterialsandinterfaces": "S164001016",
+  "acscatalysis": "S37391459",
+  "acsesandtengineering": "S4210211913",
+  "acssustainablechemistryandengineering": "S2502047864",
+  "advancedcompositesandhybridmaterials": "S4210207107",
+  "advancedenergymaterials": "S2502627819",
+  "advancedfunctionalmaterials": "S135204980",
+  "advancedmaterials": "S99352657",
+  "advancedmaterialstechnologies": "S2765038284",
+  "advancedscience": "S2737737698",
+  "advancedsustainablesystems": "S4210217307",
+  "aggregate": "S4210220553",
+  "appliedcatalysisbenvironmental": "S134307298",
+  "appliedphysicsletters": "S105243760",
+  "appliedsciences": "S4210205812",
+  "appliedsurfacescience": "S42323631",
+  "bulletinofkoreanchemicalscienceandtechnology": "",
+  "bulletinofthekoreanchemicalsociety": "S77209346",
+  "carbonenergy": "S4210201120",
+  "carbonletters": "S2765060811",
+  "carbonneutrality": "S4387279780",
+  "carbonneutralization": "S4387281792",
+  "carbontrends": "S4210240045",
+  "ceramickorea": "",
+  "ceramicsinternational": "S106928643",
+  "ceramist": "S4210195695",
+  "chemicalcommunications": "S152760256",
+  "chemicalengineeringjournal": "S149937609",
+  "chemistryaeuropeanjournal": "S68911691",
+  "chemistryselect": "S4210221416",
+  "chemnanomat": "S4210190284",
+  "chemosphere": "S203465130",
+  "colloidsandsurfacesaphysicochemicalandengineeringaspects": "S94313546",
+  "compositespartbengineering": "S112674977",
+  "corrosioncommunications": "S4210194379",
+  "currentopinioninelectrochemistry": "S2764372282",
+  "currentphotovoltaicresearch": "S4306507457",
+  "desalination": "S86512602",
+  "electrochemicalenergyreviews": "S4210169386",
+  "electrochimicaacta": "S198339081",
+  "electronicmaterialsletters": "S177378842",
+  "energy": "S2497375143",
+  "energyandenvironmentalscience": "S117082959",
+  "energychem": "S4210219518",
+  "energymaterials": "S4210212614",
+  "environmentalresearch": "S173943867",
+  "environmentalsciencenano": "S2764968653",
+  "exploration": "S4210208535",
+  "frontiersinchemistry": "S2764970645",
+  "handbookofcleanenergysystem": "S4306464293",
+  "industrialchemistryandmaterials": "S4387281483",
+  "internationaljournalofenergyresearch": "S32776067",
+  "internationaljournalofhydrogenenergy": "S48860480",
+  "johnwileyandsons": "S4306464293",
+  "journalofalloysandcompounds": "S67716761",
+  "journalofappliedphysics": "S187991544",
+  "journalofcatalysis": "S1959426",
+  "journalofcolloidandinterfacescience": "S204609040",
+  "journalofelectroanalyticalchemistry": "S143604795",
+  "journalofenergychemistry": "S2500128275",
+  "journalofenergystorage": "S2764865925",
+  "journalofindustrialandengineeringchemistry": "S145420111",
+  "journalofmaterialschemistrya": "S2764437742",
+  "journalofpowersources": "S177147899",
+  "journaloftheamericanceramicsociety": "S53162366",
+  "journaloftheamericanchemicalsociety": "S111155417",
+  "journaloftheelectrochemicalsociety": "S138759888",
+  "journalofthekoreanceramicsociety": "S38732884",
+  "journalofthekoreanceramicssociety": "S38732884",
+  "journalofthekoreanelectrochemicalsociety": "S4210187045",
+  "journalofthekoreanphysicalsociety": "S28330355",
+  "koreanjournalofchemicalengineering": "S197055754",
+  "materials": "S18714766",
+  "materialsadvances": "S4210182508",
+  "materialschemistryandphysics": "S5707928",
+  "materialschemistryfrontiers": "S2765048856",
+  "materialsletters": "S55626769",
+  "materialsreportsenergy": "S4210186566",
+  "materialstransactions": "S4210209311",
+  "mrsbulletin": "S55806205",
+  "nanoconvergence": "S2738500204",
+  "nanomaterialsforbioreactorsandbioprocessingapplications": "",
+  "nanoscale": "S23181512",
+  "nextmaterials9": "S4387287712",
+  "organicandbiomolecularchemistry": "S179810352",
+  "photothermalmaterialsandmembranesforsolardrivenwatertreatment": "S4306463230",
+  "physicalchemistrychemicalphysics": "S181332294",
+  "polymers": "S123288148",
+  "powdertechnology": "S122730748",
+  "progressinquantumelectronics": "S83014014",
+  "recentadvancesingrapheneandgraphenebasedtechnologies": "S4306473083",
+  "renewableandsustainableenergyreviews": "S68497187",
+  "scientificreports": "S196734849",
+  "sensorsandactuatorsbchemical": "S98455728",
+  "small": "S94619837",
+  "solarrrl": "S4210176222",
+  "susmat": "S4210220548",
+  "sustainableenergyandfuels": "S2764650158",
+  "thinsolidfilms": "S84339699",
+  "trendsinchemistry": "S4210210487",
+  "trendsinmetalsandmaterialsengineering": "",
+  "vaccines": "S4210226234",
+  "wiley": ""
+ },
+ "sources": {
+  "S105243760": {
+   "n": "Applied Physics Letters",
+   "issn_l": "0003-6951",
+   "issn": [
+    "0003-6951",
+    "1077-3118",
+    "1520-8842"
+   ],
+   "pub": "American Institute of Physics",
+   "type": "journal"
+  },
+  "S106928643": {
+   "n": "Ceramics International",
+   "issn_l": "0272-8842",
+   "issn": [
+    "0272-8842",
+    "1873-3956"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S111155417": {
+   "n": "Journal of the American Chemical Society",
+   "issn_l": "0002-7863",
+   "issn": [
+    "0002-7863",
+    "1520-5126",
+    "1943-2984"
+   ],
+   "pub": "American Chemical Society",
+   "type": "journal"
+  },
+  "S112674977": {
+   "n": "Composites Part B: Engineering",
+   "issn_l": "1359-8368",
+   "issn": [
+    "1359-8368",
+    "1879-1069"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S117082959": {
+   "n": "Energy & Environmental Science",
+   "issn_l": "1754-5692",
+   "issn": [
+    "1754-5692",
+    "1754-5706"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S122730748": {
+   "n": "Powder Technology",
+   "issn_l": "0032-5910",
+   "issn": [
+    "0032-5910",
+    "1873-328X"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S123288148": {
+   "n": "Polymers",
+   "issn_l": "2073-4360",
+   "issn": [
+    "2073-4360"
+   ],
+   "pub": "Multidisciplinary Digital Publishing Institute",
+   "type": "journal"
+  },
+  "S134307298": {
+   "n": "Applied Catalysis B: Environmental",
+   "issn_l": "0926-3373",
+   "issn": [
+    "0926-3373",
+    "1873-3883"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S135204980": {
+   "n": "Advanced Functional Materials",
+   "issn_l": "1616-301X",
+   "issn": [
+    "1616-301X",
+    "1616-3028"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S138759888": {
+   "n": "Journal of The Electrochemical Society",
+   "issn_l": "0013-4651",
+   "issn": [
+    "0013-4651",
+    "1945-7111"
+   ],
+   "pub": "Institute of Physics",
+   "type": "journal"
+  },
+  "S143604795": {
+   "n": "Journal of Electroanalytical Chemistry",
+   "issn_l": "1572-6657",
+   "issn": [
+    "1572-6657",
+    "1873-2569"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S145420111": {
+   "n": "Journal of Industrial and Engineering Chemistry",
+   "issn_l": "1226-086X",
+   "issn": [
+    "1226-086X",
+    "1876-794X"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S149937609": {
+   "n": "Chemical Engineering Journal",
+   "issn_l": "1385-8947",
+   "issn": [
+    "1385-8947",
+    "1873-3212"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S152760256": {
+   "n": "Chemical Communications",
+   "issn_l": "1359-7345",
+   "issn": [
+    "1359-7345",
+    "1364-548X"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S164001016": {
+   "n": "ACS Applied Materials & Interfaces",
+   "issn_l": "1944-8244",
+   "issn": [
+    "1944-8244",
+    "1944-8252"
+   ],
+   "pub": "American Chemical Society",
+   "type": "journal"
+  },
+  "S173943867": {
+   "n": "Environmental Research",
+   "issn_l": "0013-9351",
+   "issn": [
+    "0013-9351",
+    "1096-0953"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S177147899": {
+   "n": "Journal of Power Sources",
+   "issn_l": "0378-7753",
+   "issn": [
+    "0378-7753",
+    "1873-2755"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S177378842": {
+   "n": "Electronic Materials Letters",
+   "issn_l": "1738-8090",
+   "issn": [
+    "1738-8090",
+    "2093-6788"
+   ],
+   "pub": "Springer Science+Business Media",
+   "type": "journal"
+  },
+  "S179810352": {
+   "n": "Organic & Biomolecular Chemistry",
+   "issn_l": "1477-0520",
+   "issn": [
+    "1477-0520",
+    "1477-0539"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S181332294": {
+   "n": "Physical Chemistry Chemical Physics",
+   "issn_l": "1463-9076",
+   "issn": [
+    "1463-9076",
+    "1463-9084"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S18714766": {
+   "n": "Materials",
+   "issn_l": "1996-1944",
+   "issn": [
+    "1996-1944"
+   ],
+   "pub": "Multidisciplinary Digital Publishing Institute",
+   "type": "journal"
+  },
+  "S187991544": {
+   "n": "Journal of Applied Physics",
+   "issn_l": "0021-8979",
+   "issn": [
+    "0021-8979",
+    "1089-7550",
+    "1520-8850"
+   ],
+   "pub": "American Institute of Physics",
+   "type": "journal"
+  },
+  "S1959426": {
+   "n": "Journal of Catalysis",
+   "issn_l": "0021-9517",
+   "issn": [
+    "0021-9517",
+    "1090-2694"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S196734849": {
+   "n": "Scientific Reports",
+   "issn_l": "2045-2322",
+   "issn": [
+    "2045-2322"
+   ],
+   "pub": "Nature Portfolio",
+   "type": "journal"
+  },
+  "S197055754": {
+   "n": "Korean Journal of Chemical Engineering",
+   "issn_l": "0256-1115",
+   "issn": [
+    "0256-1115",
+    "1975-7220"
+   ],
+   "pub": "Springer Science+Business Media",
+   "type": "journal"
+  },
+  "S198339081": {
+   "n": "Electrochimica Acta",
+   "issn_l": "0013-4686",
+   "issn": [
+    "0013-4686",
+    "1873-3859"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S203465130": {
+   "n": "Chemosphere",
+   "issn_l": "0045-6535",
+   "issn": [
+    "0045-6535",
+    "1879-1298"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S204609040": {
+   "n": "Journal of Colloid and Interface Science",
+   "issn_l": "0021-9797",
+   "issn": [
+    "0021-9797",
+    "1095-7103"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S23181512": {
+   "n": "Nanoscale",
+   "issn_l": "2040-3364",
+   "issn": [
+    "2040-3364",
+    "2040-3372"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S2497375143": {
+   "n": "Energy",
+   "issn_l": "0360-5442",
+   "issn": [
+    "0360-5442",
+    "1873-6785"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S2500128275": {
+   "n": "Journal of Energy Chemistry",
+   "issn_l": "2095-4956",
+   "issn": [
+    "2095-4956",
+    "2096-885X"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S2502047864": {
+   "n": "ACS Sustainable Chemistry & Engineering",
+   "issn_l": "2168-0485",
+   "issn": [
+    "2168-0485"
+   ],
+   "pub": "American Chemical Society",
+   "type": "journal"
+  },
+  "S2502627819": {
+   "n": "Advanced Energy Materials",
+   "issn_l": "1614-6832",
+   "issn": [
+    "1614-6832",
+    "1614-6840"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S2737737698": {
+   "n": "Advanced Science",
+   "issn_l": "2198-3844",
+   "issn": [
+    "2198-3844"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S2738500204": {
+   "n": "Nano Convergence",
+   "issn_l": "2196-5404",
+   "issn": [
+    "2196-5404"
+   ],
+   "pub": "Springer Nature",
+   "type": "journal"
+  },
+  "S2764372282": {
+   "n": "Current Opinion in Electrochemistry",
+   "issn_l": "2451-9103",
+   "issn": [
+    "2451-9103",
+    "2451-9111"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S2764437742": {
+   "n": "Journal of Materials Chemistry A",
+   "issn_l": "2050-7496",
+   "issn": [
+    "2050-7496",
+    "2050-7488"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S2764650158": {
+   "n": "Sustainable Energy & Fuels",
+   "issn_l": "2398-4902",
+   "issn": [
+    "2398-4902"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S2764865925": {
+   "n": "Journal of Energy Storage",
+   "issn_l": "2352-152X",
+   "issn": [
+    "2352-152X",
+    "2352-1538"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S2764968653": {
+   "n": "Environmental Science: Nano",
+   "issn_l": "2051-8153",
+   "issn": [
+    "2051-8153",
+    "2051-8161"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S2764970645": {
+   "n": "Frontiers in Chemistry",
+   "issn_l": "2296-2646",
+   "issn": [
+    "2296-2646"
+   ],
+   "pub": "Frontiers Media",
+   "type": "journal"
+  },
+  "S2765038284": {
+   "n": "Advanced Materials Technologies",
+   "issn_l": "2365-709X",
+   "issn": [
+    "2365-709X"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S2765048856": {
+   "n": "Materials Chemistry Frontiers",
+   "issn_l": "2052-1537",
+   "issn": [
+    "2052-1537"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S2765060811": {
+   "n": "Carbon letters",
+   "issn_l": "1976-4251",
+   "issn": [
+    "1976-4251",
+    "2233-4998"
+   ],
+   "pub": "Springer Science+Business Media",
+   "type": "journal"
+  },
+  "S28330355": {
+   "n": "Journal of the Korean Physical Society",
+   "issn_l": "0374-4884",
+   "issn": [
+    "0374-4884",
+    "1976-8524"
+   ],
+   "pub": "Springer Science+Business Media",
+   "type": "journal"
+  },
+  "S32776067": {
+   "n": "International Journal of Energy Research",
+   "issn_l": "0363-907X",
+   "issn": [
+    "0363-907X",
+    "1099-114X"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S37391459": {
+   "n": "ACS Catalysis",
+   "issn_l": "2155-5435",
+   "issn": [
+    "2155-5435"
+   ],
+   "pub": "American Chemical Society",
+   "type": "journal"
+  },
+  "S38732884": {
+   "n": "Journal of the Korean Ceramic Society",
+   "issn_l": "1229-7801",
+   "issn": [
+    "1229-7801",
+    "2234-0491"
+   ],
+   "pub": "Springer Science+Business Media",
+   "type": "journal"
+  },
+  "S4210169386": {
+   "n": "Electrochemical Energy Reviews",
+   "issn_l": "2520-8136",
+   "issn": [
+    "2520-8136",
+    "2520-8489"
+   ],
+   "pub": "Springer Science+Business Media",
+   "type": "journal"
+  },
+  "S4210176222": {
+   "n": "Solar RRL",
+   "issn_l": "2367-198X",
+   "issn": [
+    "2367-198X"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S4210182508": {
+   "n": "Materials Advances",
+   "issn_l": "2633-5409",
+   "issn": [
+    "2633-5409"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S4210186566": {
+   "n": "Materials Reports: Energy",
+   "issn_l": "2666-9358",
+   "issn": [
+    "2666-9358"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S4210187045": {
+   "n": "Journal of the Korean Electrochemical Society",
+   "issn_l": "1229-1935",
+   "issn": [
+    "1229-1935",
+    "2288-9000"
+   ],
+   "pub": "The Korean Electrochemical Society",
+   "type": "journal"
+  },
+  "S4210190284": {
+   "n": "ChemNanoMat",
+   "issn_l": "2199-692X",
+   "issn": [
+    "2199-692X"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S4210194379": {
+   "n": "Corrosion Communications",
+   "issn_l": "2667-2669",
+   "issn": [
+    "2667-2669"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S4210195695": {
+   "n": "Ceramist",
+   "issn_l": "1226-976X",
+   "issn": [
+    "1226-976X",
+    "2586-0631"
+   ],
+   "pub": "",
+   "type": "journal"
+  },
+  "S4210201120": {
+   "n": "Carbon Energy",
+   "issn_l": "2637-9368",
+   "issn": [
+    "2637-9368",
+    "2096-9570"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S4210205812": {
+   "n": "Applied Sciences",
+   "issn_l": "2076-3417",
+   "issn": [
+    "2076-3417"
+   ],
+   "pub": "Multidisciplinary Digital Publishing Institute",
+   "type": "journal"
+  },
+  "S4210207107": {
+   "n": "Advanced Composites and Hybrid Materials",
+   "issn_l": "2522-0128",
+   "issn": [
+    "2522-0128",
+    "2522-0136"
+   ],
+   "pub": "Springer Science+Business Media",
+   "type": "journal"
+  },
+  "S4210208535": {
+   "n": "Exploration",
+   "issn_l": "2766-2098",
+   "issn": [
+    "2766-2098",
+    "2766-8509"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S4210209311": {
+   "n": "MATERIALS TRANSACTIONS",
+   "issn_l": "1345-9678",
+   "issn": [
+    "1345-9678",
+    "1347-5320"
+   ],
+   "pub": "Japan Institute of Metals",
+   "type": "journal"
+  },
+  "S4210210487": {
+   "n": "Trends in Chemistry",
+   "issn_l": "2589-5974",
+   "issn": [
+    "2589-5974",
+    "2589-7209"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S4210211913": {
+   "n": "ACS ES&T Engineering",
+   "issn_l": "2690-0645",
+   "issn": [
+    "2690-0645"
+   ],
+   "pub": "American Chemical Society",
+   "type": "journal"
+  },
+  "S4210212614": {
+   "n": "Energy Materials",
+   "issn_l": "2770-5900",
+   "issn": [
+    "2770-5900"
+   ],
+   "pub": "OAE Publishing",
+   "type": "journal"
+  },
+  "S4210217307": {
+   "n": "Advanced Sustainable Systems",
+   "issn_l": "2366-7486",
+   "issn": [
+    "2366-7486"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S4210219518": {
+   "n": "EnergyChem",
+   "issn_l": "2589-7780",
+   "issn": [
+    "2589-7780"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S4210220548": {
+   "n": "SusMat",
+   "issn_l": "2692-4552",
+   "issn": [
+    "2692-4552",
+    "2766-8479"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S4210220553": {
+   "n": "Aggregate",
+   "issn_l": "2692-4560",
+   "issn": [
+    "2692-4560",
+    "2766-8541"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S4210221416": {
+   "n": "ChemistrySelect",
+   "issn_l": "2365-6549",
+   "issn": [
+    "2365-6549"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S4210226234": {
+   "n": "Vaccines",
+   "issn_l": "2076-393X",
+   "issn": [
+    "2076-393X"
+   ],
+   "pub": "Multidisciplinary Digital Publishing Institute",
+   "type": "journal"
+  },
+  "S4210240045": {
+   "n": "Carbon Trends",
+   "issn_l": "2667-0569",
+   "issn": [
+    "2667-0569"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S42323631": {
+   "n": "Applied Surface Science",
+   "issn_l": "0169-4332",
+   "issn": [
+    "0169-4332",
+    "1873-5584"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S4306463230": {
+   "n": "Elsevier eBooks",
+   "issn_l": "",
+   "issn": [],
+   "pub": "Elsevier BV",
+   "type": "ebook platform"
+  },
+  "S4306464293": {
+   "n": "Wiley eBooks",
+   "issn_l": "",
+   "issn": [],
+   "pub": "Wiley",
+   "type": "ebook platform"
+  },
+  "S4306473083": {
+   "n": "Institute of Physics eBooks",
+   "issn_l": "",
+   "issn": [],
+   "pub": "IOP Publishing",
+   "type": "ebook platform"
+  },
+  "S4306507457": {
+   "n": "Current Photovoltaic Research",
+   "issn_l": "2288-3274",
+   "issn": [
+    "2288-3274",
+    "2508-125X"
+   ],
+   "pub": "",
+   "type": "journal"
+  },
+  "S4387279780": {
+   "n": "Carbon Neutrality",
+   "issn_l": "2731-3948",
+   "issn": [
+    "2731-3948",
+    "2788-8614"
+   ],
+   "pub": "Springer Science+Business Media",
+   "type": "journal"
+  },
+  "S4387281483": {
+   "n": "Industrial Chemistry and Materials",
+   "issn_l": "2755-2500",
+   "issn": [
+    "2755-2500",
+    "2755-2608"
+   ],
+   "pub": "Royal Society of Chemistry",
+   "type": "journal"
+  },
+  "S4387281792": {
+   "n": "Carbon Neutralization",
+   "issn_l": "2769-3325",
+   "issn": [
+    "2769-3325",
+    "2769-3333"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S4387282792": {
+   "n": "ACS Applied Engineering Materials",
+   "issn_l": "2771-9545",
+   "issn": [
+    "2771-9545"
+   ],
+   "pub": "American Chemical Society",
+   "type": "journal"
+  },
+  "S4387287712": {
+   "n": "Next Materials",
+   "issn_l": "2949-8228",
+   "issn": [
+    "2949-8228"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S48860480": {
+   "n": "International Journal of Hydrogen Energy",
+   "issn_l": "0360-3199",
+   "issn": [
+    "0360-3199",
+    "1879-3487"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S53162366": {
+   "n": "Journal of the American Ceramic Society",
+   "issn_l": "0002-7820",
+   "issn": [
+    "0002-7820",
+    "1551-2916"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S55626769": {
+   "n": "Materials Letters",
+   "issn_l": "0167-577X",
+   "issn": [
+    "0167-577X",
+    "1873-4979"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S55806205": {
+   "n": "MRS Bulletin",
+   "issn_l": "0883-7694",
+   "issn": [
+    "0883-7694",
+    "1938-1425"
+   ],
+   "pub": "Springer Nature",
+   "type": "journal"
+  },
+  "S5707928": {
+   "n": "Materials Chemistry and Physics",
+   "issn_l": "0254-0584",
+   "issn": [
+    "0254-0584",
+    "1879-3312"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S67716761": {
+   "n": "Journal of Alloys and Compounds",
+   "issn_l": "0925-8388",
+   "issn": [
+    "0925-8388",
+    "1873-4669"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S68497187": {
+   "n": "Renewable and Sustainable Energy Reviews",
+   "issn_l": "1364-0321",
+   "issn": [
+    "1364-0321",
+    "1879-0690"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S68911691": {
+   "n": "Chemistry - A European Journal",
+   "issn_l": "0947-6539",
+   "issn": [
+    "0947-6539",
+    "1521-3765"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S77209346": {
+   "n": "Bulletin of the Korean Chemical Society",
+   "issn_l": "0253-2964",
+   "issn": [
+    "0253-2964",
+    "1229-5949"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S83014014": {
+   "n": "Progress in Quantum Electronics",
+   "issn_l": "0079-6727",
+   "issn": [
+    "0079-6727",
+    "1873-1627"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S84339699": {
+   "n": "Thin Solid Films",
+   "issn_l": "0040-6090",
+   "issn": [
+    "0040-6090",
+    "1879-2731"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S86512602": {
+   "n": "Desalination",
+   "issn_l": "0011-9164",
+   "issn": [
+    "0011-9164",
+    "1873-4464"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S94313546": {
+   "n": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+   "issn_l": "0927-7757",
+   "issn": [
+    "0927-7757",
+    "1873-4359"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S94619837": {
+   "n": "Small",
+   "issn_l": "1613-6810",
+   "issn": [
+    "1613-6810",
+    "1613-6829"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  },
+  "S98455728": {
+   "n": "Sensors and Actuators B: Chemical",
+   "issn_l": "0925-4005",
+   "issn": [
+    "0925-4005",
+    "1873-3077"
+   ],
+   "pub": "Elsevier BV",
+   "type": "journal"
+  },
+  "S99352657": {
+   "n": "Advanced Materials",
+   "issn_l": "0935-9648",
+   "issn": [
+    "0935-9648",
+    "1521-4095"
+   ],
+   "pub": "Wiley",
+   "type": "journal"
+  }
+ }
+}

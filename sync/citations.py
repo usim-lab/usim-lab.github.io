@@ -719,6 +719,22 @@ def if_map_from_site(pubs):
     return m
 
 
+def jcr_by_issn():
+    """data/jcr.js (JCR Impact Factors, hand-edited / sync/jcr_import.py) → ISSN → entry with a value"""
+    try:
+        import metrics
+        doc = metrics.read_js(metrics.JCR_JS, {}) or {}
+    except Exception as e:  # a typo in data/jcr.js must not stop the citation refresh
+        log("   ! data/jcr.js:", e)
+        return {}
+    out = {}
+    for k, e in (doc.get("journals") or {}).items():
+        if e.get("jif") is not None:
+            for i in [k] + list(e.get("issn") or []):
+                out[i] = e
+    return out
+
+
 def kw_names(w):
     return [k.get("display_name") for k in (w.get("keywords") or []) if k.get("display_name")]
 
@@ -941,13 +957,15 @@ def main():
 
     # ---- 6) per-paper analysis
     ifs = if_map_from_site(pubs)
+    jcr = jcr_by_issn()
 
     def src_info(sid):
         s = sources.get(sid) or {}
         name = s.get("display_name") or ""
         st = s.get("summary_stats") or {}
-        jif = ifs.get(journal_key(name))
-        return {"n": name, "pub": s.get("host_organization_name") or "", "if": jif,
+        jj = jcr.get(s.get("issn_l") or "")
+        jif = jj["jif"] if jj else ifs.get(journal_key(name))  # data/jcr.js (newest JCR) first, else the lab list's text
+        return {"n": name, "pub": s.get("host_organization_name") or "", "if": jif, "il": s.get("issn_l") or "",
                 "c2": round(st["2yr_mean_citedness"], 1) if st.get("2yr_mean_citedness") is not None else None,
                 "h": st.get("h_index"), "t": s.get("type") or ""}
 

@@ -59,6 +59,20 @@ NEEL-Website/
 구글 사이트에 없는 문구(슬로건, 철학 문단, 연락처, 교수 한국어 소개, AI 서버 주소)는 `data/overrides.js` 에서 고치거나,
 홈페이지 맨 아래 `✎` → 비밀번호(`neel`) → 수정 → "파일로 저장/다운로드" 후 저장소에 올립니다.
 
+## 5-1. 저널 Impact Factor (JCR) · 논문 심사 · 분야 순위
+- 논문 줄의 **"IF 50.7 · JCR 2025 · 분야 순위 · 상위 %"** 는 `data/jcr.js` 한 곳의 값입니다. 저널 한 줄을 고치면 그 저널의 모든 논문에 바로 반영되고,
+  구글 사이트에 적어 둔 값(논문을 낼 때의 IF)은 옆에 **"게재 당시 IF"** 로 남습니다. JCR 값이 없는 저널은 예전처럼 구글 사이트 문구를 그대로 보여 줍니다.
+- JCR(Clarivate)은 무료 API 가 없고 출판사 저널 페이지도 자동 접근을 막아서, **1년에 한 번(6월 말 JCR 발표 뒤)** 갱신합니다:
+  학술정보관(lib.skku.edu) 로그인 → 자료 → Database → **JCR Web** 바로가기(교외에서도 학교 인증) → Journals → Filter → **ISSN/eISSN** 칸에
+  `python3 sync/jcr_import.py --issns` 출력을 붙여 넣고 Apply(우리 저널만 남음) → Indicators 를 *Impact* 로, Customize 에서 *JIF Percentile* 추가 →
+  Export(CSV/XLSX) → `python3 sync/jcr_import.py 파일 --year 2026` 로 미리 보고 `--write` → `data/jcr.js` 커밋.
+  분야가 여럿인 저널은 분야마다 한 줄(분야·JIF Rank·JIF Percentile)이면 그중 순위가 가장 높은 분야를 고릅니다. 원본 내보내기 파일은 저장소에 올리지 마세요(Clarivate 데이터 재배포).
+  JCR 에서 빠진 저널(예: Chemosphere, 2024년부터 미수록)은 마지막 연도 값이 "JCR 2023" 처럼 연도와 함께 남습니다.
+  한 저널만: `python3 sync/jcr_import.py --set "저널 이름" 2025 50.7 --cat ELECTROCHEMISTRY --rank 1/46 --src "출처" --write` 또는 `data/jcr.js` 직접 수정.
+  7월 이후에도 작년 값이면 Actions 가 **"JCR 갱신 필요" 이슈**를 열어 알려 줍니다.
+- 자동(`sync/metrics.py`, 동기화 때마다 · 원격 조회는 3일에 한 번): 새 논문의 저널(ISSN)을 찾아 `data/jcr.js` 에 빈 칸 추가,
+  교수님 **ORCID 공개 논문 심사 기록**(교수 페이지), **rankless.org 분야별 순위**(논문·교수 페이지, OpenAlex 기반 "그 분야에서 받은 인용 수로 전 세계 연구자 중 상위 몇 %").
+
 ## 6. 문제 해결
 - 사진이 안 보임 → `python3 sync/sync_site.py --full`
 - `ModuleNotFoundError: bs4` → `python3 -m pip install --user beautifulsoup4 lxml pillow`
