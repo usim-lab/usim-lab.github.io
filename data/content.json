@@ -21,7 +21,7 @@
   ],
   "generator": "sync_site.py",
   "feed": {
-   "updated": "2026-12-19T20:57Z",
+   "updated": "2026-12-19T21:36Z",
    "sources": {
     "sheet": "ok",
     "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
@@ -13054,7 +13054,7 @@
         {
          "t": "img",
          "key": "publication|h.75e6c59266e9e1e3_16|37",
-         "ref": "assets/img/fe06b98a3a60.jpg",
+         "ref": "assets/img/9a1e6d62238c.jpg",
          "alt": "",
          "bg": false,
          "w": 1280,
@@ -15109,7 +15109,7 @@
         {
          "t": "img",
          "key": "publication|h.1644329a85b992d5_33|73",
-         "ref": "assets/img/6d1a2a8ac795.jpg",
+         "ref": "assets/img/0736a56ca25a.jpg",
          "alt": "",
          "bg": false,
          "w": 1280,
@@ -17256,7 +17256,7 @@
         {
          "t": "img",
          "key": "publication|h.55525972689acf90_0|116",
-         "ref": "assets/img/49dcbc4d81ec.jpg",
+         "ref": "assets/img/a07cbbe5b3b4.jpg",
          "alt": "",
          "bg": false,
          "w": 1219,
@@ -26718,7 +26718,7 @@
         {
          "t": "img",
          "key": "award|h.4f0c2bcc806c3769_19|4",
-         "ref": "assets/img/1a54362d9b23.jpg",
+         "ref": "assets/img/0c97507b8350.jpg",
          "alt": "",
          "bg": false,
          "w": 1131,
@@ -32164,7 +32164,7 @@
         {
          "t": "img",
          "key": "neelstagram|h.61f8fb023cc12e2d_8|144",
-         "ref": "assets/img/6777ea5b39fe.jpg",
+         "ref": "assets/img/8c48c8f796ce.jpg",
          "alt": "",
          "bg": false,
          "w": 1280,
@@ -32858,7 +32858,7 @@
         {
          "t": "img",
          "key": "neelstagram|h.5d50c6a4abdd58cd_452|173",
-         "ref": "assets/img/1fc8362978df.jpg",
+         "ref": "assets/img/381e1f1b966c.jpg",
          "alt": "",
          "bg": false,
          "w": 1280,
@@ -33089,7 +33089,7 @@
         {
          "t": "img",
          "key": "neelstagram|h.5d50c6a4abdd58cd_501|184",
-         "ref": "assets/img/ebb1f8660583.jpg",
+         "ref": "assets/img/0b8969102793.jpg",
          "alt": "",
          "bg": false,
          "w": 1280,
@@ -33986,7 +33986,7 @@
         {
          "t": "img",
          "key": "neelstagram|h.5d50c6a4abdd58cd_721|219",
-         "ref": "assets/img/009b6eeb546d.jpg",
+         "ref": "assets/img/8acb00f9ac76.jpg",
          "alt": "",
          "bg": false,
          "w": 1280,
@@ -34468,7 +34468,7 @@
         {
          "t": "img",
          "key": "neelstagram|h.5d50c6a4abdd58cd_826|240",
-         "ref": "assets/img/19eb78f3e809.jpg",
+         "ref": "assets/img/5091fcd531ee.jpg",
          "alt": "",
          "bg": false,
          "w": 1280,
@@ -35028,7 +35028,7 @@
         {
          "t": "img",
          "key": "neelstagram|h.5d50c6a4abdd58cd_975|269",
-         "ref": "assets/img/56f7cf0f2e3f.jpg",
+         "ref": "assets/img/ba7c95adbfe4.jpg",
          "alt": "",
          "bg": false,
          "w": 1200,
@@ -35098,7 +35098,7 @@
         {
          "t": "img",
          "key": "neelstagram|h.5d50c6a4abdd58cd_989|273",
-         "ref": "assets/img/2a8b93831518.jpg",
+         "ref": "assets/img/53c53ea75486.jpg",
          "alt": "",
          "bg": false,
          "w": 1280,
@@ -45911,7 +45911,7 @@
    {
     "num": 114,
     "images": [
-     "assets/img/fe06b98a3a60.jpg",
+     "assets/img/9a1e6d62238c.jpg",
      "assets/img/945ff2669421.jpg"
     ],
     "group": 2024,
@@ -47039,7 +47039,7 @@
    {
     "num": 82,
     "images": [
-     "assets/img/6d1a2a8ac795.jpg"
+     "assets/img/0736a56ca25a.jpg"
     ],
     "group": 2023,
     "authors": "Sejin Im†, Dohun Kim†, Subramani Surendran, Jinuk Choi, Dae Jun Moon, Joonyoung Kim, Hyunjung Lee*, Dae-Hyun Nam* and Uk Sim*",
@@ -48128,7 +48128,7 @@
     "num": 52,
     "images": [
      "assets/img/a83083774713.jpg",
-     "assets/img/49dcbc4d81ec.jpg"
+     "assets/img/a07cbbe5b3b4.jpg"
     ],
     "group": 2021,
     "authors": "Gnanaprakasam Janani‡, Subramani Surendran‡, Hyeonuk Choi, Mi-Kyung Han, Uk Sim*,",
@@ -55328,7 +55328,7 @@
      "Hyojung Lim, Jinuk Choi, Gyoung Hwa Jeong, Subramani Surendran, Gnanaprakasam Janani, Uk Sim*, \"MoSSe with 1T Phase as an Efficient Catalyst for Electrochemical Nitrate-to-Ammonia Conversion\", 2026.05.31-06.04, GCIM 2026, Jeju, Rep of Korea"
     ],
     "images": [
-     "assets/img/1a54362d9b23.jpg"
+     "assets/img/0c97507b8350.jpg"
     ],
     "recipient": "Hyojung Lim",
     "category": "conference"
@@ -58797,7 +58797,7 @@
   {
    "images": [
     "assets/img/8d8526f08f53.jpg",
-    "assets/img/6777ea5b39fe.jpg"
+    "assets/img/8c48c8f796ce.jpg"
    ],
    "slides": [],
    "caption": [
@@ -59053,7 +59053,7 @@
   {
    "images": [
     "assets/img/409ee4d253d4.jpg",
-    "assets/img/1fc8362978df.jpg",
+    "assets/img/381e1f1b966c.jpg",
     "assets/img/1cd64d8dea16.jpg",
     "assets/img/5943e0c55ec7.jpg"
    ],
@@ -59121,7 +59121,7 @@
   },
   {
    "images": [
-    "assets/img/ebb1f8660583.jpg"
+    "assets/img/0b8969102793.jpg"
    ],
    "slides": [],
    "caption": [
@@ -59417,7 +59417,7 @@
   {
    "images": [
     "assets/img/ba8aef846143.jpg",
-    "assets/img/009b6eeb546d.jpg"
+    "assets/img/8acb00f9ac76.jpg"
    ],
    "slides": [],
    "caption": [],
@@ -59585,7 +59585,7 @@
    "images": [
     "assets/img/8a007c512efe.jpg",
     "assets/img/a764db19d80a.jpg",
-    "assets/img/19eb78f3e809.jpg"
+    "assets/img/5091fcd531ee.jpg"
    ],
    "slides": [],
    "caption": [
@@ -59767,7 +59767,7 @@
    "images": [
     "assets/img/080b0c1e8f66.jpg",
     "assets/img/c045fd0eb967.jpg",
-    "assets/img/56f7cf0f2e3f.jpg"
+    "assets/img/ba7c95adbfe4.jpg"
    ],
    "slides": [],
    "caption": [],
@@ -59797,7 +59797,7 @@
   },
   {
    "images": [
-    "assets/img/2a8b93831518.jpg",
+    "assets/img/53c53ea75486.jpg",
     "assets/img/c3533709114c.jpg",
     "assets/img/716928c68b47.jpg"
    ],
@@ -61918,7 +61918,7 @@
    1280,
    766
   ],
-  "assets/img/6777ea5b39fe.jpg": [
+  "assets/img/8c48c8f796ce.jpg": [
    1280,
    750
   ],
@@ -62034,7 +62034,7 @@
    1080,
    1239
   ],
-  "assets/img/1fc8362978df.jpg": [
+  "assets/img/381e1f1b966c.jpg": [
    1280,
    836
   ],
@@ -62078,7 +62078,7 @@
    919,
    721
   ],
-  "assets/img/ebb1f8660583.jpg": [
+  "assets/img/0b8969102793.jpg": [
    1280,
    1280
   ],
@@ -62218,7 +62218,7 @@
    1280,
    1280
   ],
-  "assets/img/009b6eeb546d.jpg": [
+  "assets/img/8acb00f9ac76.jpg": [
    1280,
    1280
   ],
@@ -62298,7 +62298,7 @@
    1080,
    1278
   ],
-  "assets/img/19eb78f3e809.jpg": [
+  "assets/img/5091fcd531ee.jpg": [
    1280,
    1280
   ],
@@ -62406,7 +62406,7 @@
    1200,
    1600
   ],
-  "assets/img/56f7cf0f2e3f.jpg": [
+  "assets/img/ba7c95adbfe4.jpg": [
    1200,
    1600
   ],
@@ -62542,7 +62542,7 @@
    1200,
    1600
   ],
-  "assets/img/2a8b93831518.jpg": [
+  "assets/img/53c53ea75486.jpg": [
    1280,
    1280
   ],
@@ -62658,7 +62658,7 @@
    1131,
    1600
   ],
-  "assets/img/1a54362d9b23.jpg": [
+  "assets/img/0c97507b8350.jpg": [
    1131,
    1600
   ],
@@ -62682,9 +62682,9 @@
    543,
    714
   ],
-  "assets/img/fe06b98a3a60.jpg": [
+  "assets/img/0736a56ca25a.jpg": [
    1280,
-   452
+   559
   ],
   "assets/img/e60c3221d132.jpg": [
    1280,
