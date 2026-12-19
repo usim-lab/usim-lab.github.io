@@ -47356,6 +47356,7 @@
    {
     "num": 73,
     "images": [
+     "assets/covers/admt.202370110.jpg",
      "assets/img/0bf9604b6e47.jpg"
     ],
     "group": 2022,
@@ -47383,7 +47384,13 @@
     ],
     "news": [],
     "cover": true,
-    "extra_html": []
+    "extra_html": [],
+    "cover_info": {
+     "file": "assets/covers/admt.202370110.jpg",
+     "doi": "https://doi.org/10.1002/admt.202370110",
+     "label": "Frontispiece",
+     "issue": "Adv. Mater. Technol. 20/2023"
+    }
    },
    {
     "num": 72,
@@ -49692,7 +49699,7 @@
   "assets/img/1db1e3df2f1c.jpg",
   "assets/img/ce4e538a10da.jpg",
   "assets/img/eb1d3a567f24.jpg",
-  "assets/img/da3f8a9b2a7f.jpg",
+  "assets/covers/admt.202370110.jpg",
   "assets/img/472efc89ca42.jpg",
   "assets/img/6e72a5d22782.jpg",
   "assets/img/e80955711ae3.jpg",
@@ -62682,6 +62689,10 @@
   "assets/img/e60c3221d132.jpg": [
    1280,
    1420
+  ],
+  "assets/covers/admt.202370110.jpg": [
+   1219,
+   1600
   ]
  }
 }

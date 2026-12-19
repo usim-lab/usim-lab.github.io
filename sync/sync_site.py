@@ -1061,6 +1061,14 @@ COVER_LINK_KEYS = (
 COVER_FROM_PAPER_KEYS = (
     "smll.202600060",   # #156 Small Vol.22 No.63 (2026.11) 표지 — 2026-12-17 교수 요청
 )
+# 표지(Frontispiece 등)가 따로 DOI를 받은 논문: 저장소에 넣은 고해상도 표지 사진(assets/covers/)을
+# 논문 목록 첫 사진으로 붙이고(기존 그림 초록은 두 번째로), 표지 DOI 링크를 표시함.
+# 표지 갤러리에 같은 사진(저해상도)이 있으면 사진 대조로 찾아 이 파일로 바꿈, 없으면 맨 앞에 넣음.
+COVER_IMAGES = {
+    # #073 — Adv. Mater. Technol. Vol.8 No.20 (2023.10) Frontispiece, 원본 Wiley 1666x2186 → 1219x1600 (2026-12-19 교수 요청)
+    "admt.202200882": {"file": "assets/covers/admt.202370110.jpg", "doi": "https://doi.org/10.1002/admt.202370110",
+                       "label": "Frontispiece", "issue": "Adv. Mater. Technol. 20/2023"},
+}
 # 16x16 dHash 해밍거리(256비트). 2026-11-12 측정: 같은 표지 0–39, 다른 사진 70 이상.
 COVER_DHASH_MAX = 50
 COVER_AHASH_MAX = 50
@@ -1126,6 +1134,22 @@ def mark_gallery_covers(pubs, covers, out_dir):
                 if not (ih and any(same(ih, c) for c in (h(x) for x in covers) if c)):
                     covers.insert(0, img)
                     log("   cover gallery += #%d %s" % (it["num"], img))
+        for k, ci in COVER_IMAGES.items():
+            if k not in hay or not os.path.exists(os.path.join(out_dir, ci["file"])):
+                continue
+            mark(it, "cover image")
+            it["cover_info"] = dict(ci)
+            imgs = [f for f in (it.get("images") or []) if f != ci["file"]]
+            it["images"] = [ci["file"]] + imgs
+            if covers is not None and HAS_PIL and ci["file"] not in covers:
+                ch_ = h(ci["file"])
+                hit = next((i for i, c in enumerate(covers) if ch_ and h(c) and same(ch_, h(c))), None)
+                if hit is None:
+                    covers.insert(0, ci["file"])
+                    log("   cover gallery += #%d %s" % (it["num"], ci["file"]))
+                else:
+                    log("   cover gallery #%d %s -> %s" % (it["num"], covers[hit], ci["file"]))
+                    covers[hit] = ci["file"]
     if HAS_PIL and covers:
         ch = [x for x in (h(c) for c in covers) if x]
         for it in items:
@@ -1751,6 +1775,15 @@ def main():
         log("   ! stats failed:", e)
     data["stats"] = st
     data["image_dims"] = {r["file"]: [r.get("w", 0), r.get("h", 0)] for r in reg.map.values() if r.get("file")}
+    if HAS_PIL:  # 저장소에 직접 넣은 표지 사진 (COVER_IMAGES)
+        for ci in COVER_IMAGES.values():
+            p = os.path.join(out, ci["file"])
+            if os.path.exists(p):
+                try:
+                    with _PILImage.open(p) as im:
+                        data["image_dims"][ci["file"]] = list(im.size)
+                except Exception:
+                    pass
 
     # 3) write
     os.makedirs(os.path.join(out, "data"), exist_ok=True)
