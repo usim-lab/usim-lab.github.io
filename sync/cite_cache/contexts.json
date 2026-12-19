@@ -108,15 +108,15 @@
 "pmc": "PMC13392698",
 "ok": false,
 "err": true,
-"at": "2026-12-17",
-"tries": 1
+"at": "2026-12-19",
+"tries": 2
 },
 "W7171735488": {
 "pmc": "PMC13555671",
 "ok": false,
 "err": true,
-"at": "2026-12-17",
-"tries": 1
+"at": "2026-12-19",
+"tries": 2
 },
 "W7216563721": {
 "pmc": "PMC13772217",
@@ -146,8 +146,8 @@
 "pmc": "PMC13376224",
 "ok": false,
 "err": true,
-"at": "2026-12-17",
-"tries": 1
+"at": "2026-12-19",
+"tries": 2
 },
 "W7221313015": {
 "pmc": "PMC13688566",
@@ -227,17 +227,16 @@
 },
 "W4413745118": {
 "pmc": "PMC12415901",
-"ok": false,
-"err": true,
-"at": "2026-12-17",
-"tries": 1
+"ok": true,
+"at": "2026-12-19",
+"ctx": []
 },
 "W7163076592": {
 "pmc": "PMC13480837",
 "ok": false,
 "err": true,
-"at": "2026-12-17",
-"tries": 1
+"at": "2026-12-19",
+"tries": 2
 },
 "W7213393705": {
 "pmc": "PMC13583560",
@@ -277,43 +276,73 @@
 "pmc": "PMC13427138",
 "ok": false,
 "err": true,
-"at": "2026-12-17",
-"tries": 1
+"at": "2026-12-19",
+"tries": 2
 },
 "W4411698689": {
 "pmc": "PMC12208212",
 "ok": false,
 "err": true,
-"at": "2026-12-17",
-"tries": 1
+"at": "2026-12-19",
+"tries": 2
 },
 "W4413201831": {
 "pmc": "PMC12376872",
 "ok": false,
 "err": true,
-"at": "2026-12-17",
-"tries": 1
+"at": "2026-12-19",
+"tries": 2
 },
 "W7164988038": {
 "pmc": "PMC13306083",
-"ok": false,
-"err": true,
-"at": "2026-12-17",
-"tries": 1
+"ok": true,
+"at": "2026-12-19",
+"ctx": [
+{
+"d": "10.1002/smll.202406539",
+"s": "Macropores, on the other hand, have the potential to act as reservoirs to accommodate deposited lithium metal and buffer large volume changes during the cycle [⟦90⟧,91,92].",
+"sec": "4. Design Principles of Porous Framework Anodes"
+}
+]
 },
 "W7162261730": {
 "pmc": "PMC13258686",
-"ok": false,
-"err": true,
-"at": "2026-12-17",
-"tries": 1
+"ok": true,
+"at": "2026-12-19",
+"ctx": [
+{
+"d": "10.1007/s41918-023-00186-6",
+"s": "These features make ammonia a promising option for renewable energy storage and distribution in future low-carbon energy systems [⟦1⟧,2].",
+"sec": "1. Introduction"
+},
+{
+"d": "10.1007/s41918-023-00186-6",
+"s": "This has highlighted the importance of standardized protocols and rigorous experimental validation [⟦1⟧].",
+"sec": "1. Introduction"
+},
+{
+"d": "10.1007/s41918-023-00186-6",
+"s": "Ammonia formation proceeds through multiple proton-coupled electron transfer steps involving intermediates such as N2H*, NH*, and NH2* [⟦1⟧].",
+"sec": "2. Core Principles of Electrochemical Ammonia Synthesis"
+},
+{
+"d": "10.3389/fchem.2023.1122150",
+"s": "Mechanistic studies indicated that Mo2C follows an associative hydrogenation pathway, whereas Mo2N operates through a Mars–van Krevelen mechanism involving lattice nitrogen, allowing complementary catalytic roles within the same material [⟦143⟧].",
+"sec": "3. Materials and Design Strategies for Electrochemical Ammonia Production"
+},
+{
+"d": "10.1016/j.cartre.2024.100409",
+"s": "Carbon-based materials have been especially widely studied because of their structural flexibility and the possibility of tailoring their electronic properties through heteroatom doping and defect engineering [145,⟦146⟧].",
+"sec": "3. Materials and Design Strategies for Electrochemical Ammonia Production"
+}
+]
 },
 "W4413839265": {
 "pmc": "PMC12398558",
 "ok": false,
 "err": true,
-"at": "2026-12-17",
-"tries": 1
+"at": "2026-12-19",
+"tries": 2
 },
 "W4415716323": {
 "pmc": "PMC12612884",
@@ -383,8 +412,8 @@
 "pmc": "PMC12861303",
 "ok": false,
 "err": true,
-"at": "2026-12-17",
-"tries": 1
+"at": "2026-12-19",
+"tries": 2
 },
 "W4411466434": {
 "pmc": "PMC12223810",
@@ -403,5 +432,117 @@
 "ok": true,
 "at": "2026-12-17",
 "ctx": []
+},
+"W7252396453": {
+"pmc": "PMC13871294",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W4405368924": {
+"pmc": "PMC11731352",
+"ok": true,
+"at": "2026-12-19",
+"ctx": [
+{
+"d": "10.1007/s41918-023-00186-6",
+"s": "Most recently it has been shown that calcium can replace lithium.13 Additionally, novel metal-N2 batteries have found promising applications in the eNRR field.⟦14⟧",
+"sec": ""
+},
+{
+"d": "10.1002/sus2.226",
+"s": "The oxophilic nature of the possible metal candidates may have an effect on the selectivity for eNRR and alter the reaction mechanism⟦40⟧ or simply block the active sites for nitrogen dissociation on the catalytic surface.",
+"sec": ""
+}
+]
+},
+"W4417485256": {
+"pmc": "PMC12893275",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W4417064576": {
+"pmc": "PMC13210092",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W7213973296": {
+"pmc": "PMC13611665",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W4414756001": {
+"pmc": "PMC12752660",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W4404291185": {
+"pmc": "PMC11714146",
+"ok": true,
+"at": "2026-12-19",
+"ctx": []
+},
+"W7161627023": {
+"pmc": "PMC13336096",
+"ok": true,
+"at": "2026-12-19",
+"ctx": [
+{
+"d": "10.1016/j.jechem.2024.01.049",
+"s": "Photoelectrochemical (PEC) water splitting has drawn great research interest as a promising technology for efficiently producing highly sustainable hydrogen (H2), an important alternative candidate owing to its high energy density and zero carbon emissions [1, 2, 3, 4, ⟦5⟧].",
+"sec": "Introduction"
+}
+]
+},
+"W7225272876": {
+"pmc": "PMC13780446",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W7167459888": {
+"pmc": "PMC13362547",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W4411336152": {
+"pmc": "PMC12264862",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W7152629101": {
+"pmc": "PMC13170277",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W7213352641": {
+"pmc": "PMC13578993",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
+},
+"W4417144515": {
+"pmc": "PMC13394229",
+"ok": false,
+"err": true,
+"at": "2026-12-19",
+"tries": 1
 }
 }
