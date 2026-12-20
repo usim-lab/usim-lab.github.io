@@ -316,22 +316,64 @@
   /* ================================================================
      PAGES
      ================================================================ */
+  /* ---------- home hero: 3D research-loop stage (assets/js/hero3d.js draws the scene) ---------- */
+  const H3_COLORS = ["#64d2ff", "#bf5af2", "#0a84ff", "#30d158", "#ff2d55"];
+  const H3_VER = "20261220a";
+  function heroStage(H) {
+    const CH = ((O.hero3d || {}).chapters || []).slice(0, 5);
+    const n = CH.length;
+    return `<section class="h3" id="hero3d-sec">
+  <div class="h3-stage" role="img" aria-label="${esc(L2("NEEL 연구 흐름 3D 애니메이션: AI 설계, 원자 단위 합성, 반도체, 촉매, 에너지 저장", "3D animation of the NEEL research loop: AI design, atom-by-atom synthesis, semiconductors, catalysis, energy storage"))}"></div>
+  <div class="h3-scrim"></div>
+  <div class="h3-labels" aria-hidden="true"></div>
+  <div class="container h3-inner">
+    <div class="h3-copy">
+      <a href="#/contact" class="reveal hero-chip"><span class="pulse-dot"></span><span>${L2(H.chip_ko, H.chip_en)}</span></a>
+      <h1 class="reveal d-1 display h3-l1">${L2(H.line1_ko, H.line1_en)}</h1>
+      <h1 class="reveal d-2 display rainbow h3-l2">${L2(H.line2_ko, H.line2_en)}</h1>
+      <p class="reveal d-3 tagline">${L2(H.tagline_ko, H.tagline_en)}</p>
+      <div class="reveal d-4 hero-actions"><a href="#/research" class="btn btn-pri btn-lg">${t("explore")}</a><a href="#/publication" class="btn btn-ghost btn-lg">${t("papers")}</a></div>
+    </div>
+    <div class="h3-focus" aria-hidden="true"></div>
+    ${n ? `<div class="h3-ui reveal d-5">
+      <div class="h3-caps">${CH.map((c, i) => `<div class="h3-cap${i ? "" : " on"}" data-h3-cap="${i}"><span class="k">${String(i + 1).padStart(2, "0")} <i>/ ${String(n).padStart(2, "0")}</i></span><h3>${esc(L2(c.title_ko, c.title_en))}</h3><p>${esc(L2(c.desc_ko, c.desc_en))}</p></div>`).join("")}</div>
+      <div class="h3-bar">${CH.map((c, i) => `<button type="button" class="h3-ch${i ? "" : " on"}" data-h3-ch="${i}" style="--c:${H3_COLORS[i]}" aria-pressed="${i ? "false" : "true"}"><span class="dot"></span><span class="tx">${esc(L2(c.tab_ko, c.tab_en))}</span><span class="pg"><i></i></span></button>`).join("")}<button type="button" class="h3-play" data-h3-play aria-label="${L2("일시정지", "Pause")}"><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg><svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button></div>
+    </div>` : ""}
+  </div>
+</section>`;
+  }
+  function mountHero3D() {
+    const sec = document.getElementById("hero3d-sec"); if (!sec) return;
+    window.NEEL_HERO3D_PENDING = { sec, lang: LANG === "en" ? "en" : "ko" };
+    if (window.NEEL_HERO3D) { window.NEEL_HERO3D.mount(sec, window.NEEL_HERO3D_PENDING); return; }
+    if (!document.getElementById("hero3d-js")) {
+      const s = document.createElement("script"); s.type = "module"; s.id = "hero3d-js"; s.src = `assets/js/hero3d.js?v=${H3_VER}`;
+      s.onerror = () => { const h = document.getElementById("hero3d-sec"); if (h) h.classList.add("h3-nogl"); };
+      document.head.appendChild(s);
+    }
+  }
+  function mountHome() { mountAlbum(); mountHero3D(); }
+  /* dark menu bar while the dark hero is under it */
+  function navTone() {
+    const h = document.getElementById("hero3d-sec");
+    const dark = !!h && h.getBoundingClientRect().bottom > 60;
+    if (document.body.classList.contains("nav-dark") === dark) return;
+    document.body.classList.toggle("nav-dark", dark);
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", dark ? "#060913" : "#fbfbfd");
+  }
+
   function pageHome() {
     const H = O.hero || {}, P = O.philosophy || {};
     const latest = PUBS[0];
     const newsCards = newsHighlights();
     return `
-<section class="home-hero">
-  ${blobs("ba", "bb", "bc")}<div class="blob be" style="width:380px;height:380px;top:200px;left:40%;"></div>
+${heroStage(H)}
+
+<section class="sec tight hero-after">
   <div class="container">
-    <a href="#/contact" class="reveal hero-chip"><span class="pulse-dot"></span><span>${L2(H.chip_ko, H.chip_en)}</span></a>
-    <h1 class="reveal d-1 display ink-grad">${L2(H.line1_ko, H.line1_en)}</h1>
-    <h1 class="reveal d-2 display rainbow">${L2(H.line2_ko, H.line2_en)}</h1>
-    <p class="reveal d-3 tagline">${L2(H.tagline_ko, H.tagline_en)}</p>
-    <div class="reveal d-4 hero-actions"><a href="#/research" class="btn btn-pri btn-lg">${t("explore")}</a><a href="#/publication" class="btn btn-ghost btn-lg">${t("papers")}</a></div>
     <div class="hero-stats">${statCards("")}</div>
-    <div class="reveal d-6 hero-frame">
-      <div class="lg lg-thick refract frame shine"><div class="img">${GROUP_PHOTO ? `<img src="${esc(GROUP_PHOTO)}" alt="NEEL Lab" fetchpriority="high">` : ""}</div></div>
+    <div class="reveal d-2 hero-frame">
+      <div class="lg lg-thick refract frame shine"><div class="img">${GROUP_PHOTO ? `<img src="${esc(GROUP_PHOTO)}" alt="NEEL Lab" loading="lazy">` : ""}</div></div>
       ${latest ? `<div class="lg spec float" style="top:-18px;left:-22px;--r:-3deg"><div class="lbl">${L2("최신 논문", "Latest paper")}</div><div class="val ink-grad" style="font-size:16px;line-height:1.3">${esc(jname(latest))}</div><div class="sub">${latest.year} · #${latest.num}</div></div>` : ""}
       <div class="lg spec float" style="bottom:-22px;right:-18px;--r:2deg;animation-delay:-2s"><div class="lbl">${t("cover_articles")}</div><div class="val green-grad">${stats.covers}</div><div class="sub">${L2("저널 표지", "journal covers")}</div></div>
       <div class="lg spec float" style="top:44%;right:-30px;--r:4deg;animation-delay:-4s;width:160px"><div class="lbl">${t("members")}</div><div class="val blue-grad">${stats.members}</div><div class="sub">${L2("현재 구성원", "current")}</div></div>
@@ -1621,7 +1663,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     project: pageProject, award: pageAward, course: pageCourse, program: pageProgram, news: pageNews,
     "news/research-news": pageResearchNews, neelstagram: pageGram, contact: pageContact,
   };
-  const MOUNT = { publication: mountPublication, patent: mountPatent, presentation: mountPresentation, award: mountAward, neelstagram: mountGram, home: mountAlbum, "": mountAlbum };
+  const MOUNT = { publication: mountPublication, patent: mountPatent, presentation: mountPresentation, award: mountAward, neelstagram: mountGram, home: mountHome, "": mountHome };
   const PRIMARY = ["professor", "research", "members", "publication", "news", "award", "neelstagram"];
 
   function parseHash() {
@@ -1637,12 +1679,14 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     const { slug } = parseHash();
     const fn = ROUTES[slug] || (D.pages && D.pages[slug] ? () => pageGeneric(slug) : null);
     const app = $("#app");
+    if (window.NEEL_HERO3D) window.NEEL_HERO3D.unmount();
     app.innerHTML = fn ? fn() : pageGeneric(slug);
     if (keepY == null) { app.classList.remove("page-enter"); void app.offsetWidth; app.classList.add("page-enter"); }
     currentSlug = slug;
     document.title = (slug ? `${t(slug) === slug ? pageTitle(slug) : t(slug)} · ` : "") + "NEEL Lab";
     if (MOUNT[slug]) MOUNT[slug]();
     afterRender();
+    navTone();
     if (profileSlug) openProfile(profileSlug); // language switch: redraw an open profile in the new language
     if (citeNum) openCite(citeNum, { keepScroll: true });
     else { const cm = location.hash.match(/[?&]cite=(\d+)/); if (cm) setTimeout(() => openCite(cm[1]), 150); } // shared link to a citation analysis
@@ -2256,7 +2300,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     applyLang();
     document.addEventListener("mousemove", (e) => { const el = e.target.closest && e.target.closest(".lg, .card, .rc, .stat-card"); if (!el) return; const r = el.getBoundingClientRect(); el.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100) + "%"); el.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100) + "%"); });
     let pTick = false;
-    window.addEventListener("scroll", () => { if (pTick) return; pTick = true; requestAnimationFrame(() => { const y = window.scrollY; $$(".page-hero .blob, .home-hero .blob").forEach((b, i) => { b.style.transform = `translate3d(0, ${y * (((i % 3) + 1) * 0.05)}px, 0)`; }); pTick = false; }); }, { passive: true });
+    window.addEventListener("scroll", () => { if (pTick) return; pTick = true; requestAnimationFrame(() => { const y = window.scrollY; $$(".page-hero .blob, .home-hero .blob").forEach((b, i) => { b.style.transform = `translate3d(0, ${y * (((i % 3) + 1) * 0.05)}px, 0)`; }); navTone(); pTick = false; }); }, { passive: true });
     bindLightbox(); bindChat(); bindProfile(); bindCite();
     buildNav(); buildFooter(); buildChat(); buildTabbar();
     window.addEventListener("hashchange", () => { closeProfile(); closeCite(); const { slug } = parseHash(); if (slug !== currentSlug) render(); else { scrollToHashAnchor(); setActiveNav(slug); const m = location.hash.match(/[?&]cite=(\d+)/); if (m) openCite(m[1]); } });

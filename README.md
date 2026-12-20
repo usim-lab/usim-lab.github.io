@@ -15,10 +15,12 @@ Apple 리퀴드 글래스 디자인으로 보여줍니다. 서버·빌드 도구
 NEEL-Website/
 ├─ index.html · manifest.webmanifest   ← 홈페이지 (휴대폰 "홈 화면에 추가" 시 앱처럼 실행)
 ├─ assets/css/neel.css · assets/js/app.js   ← 디자인 · 화면 구성(라우터 · 페이지 · 검색/AI · 편집기)
+├─ assets/js/hero3d.js                  ← 첫 화면 3D 무대(AI 설계 → 원자 합성 → 반도체 → 촉매 → 에너지 저장), 홈에서만 불러옴
+├─ assets/js/vendor/                    ← three.js r170(MIT) · RoomEnvironment — 3D 엔진, 손대지 않음
 ├─ assets/img/ · assets/icons/          ← 구글 사이트 사진(자동 최적화) · 앱 아이콘
 ├─ data/content.js(.json)               ← 구글 사이트에서 읽어온 데이터 (자동 생성 · 손으로 고치지 마세요)
 ├─ data/i18n.json → data/i18n.js        ← KO⇄EN 번역 사전 (sync/i18n.py 가 관리)
-├─ data/overrides.js                    ← 디자인 문구 · 연락처 · 교수 소개(KO) · AI 서버 주소 ← 직접 편집 가능
+├─ data/overrides.js                    ← 디자인 문구(슬로건 · 3D 장별 설명 hero3d) · 연락처 · 교수 소개(KO) · AI 서버 주소 ← 직접 편집 가능
 ├─ sync/sync_site.py · sync/i18n.py     ← 구글 사이트 동기화 · 번역 사전
 ├─ sync.command / sync.bat              ← (맥 / 윈도우) 더블클릭 동기화
 ├─ deploy/ai-worker/                    ← AI 어시스턴트 서버 (Cloudflare Worker)

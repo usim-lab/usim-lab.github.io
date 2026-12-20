@@ -13,12 +13,31 @@ window.NEEL_OVERRIDES = {
   "hero": {
     "chip_ko": "연구원 · 석박사 대학원생 모집 중",
     "chip_en": "Now recruiting · Researchers / M.S. / Ph.D.",
-    "line1_ko": "나노가",
-    "line1_en": "Nano meets",
-    "line2_ko": "수소를 만나다.",
-    "line2_en": "Hydrogen.",
-    "tagline_ko": "청정 그린 수소와 고부가가치 화학물질 생산을 위한<br>나노소재 · 전기촉매 · 시스템 연구실",
-    "tagline_en": "Nanomaterials · electrocatalysts · systems<br>for green hydrogen and value-added chemistry."
+    "line1_ko": "AI에서 원자로,",
+    "line1_en": "From AI to atoms,",
+    "line2_ko": "원자에서 미래로.",
+    "line2_en": "from atoms to the future.",
+    "tagline_ko": "AI로 소재를 설계하고 원자 단위로 구현해,<br>반도체 · 촉매 · 수소 · 배터리의 미래를 만드는 연구실",
+    "tagline_en": "We design materials with AI, build them atom by atom,<br>and bring them to chips, catalysts, hydrogen and batteries."
+  },
+  "hero3d": {
+    "chapters": [
+      { "tab_ko": "AI 설계", "tab_en": "AI design", "title_ko": "AI가 먼저 설계합니다", "title_en": "Designed first by AI",
+        "desc_ko": "머신러닝과 DFT가 후보 구조를 먼저 계산하고, 실험 데이터로 다시 배우며 다음 소재를 제안합니다.",
+        "desc_en": "Machine learning and DFT screen candidate structures first, learn again from experimental data, and propose the next material." },
+      { "tab_ko": "원자 합성", "tab_en": "Atoms", "title_ko": "원자 단위로 구현합니다", "title_en": "Built atom by atom",
+        "desc_ko": "설계한 구조를 원자 하나하나까지 — 나노클러스터 · 단일원자 촉매 · 2D 소재로 만듭니다.",
+        "desc_en": "We realise the designed structures down to single atoms — nanoclusters, single-atom catalysts and 2D materials." },
+      { "tab_ko": "반도체", "tab_en": "Chips", "title_ko": "반도체 위에서 일합니다", "title_en": "At work on semiconductors",
+        "desc_ko": "실리콘 광전극과 양자점, 나노갭 센서까지 — 소재가 소자 위에서 빛과 전자를 다룹니다.",
+        "desc_en": "From silicon photoelectrodes to quantum dots and nanogap sensors — materials that handle light and electrons on devices." },
+      { "tab_ko": "촉매", "tab_en": "Catalysis", "title_ko": "분자를 바꾸는 촉매", "title_en": "Catalysts that transform molecules",
+        "desc_ko": "물 · CO₂ · 질소를 그린 수소 · 고부가 화학물질 · 암모니아로 바꾸는 전기촉매를 만듭니다.",
+        "desc_en": "Electrocatalysts that turn water, CO₂ and nitrogen into green hydrogen, value-added chemicals and ammonia." },
+      { "tab_ko": "에너지 저장", "tab_en": "Storage", "title_ko": "에너지를 담는 전극", "title_en": "Electrodes that store energy",
+        "desc_ko": "이온이 드나드는 전극을 설계해 더 안전하고 오래가는 차세대 수계 전지를 만듭니다.",
+        "desc_en": "Electrodes designed for shuttling ions — safer, longer-lasting next-generation aqueous batteries." }
+    ]
   },
   "philosophy": {
     "kicker": "Our Philosophy",

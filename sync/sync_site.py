@@ -1061,13 +1061,13 @@ COVER_LINK_KEYS = (
 COVER_FROM_PAPER_KEYS = (
     "smll.202600060",   # #156 Small Vol.22 No.63 (2026.11) 표지 — 2026-12-17 교수 요청
 )
-# 표지(Frontispiece 등)가 따로 DOI를 받은 논문: 저장소에 넣은 고해상도 표지 사진(assets/covers/)을
+# 표지가 따로 DOI를 받은 논문: 저장소에 넣은 고해상도 표지 사진(assets/covers/)을
 # 논문 목록 첫 사진으로 붙이고(기존 그림 초록은 두 번째로), 표지 DOI 링크를 표시함.
 # 표지 갤러리에 같은 사진(저해상도)이 있으면 사진 대조로 찾아 이 파일로 바꿈, 없으면 맨 앞에 넣음.
 COVER_IMAGES = {
-    # #073 — Adv. Mater. Technol. Vol.8 No.20 (2023.10) Frontispiece, 원본 Wiley 1666x2186 → 1219x1600 (2026-12-19 교수 요청)
+    # #073 — Adv. Mater. Technol. Vol.8 No.20 (2023.10) 표지(Wiley 명칭 Frontispiece, 교수 요청으로 화면엔 Cover 표기), 원본 Wiley 1666x2186 → 1219x1600 (2026-12-19 교수 요청)
     "admt.202200882": {"file": "assets/covers/admt.202370110.jpg", "doi": "https://doi.org/10.1002/admt.202370110",
-                       "label": "Frontispiece", "issue": "Adv. Mater. Technol. 20/2023"},
+                       "label": "Cover", "issue": "Adv. Mater. Technol. 20/2023"},
 }
 # 16x16 dHash 해밍거리(256비트). 2026-11-12 측정: 같은 표지 0–39, 다른 사진 70 이상.
 COVER_DHASH_MAX = 50
