@@ -17,8 +17,8 @@ window.NEEL_OVERRIDES = {
     "line1_en": "From AI to atoms,",
     "line2_ko": "원자에서 미래로.",
     "line2_en": "from atoms to the future.",
-    "tagline_ko": "AI로 소재를 설계하고 원자 단위로 구현해,<br>반도체 · 촉매 · 수소 · 배터리의 미래를 만드는 연구실",
-    "tagline_en": "We design materials with AI, build them atom by atom,<br>and bring them to chips, catalysts, hydrogen and batteries."
+    "tagline_ko": "AI로 소재를 설계하고 원자 단위로 구현해, <br>반도체 · 촉매 · 수소 · 배터리의 미래를 만드는 연구실",
+    "tagline_en": "We design materials with AI, build them atom by atom, <br>and bring them to chips, catalysts, hydrogen and batteries."
   },
   "hero3d": {
     "chapters": [
