@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T04:00Z",
+ "updated": "2026-12-20T11:46Z",
  "sources": {
   "sheet": "ok",
-  "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
+  "calendar": "calendar: 1 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
   "inbox": "ok: 0 ticked rows",
   "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
   "saint": "ok"
@@ -4757,6 +4757,16 @@
    {
     "key": "c3a198e7f1c80c67",
     "skip": true
+   },
+   {
+    "src": "calendar",
+    "date": "2026.12.08",
+    "year": 2026,
+    "month": 12,
+    "key": "eb55afc8aa162e7f",
+    "text": "Uk Sim, 고려대 신소재공학과 세미나 from 김동회초청, 2026.12.08",
+    "text_ko": "고려대 신소재공학과 세미나 from 김동회초청",
+    "type": "Invited Seminar"
    },
    {
     "src": "conflist",

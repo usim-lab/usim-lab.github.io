@@ -21,10 +21,10 @@
   ],
   "generator": "sync_site.py",
   "feed": {
-   "updated": "2026-12-20T04:00Z",
+   "updated": "2026-12-20T11:46Z",
    "sources": {
     "sheet": "ok",
-    "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
+    "calendar": "calendar: 1 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
     "inbox": "ok: 0 ticked rows",
     "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
     "saint": "ok"
@@ -50773,7 +50773,7 @@
     "year": 2027,
     "items": [
      {
-      "num": 448,
+      "num": 449,
       "type": "Invited Seminar",
       "html": "Uk Sim, Technical Seminar, SK hynix, 2027.02.10",
       "text": "Uk Sim, Technical Seminar, SK hynix, 2027.02.10",
@@ -50790,7 +50790,7 @@
     "year": 2026,
     "items": [
      {
-      "num": 447,
+      "num": 448,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, Invited Talk, MCARE 2026, Bangkok, Thailand, 2026.12.14-18",
       "text": "Uk Sim, Invited Talk, MCARE 2026, Bangkok, Thailand, 2026.12.14-18",
@@ -50800,6 +50800,18 @@
       "fmt": "",
       "date": "2026.12.14-18",
       "text_ko": "MCARE 2026 초청강연"
+     },
+     {
+      "num": 447,
+      "type": "Invited Seminar",
+      "html": "Uk Sim, 고려대 신소재공학과 세미나 from 김동회초청, 2026.12.08",
+      "text": "Uk Sim, 고려대 신소재공학과 세미나 from 김동회초청, 2026.12.08",
+      "invited": true,
+      "year": 2026,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2026.12.08",
+      "text_ko": "고려대 신소재공학과 세미나 from 김동회초청"
      },
      {
       "num": 446,
@@ -54645,7 +54657,7 @@
     ]
    }
   ],
-  "count": 448,
+  "count": 449,
   "roles": [
    {
     "date": "2026.11.18-20",
@@ -56724,6 +56736,13 @@
      "kind": "talk",
      "text": "Prof. Uk Sim — Invited Talk, MCARE 2026, Bangkok, Thailand",
      "text_ko": "심욱 교수 — MCARE 2026 초청강연",
+     "page": "presentation"
+    },
+    {
+     "date": "2026.12.08",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 고려대 신소재공학과 세미나 from 김동회초청",
+     "text_ko": "심욱 교수 — 고려대 신소재공학과 세미나 from 김동회초청",
      "page": "presentation"
     },
     {
@@ -60087,7 +60106,7 @@
   "publications_listed": 166,
   "patents_registered": 17,
   "patents_applications": 30,
-  "presentations": 448,
+  "presentations": 449,
   "awards": 75,
   "covers": 25,
   "projects": 27,
