@@ -75,6 +75,20 @@ NEEL-Website/
 - 자동(`sync/metrics.py`, 동기화 때마다 · 원격 조회는 3일에 한 번): 새 논문의 저널(ISSN)을 찾아 `data/jcr.js` 에 빈 칸 추가,
   교수님 **ORCID 공개 논문 심사 기록**(교수 페이지), **rankless.org 분야별 순위**(논문·교수 페이지, OpenAlex 기반 "그 분야에서 받은 인용 수로 전 세계 연구자 중 상위 몇 %").
 
+## 5-2. 연말 Recap · Research Highlights
+해마다 저절로 만들어지고 저절로 내려갑니다 (`sync/yearend.py` → `data/yearend.js`).
+
+| 날짜 | 화면 |
+|---|---|
+| 12/01 | 초안 집계 시작 (아직 안 보임, `#/recap-2027` 로 미리보기) |
+| 12/15 | 홈 팝업 · 홈 배너 · 뉴스 맨 위에 공개 |
+| 1/31 | 팝업과 홈 배너가 내려가고 숫자 확정 |
+| 2/28 | 뉴스 목록의 일반 기사로 남음 |
+
+- 교수님 문서가 있으면: `python3 sync/yearend.py --docx 문서.docx` → `sync/yearend/<연도>.json` 확인 후 커밋·push. 문서 내용이 자동 문장보다 우선합니다.
+- 미리 끄기: `data/overrides.js` 의 `"recap": { "popup": false, "banner": false }`
+- 표지는 2030년까지 만들어 두었습니다(`assets/year/cover-<연도>.jpg`). 그 뒤는 Blender 가 있는 Mac 에서 `sync/yearend/studio/render_covers.sh 2031`. 표지가 없으면 입자로 그린 연도가 대신 나옵니다.
+
 ## 6. 문제 해결
 - 사진이 안 보임 → `python3 sync/sync_site.py --full`
 - `ModuleNotFoundError: bs4` → `python3 -m pip install --user beautifulsoup4 lxml pillow`

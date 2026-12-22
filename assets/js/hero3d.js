@@ -675,7 +675,7 @@ function createController() {
   } catch (e) { renderer = null; W3 = null; }
 
   const camera = new THREE.PerspectiveCamera(30, 1, 0.5, 140);
-  const S = { ch: 0, ct: 0, playing: true, time: 0, yaw: 0, pitch: 0, drag: null, idle: 9, intro: true, W: 1, H: 1, f: { x: 0.5, y: 0.5, w: 1, h: 1 }, dpr: 1, fa: 0.016, fn: 0, labels: [], dirty: true };
+  const S = { ch: 0, ct: 0, playing: true, time: 0, yaw: 0, pitch: 0, drag: null, idle: 9, intro: true, W: 1, H: 1, f: { x: 0.5, y: 0.5, w: 1, h: 1 }, dpr: 1, fa: 0.016, fn: 0, labels: [], dirty: true, gate: false, orbit: 0, nud: 0, nudT: 0, glide: 1, f0: null, fT: null };
   const reducedMQ = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
   const OV = { t: new V3(0, 1.2, 0.6), dir: new V3(0, 0.5, 0.87).normalize(), r: 11.2, ov: 1 };
   const cam = { t: OV.t.clone(), dir: OV.dir.clone(), r: OV.r, ov: 1, q: [], seg: null, segT: 0, from: null, bump: 0 };
@@ -708,7 +708,7 @@ function createController() {
     const f = S.f, tanh = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
     const dist = (cam.r * S.H) / (tanh * Math.max(80, Math.min(f.w, f.h)));
     _sph.setFromVector3(cam.dir);
-    _sph.theta += S.yaw + (S.reduced ? 0 : Math.sin(time * 0.21) * 0.06);
+    _sph.theta += S.yaw + S.orbit + S.nud + (S.reduced ? 0 : Math.sin(time * 0.21) * 0.06);
     _sph.phi = clamp(_sph.phi - S.pitch + (S.reduced ? 0 : Math.sin(time * 0.17) * 0.02), 0.22, 1.42);
     _v.setFromSpherical(_sph);
     camera.position.copy(cam.t).addScaledVector(_v, dist); camera.lookAt(cam.t); camera.updateMatrixWorld();
@@ -771,21 +771,27 @@ function createController() {
     const sr = sec.getBoundingClientRect();
     S.W = Math.max(1, Math.round(sr.width)); S.H = Math.max(1, Math.round(sr.height));
     const fr = S.focus ? S.focus.getBoundingClientRect() : null;
-    S.f = fr && fr.width > 10 && fr.height > 10 ? { x: fr.left - sr.left + fr.width / 2, y: fr.top - sr.top + fr.height / 2, w: fr.width, h: fr.height } : { x: S.W / 2, y: S.H / 2, w: S.W, h: S.H };
+    S.fT = fr && fr.width > 10 && fr.height > 10 ? { x: fr.left - sr.left + fr.width / 2, y: fr.top - sr.top + fr.height / 2, w: fr.width, h: fr.height } : { x: S.W / 2, y: S.H / 2, w: S.W, h: S.H };
+    if (S.glide >= 1) S.f = S.fT;
     if (!renderer) return;
     renderer.setPixelRatio(S.dpr); renderer.setSize(S.W, S.H, false);
-    camera.aspect = S.W / S.H;
-    camera.setViewOffset(S.W, S.H, S.W / 2 - S.f.x, S.H / 2 - S.f.y, S.W, S.H);
+    camera.aspect = S.W / S.H; setView();
     const scale = (S.H * S.dpr) / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
     W3.K.mats.forEach((m) => { m.uniforms.uScale.value = scale; });
     S.dirty = true;
+  }
+
+  /* the scene sits in the middle of the focus box; after the language gate it glides to the hero's box */
+  function setView() {
+    if (S.glide < 1 && S.f0) { const e = easeIO(S.glide), a = S.f0, b = S.fT; S.f = { x: lerp(a.x, b.x, e), y: lerp(a.y, b.y, e), w: lerp(a.w, b.w, e), h: lerp(a.h, b.h, e) }; }
+    camera.setViewOffset(S.W, S.H, S.W / 2 - S.f.x, S.H / 2 - S.f.y, S.W, S.H);
   }
 
   /* ---------- loop ---------- */
   function frame(now) {
     S.raf = requestAnimationFrame(frame);
     const dt = clamp((now - (S.last || now)) / 1000, 0, 0.05); S.last = now;
-    if (S.playing && !S.drag) {
+    if (S.playing && !S.drag && !S.gate) {
       S.ct += dt;
       if (S.ct >= DUR[S.ch]) go((S.ch + 1) % 5, { via: S.ch === 4 });
       const bar = S.bars[S.ch]; if (bar) bar.style.transform = `scaleX(${clamp(S.ct / DUR[S.ch], 0, 1).toFixed(4)})`;
@@ -795,6 +801,10 @@ function createController() {
     S.time += sdt;
     if (!S.reduced || S.dirty) W3.update(S.time, sdt);
     stepCam(S.reduced ? 99 : dt);
+    if (S.gate) { if (!S.reduced) { S.gt += dt; S.orbit = Math.sin(S.gt * 0.16) * 0.55; } }
+    else if (S.orbit) { S.orbit *= Math.exp(-dt * 1.7); if (Math.abs(S.orbit) < 1e-4) S.orbit = 0; }
+    S.nud += ((S.gate ? S.nudT : 0) - S.nud) * Math.min(1, dt * 2.6);
+    if (S.glide < 1) { S.glide = Math.min(1, S.glide + dt / 2.2); setView(); }
     if (!S.drag) { S.idle += dt; if (S.idle > 1.4) { const k = Math.min(1, dt * 1.6); S.yaw -= S.yaw * k; S.pitch -= S.pitch * k; } }
     if (S.reduced && !S.dirty && !S.drag) return;
     applyCam(S.time);
@@ -833,20 +843,22 @@ function createController() {
     },
     up(e) {
       const d = S.drag; S.drag = null; S.idle = 0; if (!d) return;
-      if (!d.moved && e.type === "pointerup") { const i = pick(e.clientX, e.clientY, false); if (i >= 0 && i !== S.ch) go(i, { user: true }); }
+      if (!d.moved && !S.gate && e.type === "pointerup") { const i = pick(e.clientX, e.clientY, false); if (i >= 0 && i !== S.ch) go(i, { user: true }); }
     },
     vis() { document.hidden ? stop() : start(); },
   };
 
   /* ---------- public ---------- */
   function attach(sec, opts) {
+    const fromGate = S.gate && !(opts && opts.gate) && S.live;
     detach();
+    S.gate = !!(opts && opts.gate); if (S.gate) { S.gt = 0; S.nudT = 0; }
     S.sec = sec; S.lang = opts && opts.lang === "en" ? "en" : "ko";
     S.reduced = !!reducedMQ.matches;
     S.stage = sec.querySelector(".h3-stage"); S.focus = sec.querySelector(".h3-focus"); S.lbBox = sec.querySelector(".h3-labels");
     S.btns = [...sec.querySelectorAll("[data-h3-ch]")]; S.caps = [...sec.querySelectorAll("[data-h3-cap]")];
     S.bars = S.btns.map((b) => b.querySelector(".pg i")); S.playBtn = sec.querySelector("[data-h3-play]");
-    S.live = false; S.vis = true;
+    S.live = false; S.vis = true; S.glide = 1;
     if (S.firstAttach === undefined) { S.firstAttach = true; S.playing = !S.reduced; }
     if (!renderer) sec.classList.add("h3-nogl");
     else {
@@ -862,10 +874,12 @@ function createController() {
     document.addEventListener("visibilitychange", ev.vis);
     S.ro = new ResizeObserver(() => resize()); S.ro.observe(sec);
     S.io = new IntersectionObserver(([e]) => { S.vis = e.isIntersecting; S.vis ? start() : stop(); }, { threshold: 0 }); S.io.observe(sec);
+    if (fromGate && !S.reduced && renderer) { S.f0 = S.f; S.glide = 0; sec.classList.add("h3-cont", "h3-live"); S.live = true; } // same picture, no fade
     buildLabels(); resize();
-    if (S.firstAttach) {
+    if (S.gate) { if (W3) { snap(OV); if (S.reduced) S.orbit = 0.3; } }
+    else if (S.firstAttach) {
       S.firstAttach = false; S.ch = 0; S.ct = 0;
-      if (W3) { if (S.reduced) snap(stPose(0)); else { snap(OV); fly([{ pose: OV, dur: 0, hold: 0.9 }, { pose: stPose(0), dur: 2.4 }]); } }
+      if (W3) { if (S.reduced) { S.orbit = 0; snap(stPose(0)); } else { snap(OV); fly([{ pose: OV, dur: 0, hold: fromGate ? 0.25 : 0.9 }, { pose: stPose(0), dur: 2.4 }]); } }
     }
     ui(); start();
   }
@@ -882,7 +896,7 @@ function createController() {
     S.labels.forEach((L) => L.el.remove()); S.labels = [];
     S.sec = null; S.drag = null;
   }
-  return { attach, detach, get chapter() { return S.ch; }, go: (i) => go(i, { user: true }), gl: !!renderer };
+  return { attach, detach, get chapter() { return S.ch; }, go: (i) => go(i, { user: true }), nudge: (x) => { S.nudT = x; }, gl: !!renderer };
 }
 
 let CTRL = null;
@@ -891,6 +905,7 @@ const API = {
   unmount() { if (CTRL) CTRL.detach(); },
   get state() { return CTRL ? { chapter: CTRL.chapter, gl: CTRL.gl } : null; },
   go(i) { if (CTRL) CTRL.go(i); },
+  nudge(x) { if (CTRL) CTRL.nudge(x); },   // language gate: lean toward the hovered button
 };
 window.NEEL_HERO3D = API;
 const pending = window.NEEL_HERO3D_PENDING;

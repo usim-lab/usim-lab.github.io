@@ -37,7 +37,7 @@
   const T = {
     ko: {
       home: "홈", professor: "교수", research: "연구", members: "구성원", publication: "논문", "publication/cover": "표지논문", patent: "특허",
-      presentation: "학회발표", project: "연구과제", award: "수상", course: "강의", program: "프로그램", news: "뉴스", "news/research-news": "연구뉴스",
+      presentation: "학회발표", project: "연구과제", award: "수상", course: "강의", program: "프로그램", news: "뉴스", "news/research-news": "연구뉴스", recap: "Recap",
       neelstagram: "#NEELstagram", contact: "문의 · 지원", "publicationin-prep": "준비 중인 논문", more: "더보기", join: "지원하기",
       explore: "연구 살펴보기 →", papers: "논문 보기 →", stat_pubs: "논문", stat_pat: "특허", stat_pres: "학회 발표", stat_award: "수상",
       stat_pubs_hint: "peer-reviewed · 최신 번호 기준", stat_pat_hint: "등록 + 출원", stat_pres_hint: "국내외 학회 · 초청강연", stat_award_hint: "수상 · 장학",
@@ -66,7 +66,7 @@
     },
     en: {
       home: "Home", professor: "Professor", research: "Research", members: "Members", publication: "Publications", "publication/cover": "Covers", patent: "Patents",
-      presentation: "Presentations", project: "Projects", award: "Awards", course: "Courses", program: "Programs", news: "News", "news/research-news": "Research News",
+      presentation: "Presentations", project: "Projects", award: "Awards", course: "Courses", program: "Programs", news: "News", "news/research-news": "Research News", recap: "Recap",
       neelstagram: "#NEELstagram", contact: "Contact · Join", "publicationin-prep": "In-prep papers", more: "More", join: "Join Us",
       explore: "Explore Research →", papers: "View Papers →", stat_pubs: "Publications", stat_pat: "Patents", stat_pres: "Presentations", stat_award: "Awards",
       stat_pubs_hint: "peer-reviewed · latest number", stat_pat_hint: "registered + applications", stat_pres_hint: "conferences · invited talks", stat_award_hint: "awards · scholarships",
@@ -318,7 +318,7 @@
      ================================================================ */
   /* ---------- home hero: 3D research-loop stage (assets/js/hero3d.js draws the scene) ---------- */
   const H3_COLORS = ["#64d2ff", "#bf5af2", "#0a84ff", "#30d158", "#ff2d55"];
-  const H3_VER = "20261220a";
+  const H3_VER = "20261222d";
   function heroStage(H) {
     const CH = ((O.hero3d || {}).chapters || []).slice(0, 5);
     const n = CH.length;
@@ -333,6 +333,7 @@
       <h1 class="reveal d-2 display rainbow h3-l2">${L2(H.line2_ko, H.line2_en)}</h1>
       <p class="reveal d-3 tagline">${L2(H.tagline_ko, H.tagline_en)}</p>
       <div class="reveal d-4 hero-actions"><a href="#/research" class="btn btn-pri btn-lg">${t("explore")}</a><a href="#/publication" class="btn btn-ghost btn-lg">${t("papers")}</a></div>
+      ${yearChip()}
     </div>
     <div class="h3-focus" aria-hidden="true"></div>
     ${n ? `<div class="h3-ui reveal d-5">
@@ -343,23 +344,26 @@
 </section>`;
   }
   function mountHero3D() {
-    const sec = document.getElementById("hero3d-sec"); if (!sec) return;
-    window.NEEL_HERO3D_PENDING = { sec, lang: LANG === "en" ? "en" : "ko" };
+    const sec = document.getElementById("hero3d-sec"); if (!sec || !LANG) return; // no language yet: the stage belongs to the gate
+    mount3D(sec, { lang: LANG === "en" ? "en" : "ko" });
+  }
+  function mount3D(sec, opts) {
+    window.NEEL_HERO3D_PENDING = Object.assign({ sec }, opts);
     if (window.NEEL_HERO3D) { window.NEEL_HERO3D.mount(sec, window.NEEL_HERO3D_PENDING); return; }
     if (!document.getElementById("hero3d-js")) {
       const s = document.createElement("script"); s.type = "module"; s.id = "hero3d-js"; s.src = `assets/js/hero3d.js?v=${H3_VER}`;
-      s.onerror = () => { const h = document.getElementById("hero3d-sec"); if (h) h.classList.add("h3-nogl"); };
+      s.onerror = () => { $$("#hero3d-sec, #gate-scene").forEach((h) => h.classList.add("h3-nogl")); };
       document.head.appendChild(s);
     }
   }
-  function mountHome() { mountAlbum(); mountHero3D(); }
+  function mountHome() { mountAlbum(); mountHero3D(); mountYear(); }
   /* dark menu bar while the dark hero is under it */
   function navTone() {
-    const h = document.getElementById("hero3d-sec");
+    const h = document.getElementById("hero3d-sec") || document.getElementById("yh-hero");
     const dark = !!h && h.getBoundingClientRect().bottom > 60;
     if (document.body.classList.contains("nav-dark") === dark) return;
     document.body.classList.toggle("nav-dark", dark);
-    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", dark ? "#060913" : "#fbfbfd");
+    const m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", dark || !LANG ? "#060913" : "#fbfbfd");
   }
 
   function pageHome() {
@@ -395,6 +399,7 @@ ${newsCards.length ? `<section class="sec tight">
   <div class="blob bd" style="width:480px;height:480px;top:10%;right:-8%;"></div>
   <div class="container">
     ${secHead(t("latest_news"), t("whats_new"), "", { link: "#/news" })}
+    ${yearBanner(YR_LIVE)}
     <div class="album-wrap reveal"><div class="album-container" id="album"></div>
       <div class="album-nav"><button class="album-nav-btn" id="album-prev">‹</button><div class="album-dots" id="album-dots"></div><button class="album-nav-btn" id="album-next">›</button></div></div>
   </div></section>` : ""}
@@ -459,9 +464,10 @@ ${contactCTA()}`;
 
   function newsHighlights() {
     const cards = [];
+    (NEWS.articles || []).filter((x) => x.href && x.images[0] && !pinned(x)).forEach((x) => cards.push({ tag: L2("뉴스", "NEWS"), title: x.title, img: x.images[0], date: x.date, href: x.href }));
     ((NEWS.updates && NEWS.updates.items) || []).filter((u) => u.kind === "cover" && u.num).forEach((u) => { const p = PUBS.find((x) => x.num === u.num); const img = p && p.images && p.images[0]; if (img) cards.push({ tag: L2("표지", "COVER") + (jcrOf(p) ? ` · IF ${jcrOf(p).jif}` : ""), title: `${jname(p)} — ${txt(p.title || "").replace(/^"|"$/g, "")}`, img, date: u.date, href: "#/publication#pub-" + u.num }); });
     (NEWS.latest || []).forEach((cap, i) => { const img = NEWS.latest_images[i * 2] || NEWS.latest_images[i]; if (img) cards.push({ tag: L2("하이라이트", "HIGHLIGHT"), title: txt(cap), img, date: yearOf(cap), href: "#/news" }); });
-    (NEWS.articles || []).forEach((a, i) => { if (a.images[0]) cards.push({ tag: L2("뉴스", "NEWS"), title: a.title, img: a.images[0], date: "", href: "#/news#news-" + i }); });
+    (NEWS.articles || []).forEach((a, i) => { if (a.images[0] && !a.href) cards.push({ tag: L2("뉴스", "NEWS"), title: a.title, img: a.images[0], date: "", href: "#/news#news-" + i }); });
     RNEWS.slice(0, 4).forEach((a, i) => { if (a.images[0]) cards.push({ tag: L2("연구 성과", "RESEARCH"), title: a.title, img: a.images[0], date: "", href: "#/news/research-news#rn-" + i }); });
     return cards.slice(0, 8);
   }
@@ -1521,9 +1527,10 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     const caps = latestImgs.map((_, i) => txt(NEWS.latest[Math.floor(i / Math.max(1, latestImgs.length / Math.max(1, NEWS.latest.length)))] || ""));
     return hero({ kicker: t("news"), title: `${t("news")}.`, lead: esc(NEWS.latest_title || ""), photo: latestImgs[0], b1: "ba", b2: "bb" }) + `
 <section class="sec tight"><div class="container">
+  ${yearBanner(YR_PIN)}
   ${newsUpdates()}
   ${latestImgs.length ? `<div class="reveal">${gallery(latestImgs, "news-latest", { caps })}<div class="grid grid-2" style="margin-top:14px">${(NEWS.latest || []).map((c) => `<div class="lg card flat rich small" style="padding:16px 18px">${c}</div>`).join("")}</div></div><div class="divider"></div>` : ""}
-  ${NEWS.articles && NEWS.articles.length ? `<p class="reveal kicker" style="margin:0 0 16px">${t("articles")}</p><div class="grid grid-3" style="margin-bottom:56px">${NEWS.articles.map((a, i) => `<div class="lg card news-card reveal d-${(i % 3) + 1}" id="news-${i}" data-toggle="news-body-${i}"${aiAttr("news:" + i, a.title)}>${tile(a.images[0], { i, glyph: "N", lb: "news-" + i })}<div class="body"><div class="ttl">${esc(a.title)}</div><div class="exc rich" id="news-exc-${i}">${a.body.join(" ")}</div><div class="hidden rich small" id="news-body-${i}" style="color:var(--ink-2);line-height:1.7">${a.body.map((b) => `<p>${b}</p>`).join("")}${a.images.length > 1 ? gallery(a.images.slice(1), "news-" + i + "-more", { cls: "cols-3" }) : ""}</div>${a.source ? `<a href="${esc(a.source)}" target="_blank" rel="noopener" class="link-arrow small">${t("read_source")}</a>` : ""}</div></div>`).join("")}</div>` : ""}
+  ${NEWS.articles && NEWS.articles.length ? `<p class="reveal kicker" style="margin:0 0 16px">${t("articles")}</p><div class="grid grid-3" style="margin-bottom:56px">${NEWS.articles.map((a, i) => pinned(a) ? "" : a.href ? `<a href="${a.href}" class="lg card news-card reveal d-${(i % 3) + 1}"${aiAttr("news:" + i, a.title)}>${tile(a.images[0], { i, glyph: "N" })}<div class="body"><div class="ttl">${esc(a.title)}</div><div class="exc rich">${esc(a.body.join(" "))}</div></div></a>` : `<div class="lg card news-card reveal d-${(i % 3) + 1}" id="news-${i}" data-toggle="news-body-${i}"${aiAttr("news:" + i, a.title)}>${tile(a.images[0], { i, glyph: "N", lb: "news-" + i })}<div class="body"><div class="ttl">${esc(a.title)}</div><div class="exc rich" id="news-exc-${i}">${a.body.join(" ")}</div><div class="hidden rich small" id="news-body-${i}" style="color:var(--ink-2);line-height:1.7">${a.body.map((b) => `<p>${b}</p>`).join("")}${a.images.length > 1 ? gallery(a.images.slice(1), "news-" + i + "-more", { cls: "cols-3" }) : ""}</div>${a.source ? `<a href="${esc(a.source)}" target="_blank" rel="noopener" class="link-arrow small">${t("read_source")}</a>` : ""}</div></div>`).join("")}</div>` : ""}
   <div class="sec-head row" style="margin-bottom:16px"><div><p class="reveal kicker">${t("press")}</p><h2 class="reveal d-1 display" style="font-size:clamp(26px,3.6vw,40px)">${t("press")} · ${NEWS.press.length}</h2></div><a href="#/news/research-news" class="btn btn-ghost">${t("research_news")} →</a></div>
   <div class="lg reveal" style="padding:6px 22px">${(NEWS.press || []).map((p) => `<div class="press-row"><span class="dt">${esc(p.date)}</span><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></div>`).join("")}</div>
 </div></section>`;
@@ -1532,11 +1539,12 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
   function newsUpdates() {
     const U = NEWS.updates;
     if (!U || !U.items || !U.items.length) return "";
-    const year = (U.since || "2026").slice(0, 4);
+    // the current year from April on; before that the year just finished
+    const byY = U.years || {}, now = +TODAY.slice(0, 4), year = String(+TODAY.slice(5, 7) >= 4 && byY[now] ? now : Math.max(+(U.since || "2026").slice(0, 4), byY[now - 1] ? now - 1 : 0)), yy = byY[year] || {};
     const pres = PRES.filter((y) => String(y.year) === year).reduce((n, y) => n + y.items.length, 0);
     const talks = U.items.filter((u) => u.kind === "talk" && String(u.date).startsWith(year)).length;
     const aw = AWARDS.filter((a) => String(a.year).startsWith(year)).length;
-    const tiles = [[U.papers_2026, L2("논문", "Papers"), "#/publication"], [U.covers_2026, L2("표지 논문", "Covers"), "#/publication/cover"], [pres, L2("학회 발표", "Presentations"), "#/presentation"], [talks, L2("교수 초청강연", "Invited talks"), "#/presentation"], [aw, L2("수상", "Awards"), "#/award"]].filter((x) => x[0]);
+    const tiles = [[yy.papers, L2("논문", "Papers"), "#/publication"], [yy.covers, L2("표지 논문", "Covers"), "#/publication/cover"], [pres, L2("학회 발표", "Presentations"), "#/presentation"], [talks, L2("교수 초청강연", "Invited talks"), "#/presentation"], [aw, L2("수상", "Awards"), "#/award"]].filter((x) => x[0]);
     const row = (u) => {
       const k = UP_KIND[u.kind] || ["", u.kind, "gray", ""];
       const text = LANG === "ko" && u.text_ko ? u.text_ko : u.text;
@@ -1549,6 +1557,133 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
   <div class="lg reveal up-list" style="padding:6px 22px">${U.items.map(row).join("")}</div>
   <p class="count-note">${L2("공용 시트 · NEEL 캘린더 · SAINT 소식을 매일 반영합니다", "Updated daily from the lab sheet, the NEEL calendar and SAINT news")}</p>
   <div class="divider"></div>`;
+  }
+  /* ---------- year in review (data/yearend.js, built by sync/yearend.py) ----------
+     from … until: popup + home banner · … pin: top of News · afterwards an ordinary news article */
+  const YEARS = Object.values((window.NEEL_YEARS || {}).years || {}).sort((a, b) => b.year - a.year);
+  const TODAY = new Date(Date.now() + 324e5).toISOString().slice(0, 10); // Korean date
+  const YR = YEARS.find((y) => y.from <= TODAY) || null;
+  const YR_LIVE = !!YR && TODAY <= YR.until, YR_PIN = !!YR && TODAY <= YR.pin;
+  const REC_VER = "20261222d";
+  const RC = () => O.recap || {};
+  const yTitle = (y) => `${y.title_ko} — ${y.sub_ko}`;
+  { const en = (I18N.en = I18N.en || {}), list = NEWS.articles || (NEWS.articles = []);
+    YEARS.filter((y) => y.from <= TODAY).reverse().forEach((y) => {
+      list.unshift({ title: yTitle(y), images: [y.image].filter(Boolean), body: y.lead_ko.slice(), source: "", date: y.date, href: "#/" + y.slug, year: y.year });
+      en[hkey(yTitle(y))] = `${y.title_en}: ${y.sub_en}`; y.lead_ko.forEach((x, i) => { if (y.lead_en[i]) en[hkey(x)] = y.lead_en[i]; });
+    });
+    YEARS.forEach((y) => { T.ko[y.slug] = `${y.year} 연구성과`; T.en[y.slug] = `${y.year} Highlights`; T.ko["recap-" + y.year] = T.en["recap-" + y.year] = `${y.year} Recap`; }); }
+  const pinned = (a) => !!a.href && YR_PIN && a.year === YR.year && RC().banner !== false;
+  const yearCtx = (y) => { const A = y.activity; return `[News ${y.date}] ${y.title_ko} — ${y.stats.map((s) => `${s[1]} ${s[0]}`).join(", ")}; 발표 ${A.pres}, 초청강연 ${A.talks}, 수상 ${A.awards}, 학회 ${A.confs}. ${y.sections.map((s) => `${s.ko} (${s.items.length}): ${s.items.map((x) => `${x.ko || x.title} [${x.journal}]`).join("; ")}`).join(" / ")}`; };
+  const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>';
+  const yCover = (y, eager) => (y.cover ? `<img class="yv" src="${esc(y.cover)}" alt="" ${eager ? "" : 'loading="lazy" '}decoding="async">` : `<span class="yv yv-n" aria-hidden="true">${y.year}</span>`);
+  function yearChip() {
+    if (!YR_LIVE || RC().banner === false) return "";
+    return `<div class="reveal d-5 yc"><button type="button" class="yc-play" data-recap="${YR.year}"><span class="yc-ic">${yCover(YR, true)}${PLAY}</span><span><b>${YR.year} NEEL Recap</b><small>${L2("1분으로 보는 우리의 한 해", "Our year in one minute")}</small></span></button><a href="#/${YR.slug}" class="yc-more">${L2(`연구성과 ${YR.stats[0][0]}편`, `${YR.stats[0][0]} papers`)} ›</a></div>`;
+  }
+  function yearBanner(on) {
+    if (!on || !YR || RC().banner === false) return "";
+    return `<div class="yb reveal">
+    <button type="button" class="yb-rec" data-recap="${YR.year}">${yCover(YR)}<span class="yb-cap"><span><b>${YR.year} NEEL Recap</b><small>${L2("원자 하나에서 시작한 우리의 한 해", "Our year, from a single atom")}</small></span><span class="yb-play">${PLAY}<i>${L2("재생", "Play")}</i></span></span></button>
+    <a class="yb-news" href="#/${YR.slug}"><span class="yb-img">${YR.image ? `<img src="${esc(YR.image)}" alt="" loading="lazy" decoding="async">` : ""}</span><span class="yb-tx"><span class="yb-dt">${L2("뉴스", "News")} · ${esc(YR.date)}</span><b>${esc(L2(YR.title_ko, YR.title_en))}</b><small>${esc(L2(YR.sub_ko, YR.sub_en || YR.sub_ko))}</small><span class="link-arrow small">${L2(`연구성과 ${YR.stats[0][0]}편과 올해의 기록 →`, `All ${YR.stats[0][0]} papers and the year's record →`)}</span></span></a>
+  </div>`;
+  }
+  function loadRecap(cb) {
+    if (window.NEEL_RECAP) return cb();
+    let s = document.getElementById("recap-js");
+    if (!s) { s = document.createElement("script"); s.id = "recap-js"; s.src = `assets/js/recap.js?v=${REC_VER}`; s.onerror = () => { s.remove(); }; document.head.appendChild(s); }
+    s.addEventListener("load", cb, { once: true });
+  }
+  function mountYear() {
+    const bs = $$("#app [data-recap]"); if (!bs.length) return;
+    bs.forEach((b) => b.addEventListener("click", () => openRecap(b.dataset.recap)));
+    if (LANG) loadRecap(() => {});
+  }
+  function openRecap(year) {
+    const Y = YEARS.find((y) => y.year === +year) || YR; if (!Y) return;
+    closePop(); popSeen("all", Y.year);
+    loadRecap(() => window.NEEL_RECAP.open({ data: Y, lang: LANG === "en" ? "en" : "ko", photo: GROUP_PHOTO, toast, onClose: (why) => {
+      if (why === "more") location.hash = "#/" + Y.slug;
+      else if (/^recap/.test(parseHash().slug)) { history.replaceState(null, "", location.pathname + location.search + "#/news"); currentSlug = "news"; document.title = t("news") + " · NEEL Lab"; }
+    } }));
+  }
+  /* popup on entering the home page, while the recap is live */
+  const POP_KEY = "neel-recap-seen";
+  function popSeen(how, year) { try { if (how === "visit") sessionStorage.setItem(POP_KEY, "1"); else localStorage.setItem(POP_KEY, year + ":" + (how === "all" ? "all" : TODAY)); } catch (e) {} }
+  function popWanted() {
+    if (!YR_LIVE || RC().popup === false) return false;
+    try { const v = localStorage.getItem(POP_KEY) || ""; return !sessionStorage.getItem(POP_KEY) && v !== YR.year + ":all" && v !== YR.year + ":" + TODAY; } catch (e) { return true; }
+  }
+  let POP = null;
+  function schedulePop(ms) {
+    if (!popWanted() || new URLSearchParams(location.search).get("ask")) return;
+    loadRecap(() => {}); if (YR.cover) { const im = new Image(); im.src = YR.cover; }
+    setTimeout(() => { const s = parseHash().slug; if ((s === "" || s === "home") && !$("#recap") && !document.body.classList.contains("chat-open") && !document.body.style.overflow && popWanted()) openPop(); }, ms);
+  }
+  function openPop() {
+    if (POP) return;
+    const el = document.createElement("div"); el.id = "yp"; el.setAttribute("role", "dialog"); el.tabIndex = -1; el.setAttribute("aria-modal", "true"); el.setAttribute("aria-label", `${YR.year} NEEL Recap`);
+    el.innerHTML = `<div class="yp-card">${yCover(YR, true)}<button type="button" class="yp-x" aria-label="${L2("닫기", "Close")}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="yp-b"><h2>${L2("올해의 NEEL,<br>같이 돌아볼까요?", "Look back on<br>NEEL's year with us")}</h2><p>${L2(`논문 ${YR.stats[0][0]}편, 발표 ${YR.activity.pres}건, 수상 ${YR.activity.awards}건. 1분이면 다 볼 수 있어요.`, `${YR.stats[0][0]} papers, ${YR.activity.pres} presentations, ${YR.activity.awards} awards, all in about a minute.`)}</p>
+      <div class="yp-a"><button type="button" class="yp-go">${PLAY}${L2("Recap 재생", "Play Recap")}</button><a href="#/${YR.slug}">${L2("연구성과 읽기", "Read the highlights")}</a></div></div></div>
+      <button type="button" class="yp-day">${L2("오늘 하루 보지 않기", "Don't show again today")}</button>`;
+    document.body.appendChild(el);
+    const back = document.activeElement, ov = document.body.style.overflow; document.body.style.overflow = "hidden";
+    const key = (e) => {
+      if (e.key === "Escape") closePop();
+      else if (e.key === "Tab") { const f = [$(".yp-go", el), $(".yp-a a", el), $(".yp-day", el), $(".yp-x", el)]; const k = f.indexOf(document.activeElement); e.preventDefault(); f[(k + (e.shiftKey ? f.length - 1 : 1) + (k < 0 && e.shiftKey ? 1 : 0)) % f.length].focus(); }
+    };
+    document.addEventListener("keydown", key);
+    POP = () => { document.removeEventListener("keydown", key); document.body.style.overflow = ov; el.classList.remove("on"); el.inert = true; setTimeout(() => el.remove(), 350); if (back && back.isConnected && back.focus) back.focus({ preventScroll: true }); };
+    popSeen("visit");
+    $(".yp-go", el).onclick = () => openRecap(YR.year);
+    $(".yp-a a", el).onclick = () => closePop();
+    $(".yp-x", el).onclick = () => closePop();
+    $(".yp-day", el).onclick = () => { popSeen("day", YR.year); closePop(); };
+    el.addEventListener("click", (e) => { if (e.target === el) closePop(); });
+    void el.offsetWidth; el.classList.add("on"); el.focus({ preventScroll: true });
+  }
+  function closePop() { const f = POP; POP = null; if (f) f(); }
+
+  function yearItem(x) {
+    const p = x.num ? PUBS.find((q) => q.num === x.num) : null, img = p && p.images && p.images[p.cover && p.images.length > 1 ? 1 : 0];
+    const m = [x.if ? `IF ${x.if}` : "", x.top ? L2(`JCR 상위 ${x.top}%`, `JCR top ${x.top}%`) : x.q ? `JCR ${x.q}` : ""].filter(Boolean).join(" · ");
+    const tags = [x.cover ? `<span class="tag gold">★ ${esc(x.cover)}</span>` : "", x.review ? `<span class="tag gray">Review</span>` : "", x.status ? `<span class="tag green">${L2("게재 확정", "Accepted")}</span>` : "", `<span class="tag">${x.role === "corr" ? L2("교신", "Corresponding") : L2("공동연구", "Joint research")}</span>`].join("");
+    const told = !!x.ko;
+    return `<article class="yh-item reveal"><div class="yh-t"><h3>${esc(told ? L2(x.ko, x.en || x.title) : x.title)}</h3>${told ? `<p>${esc(L2(x.desc_ko, x.desc_en || x.desc_ko))}</p>` : ""}</div>
+      <div class="yh-p">${img ? `<div class="yh-fig zoomable${p.cover ? " cov" : ""}" data-lb="yh" data-src="${esc(img)}" data-cap="${esc(x.title)}"><img src="${esc(img)}" alt="" loading="lazy" decoding="async"></div>` : ""}<div class="yh-pb"><p class="yh-j">${esc(x.journal)}</p>${m ? `<p class="yh-m">${m}</p>` : ""}${told ? `<p class="yh-n">${esc(x.title)}</p>` : ""}<div class="yh-g">${tags}</div>${p ? `<p class="yh-l"><a href="#/publication#pub-${x.num}">${L2("논문 목록에서 보기", "In our publication list")} #${x.num}</a>${p.doi ? `<a href="${esc(p.doi)}" target="_blank" rel="noopener">DOI ↗</a>` : ""}</p>` : ""}</div></div></article>`;
+  }
+  const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function yearRecord(Y) {
+    const A = Y.activity; if (!A || !A.months.length) return "";
+    const nums = [[A.pres, L2("발표", "Presentations"), "presentation"], [A.confs, L2("참가 학회", "Conferences"), "presentation"], [A.talks, L2("교수 초청강연·세미나", "Invited talks and seminars"), "presentation"], [A.awards, L2("수상", "Awards"), "award"], A.cites ? [A.cites.n, L2("올해 받은 인용", "Citations this year"), "publication"] : null, A.reviews ? [A.reviews, L2("교수 논문 심사", "Peer reviews by Prof. Sim"), "professor"] : null].filter((x) => x && x[0]);
+    const ext = (h) => (/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : "");
+    const row = (e) => { const k = UP_KIND[e.k] || ["", e.k, "gray"]; const tx = esc(LANG === "en" ? tr(e.en) : e.ko); return `<li><span class="tag ${k[2]}">${L2(k[0], k[1])}</span>${e.href ? `<a href="${esc(e.href)}"${ext(e.href)}>${tx}</a>` : `<span>${tx}</span>`}</li>`; };
+    return `<section class="sec tight yh-rec" id="yh-record"><div class="container">
+  <h2 class="reveal display yh-vt">${L2(`${Y.year}년의 기록`, `${Y.year}, month by month`)}</h2>
+  <div class="yh-nums reveal">${nums.map(([n, l, h]) => `<a href="#/${h}"><b>${fmtN(n)}</b><span>${l}</span></a>`).join("")}</div>
+  <div class="yh-tl">${A.months.map((m) => `<div class="yh-mo reveal"><h3>${L2(m.m + "월", MON[m.m - 1])}</h3><ul>${m.papers.length ? `<li><span class="tag">${L2("논문", "Papers")}</span><span>${m.papers.map((p) => `<a href="#/publication#pub-${p.n}">${esc(p.j)}</a>`).join(", ")}</span></li>` : ""}${m.ev.map(row).join("")}</ul></div>`).join("")}</div>
+  ${A.award_list.length ? `<h3 class="reveal yh-ah">${L2(`수상 ${A.award_list.length}건`, `${A.award_list.length} awards`)}</h3><ul class="yh-aw reveal">${A.award_list.map((a) => `<li><a href="#/award#award-${a.n}">${esc(a.t)}</a></li>`).join("")}</ul>` : ""}
+  <p class="yh-note">${L2(`${A.asof} 기준, 홈페이지 기록에서 자동 집계했습니다. 논문은 온라인 공개일 기준이며, ${A.early ? `전년도에 먼저 공개된 ${A.early}편과 ` : ""}아직 공개 전인 논문은 월별 목록에 없습니다.`, `Compiled automatically from this website as of ${A.asof}. Papers are listed by online publication date; ${A.early ? `${A.early} that appeared online the year before and ` : ""}papers not yet online are not in the monthly list.`)}${A.cites ? L2(` 인용 수는 Google Scholar(${A.cites.asof}) 값입니다.`, ` Citations from Google Scholar (${A.cites.asof}).`) : ""}</p>
+</div></section>`;
+  }
+  function pageYear(Y) {
+    const paras = (ko, en) => L2(ko || [], (en || []).every(Boolean) && (en || []).length ? en : ko || []);
+    return `<section class="yh-hero" id="yh-hero">${Y.image ? `<div class="yh-bg" style="background-image:url('${esc(Y.image)}')"></div>` : ""}<div class="container">
+      <p class="reveal yh-dt"><a href="#/news">${t("news")}</a> · ${esc(Y.date)}</p>
+      <h1 class="reveal d-1 display">NEEL Research<br>Highlights ${Y.year}</h1>
+      <p class="reveal d-2 yh-sub">${esc(L2(Y.sub_ko, Y.sub_en || Y.sub_ko))}</p>
+      <div class="reveal d-3 yh-act"><button type="button" class="btn btn-lg" data-recap="${Y.year}">${PLAY} ${L2("Recap 재생", "Play Recap")}</button></div>
+      <div class="reveal d-4 yh-stats">${Y.stats.map((s) => `<div><b data-count="${s[0]}">${s[0]}</b><span>${esc(L2(s[1], s[2]))}</span></div>`).join("")}</div>
+    </div></section>
+<section class="sec tight yh-lead"><div class="container"><div class="yh-col">${paras(Y.lead_ko, Y.lead_en).map((x, i) => `<p class="reveal${i ? "" : " first"}">${esc(x)}</p>`).join("")}
+  ${Y.image && Y.caption_ko ? `<figure class="reveal"><div class="zoomable" data-lb="yh-c" data-src="${esc(Y.image)}" data-cap="${esc(L2(Y.caption_ko, Y.caption_en))}"><img src="${esc(Y.image)}" alt="" loading="lazy"></div><figcaption>${esc(L2(Y.caption_ko, Y.caption_en || Y.caption_ko))}</figcaption></figure>` : ""}</div>
+  <div class="yh-toc reveal">${Y.sections.map((s, i) => `<a class="chip" href="#yh-${i + 1}">${esc(L2(s.short_ko, s.short_en))} <b>${s.items.length}</b></a>`).join("")}<a class="chip" href="#yh-record">${L2(`${Y.year}년의 기록`, "Month by month")}</a></div></div></section>
+${Y.sections.map((s, i) => `<section class="sec tight yh-sec" id="yh-${i + 1}"><div class="container">
+  <header class="reveal yh-sh${s.img ? "" : " plain"}" data-f="${esc(s.key || "")}">${s.img ? `<img src="${esc(s.img)}" alt="" loading="lazy" decoding="async">` : ""}<div><h2 class="display">${esc(L2(s.ko, s.en))}</h2><p>${L2(`논문 ${s.items.length}편`, `${s.items.length} papers`)}</p></div></header>
+  ${s.items.map(yearItem).join("")}</div></section>`).join("")}
+${yearRecord(Y)}
+<section class="sec tight alt"><div class="container"><div class="yh-col">${Y.vision_ko && Y.vision_ko.length ? `<h2 class="reveal display yh-vt">${esc(L2(Y.vision_title_ko, Y.vision_title_en))}</h2>${paras(Y.vision_ko, Y.vision_en).map((x) => `<p class="reveal">${esc(x)}</p>`).join("")}` : `<div style="height:48px"></div>`}<p class="yh-note">${esc(L2(Y.note_ko, Y.note_en || Y.note_ko))}</p><div class="yh-end"><a href="#/publication" class="btn btn-pri">${L2("전체 논문 목록", "All publications")}</a><a href="#/news" class="btn btn-ghost">${L2("뉴스로 돌아가기", "Back to news")}</a></div></div></div></section>`;
   }
   function pageResearchNews() {
     return hero({ kicker: t("news"), title: `${t("research_news")}.`, lead: L2(`연구 성과 보도 · ${RNEWS.length}건`, `${RNEWS.length} research highlights`), photo: (RNEWS[0] || {}).images && RNEWS[0].images[0], b1: "bc", b2: "ba" }) + `
@@ -1661,9 +1796,10 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     "": pageHome, home: pageHome, professor: pageProfessor, research: pageResearch, members: pageMembers,
     publication: pagePublication, "publication/cover": pageCovers, patent: pagePatent, presentation: pagePresentation,
     project: pageProject, award: pageAward, course: pageCourse, program: pageProgram, news: pageNews,
-    "news/research-news": pageResearchNews, neelstagram: pageGram, contact: pageContact,
+    "news/research-news": pageResearchNews, recap: pageNews, neelstagram: pageGram, contact: pageContact,
   };
-  const MOUNT = { publication: mountPublication, patent: mountPatent, presentation: mountPresentation, award: mountAward, neelstagram: mountGram, home: mountHome, "": mountHome };
+  const MOUNT = { publication: mountPublication, patent: mountPatent, presentation: mountPresentation, award: mountAward, neelstagram: mountGram, home: mountHome, "": mountHome, news: mountYear, recap: () => { mountYear(); if (LANG && YR) openRecap(YR.year); } };
+  YEARS.forEach((y) => { ROUTES[y.slug] = () => pageYear(y); MOUNT[y.slug] = mountYear; ROUTES["recap-" + y.year] = pageNews; MOUNT["recap-" + y.year] = () => { mountYear(); if (LANG) openRecap(y.year); }; });
   const PRIMARY = ["professor", "research", "members", "publication", "news", "award", "neelstagram"];
 
   function parseHash() {
@@ -1820,8 +1956,31 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     applyLang(); INDEX = null;
     // keep a shared ?lang= link in sync so a reload doesn't flip the language back
     const u = new URL(location.href); if (u.searchParams.has("lang")) { u.searchParams.set("lang", l); history.replaceState(null, "", u); }
-    $("#lang-modal").classList.add("hide"); setTimeout(() => { $("#lang-modal").style.display = "none"; }, 800);
-    setTimeout(() => { buildNav(); buildFooter(); buildTabbar(); render(first ? null : { keepScroll: y }); buildChat(); }, first ? 0 : 160);
+    if (first) { leaveGate(); return; }
+    setTimeout(() => { buildNav(); buildFooter(); buildTabbar(); render({ keepScroll: y }); buildChat(); }, 160);
+  }
+  /* first visit: the gate shows the home stage; on home the same canvas moves into the hero and keeps flying */
+  function openGate() {
+    const g = $("#lang-modal"), picks = $$(".lang-choice", g);
+    document.documentElement.classList.add("gate");
+    picks.forEach((b, i) => {
+      const lean = (on) => window.NEEL_HERO3D && window.NEEL_HERO3D.nudge(on ? (i ? -0.22 : 0.22) : 0);
+      b.onclick = () => setLang(b.dataset.lang);
+      b.onpointerenter = b.onfocus = () => lean(true); b.onpointerleave = b.onblur = () => lean(false);
+    });
+    g.onkeydown = (e) => { if (/^Arrow|^Tab$/.test(e.key)) { e.preventDefault(); picks[document.activeElement === picks[0] ? 1 : 0].focus(); } };
+    if (window.NEEL_GATE_PICK) { setLang(window.NEEL_GATE_PICK); return; }
+    mount3D($("#gate-scene"), { gate: true });
+    picks[/^ko/i.test(navigator.language || "") ? 0 : 1].focus({ preventScroll: true });
+  }
+  function leaveGate() {
+    const g = $("#lang-modal");
+    if (window.NEEL_HERO3D_PENDING) window.NEEL_HERO3D_PENDING = null;
+    buildNav(); buildFooter(); buildTabbar(); render(); buildChat();
+    g.classList.add("leaving"); if ($("#hero3d-sec")) g.classList.add("into-hero");
+    g.inert = true; document.documentElement.classList.remove("gate");
+    setTimeout(() => { g.style.display = "none"; }, 1000);
+    schedulePop(4200); // after the camera has landed on the hero
   }
 
   /* ================================================================
@@ -1840,6 +1999,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     (RES.ko_topics || []).forEach((tp, i) => idx.push({ k: "research", label: `topic ${i + 1}`, title: LANG === "en" ? tp.title_en || tp.title_ko : tp.title_ko, hay: `${tp.title_ko} ${tp.title_en} ${tp.desc.map(txt).join(" ")} ${tp.bullets.map(txt).join(" ")} ${tp.papers.map((p) => p.journal).join(" ")}`, href: `#/research#topic-${i + 1}`, ctx: `[Research topic ${i + 1}] ${tp.title_ko} / ${tp.title_en}: ${tp.desc.map(txt).join(" ")} Key directions: ${tp.bullets.map(txt).join("; ")}. Representative journals: ${tp.papers.map((p) => p.journal + (p.cover ? " (cover)" : "")).join(", ")}` }));
     (RES.en_topics || []).forEach((tp, i) => idx.push({ k: "research", label: `area ${i + 1}`, title: tp.title, hay: `${tp.title} ${tp.desc.map(txt).join(" ")} ${tp.bullets.map(txt).join(" ")}`, href: `#/research#en-topic-${i + 1}`, ctx: `[Research area] ${tp.title}: ${tp.desc.map(txt).join(" ")} ${tp.bullets.map(txt).join("; ")}` }));
     RNEWS.forEach((a, i) => idx.push({ k: "research news", label: "news", title: a.title, hay: `${a.title} ${a.subtitle} ${a.body.map(txt).join(" ")}`, href: `#/news/research-news#rn-${i}`, ctx: `[Research news] ${a.title}${a.subtitle ? " — " + a.subtitle : ""}: ${a.body.map(txt).join(" ").slice(0, 600)}` }));
+    YEARS.filter((y) => y.from <= TODAY).forEach((y) => idx.push({ k: "news", label: y.date, title: `${y.title_ko} — ${L2(y.sub_ko, y.sub_en)}`, hay: `${y.year} recap highlights 연구성과 결산 올해 정리 리캡 하이라이트 ${y.sub_ko} ${y.sections.map((q) => q.ko + " " + q.en + " " + q.items.map((x) => (x.ko || "") + " " + (x.en || "")).join(" ")).join(" ")}`, href: "#/" + y.slug, ctx: yearCtx(y) }));
     (NEWS.press || []).forEach((p) => idx.push({ k: "press", label: p.date, title: p.title, hay: `${p.title} ${p.date}`, href: p.url, ext: true, ctx: `[Press ${p.date}] ${p.title} (${p.url})` }));
     (D.courses || []).forEach((g) => g.levels.forEach((l) => l.courses.forEach((c) => idx.push({ k: "course", label: g.institution, title: c, hay: `${c} ${g.institution} ${l.name}`, href: "#/course", ctx: `[Course] ${c} — ${l.name}, ${g.institution}` }))));
     idx.forEach((x) => x.hay = x.hay.toLowerCase());
@@ -1895,7 +2055,7 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
         return { kind, label: it.text.slice(0, 60), href: `#/presentation#pres-${it.num}`, q: L2(`발표 #${it.num}에 대해 알려줘`, `Tell me about presentation #${it.num}`), ctx: `[Presentation #${it.num}, ${yr}, ${it.type}] ${it.text}`, md: `### ${L2("학회 발표", "Presentation")} #${it.num} · ${yr}\n${it.type ? `*${it.type}*\n\n` : ""}${it.text}` }; }
       case "project": { const p = PROJ[+id]; if (!p) return null;
         return { kind, label: LANG === "en" ? p.title_en || tr(p.title_ko) : p.title_ko, href: "#/project", q: L2(`연구과제 "${p.title_ko}"에 대해 알려줘`, `Tell me about the project "${p.title_en || p.title_ko}"`), ctx: `[Project] ${p.title_ko} (${p.title_en}) ${p.meta.map(txt).join("; ")} ${p.goal} ${p.status} Papers: ${p.papers.map(txt).join(" / ")}`, md: `### ${LANG === "en" ? p.title_en || tr(p.title_ko) : p.title_ko}\n${p.title_en && LANG !== "en" ? `*${p.title_en}*\n\n` : "\n"}${p.meta.map((m) => `- ${txt(m)}`).join("\n")}${p.year ? `\n- ${p.year}` : ""}${p.goal ? `\n- ${p.goal}` : ""}${p.status ? `\n- ${p.status}` : ""}${p.papers.length ? `\n\n${L2("관련 논문", "Papers")}:\n${p.papers.map((x) => `- ${txt(x)}`).join("\n")}` : ""}` }; }
-      case "news": { const a = NEWS.articles[+id]; if (!a) return null; return { kind, label: a.title, href: `#/news#news-${id}`, q: L2(`뉴스 "${a.title}" 요약해줘`, `Summarize the news "${a.title}"`), ctx: `[News] ${a.title}: ${a.body.map(txt).join(" ")}`, md: `### ${a.title}\n\n${a.body.map(txt).join("\n\n")}${a.source ? `\n\n${link(a.source, L2("기사 원문 →", "Source →"))}` : ""}` }; }
+      case "news": { const a = NEWS.articles[+id]; if (!a) return null; return { kind, label: a.title, href: a.href || `#/news#news-${id}`, q: L2(`뉴스 "${a.title}" 요약해줘`, `Summarize the news "${a.title}"`), ctx: `[News] ${a.title}: ${a.body.map(txt).join(" ")}`, md: `### ${a.title}\n\n${a.body.map(txt).join("\n\n")}${a.source ? `\n\n${link(a.source, L2("기사 원문 →", "Source →"))}` : ""}` }; }
       case "rnews": { const a = RNEWS[+id]; if (!a) return null; return { kind, label: a.title, href: `#/news/research-news#rn-${id}`, q: L2(`연구 뉴스 "${a.title}" 요약해줘`, `Summarize the research news "${a.title}"`), ctx: `[Research news] ${a.title} ${a.subtitle}: ${a.body.map(txt).join(" ")} ${a.refs.map(txt).join(" ")}`, md: `### ${a.title}\n${a.subtitle ? `*${a.subtitle}*\n\n` : ""}${a.body.map(txt).join("\n\n")}${a.refs.length ? `\n\n${a.refs.map((r) => `- ${txt(r)}`).join("\n")}` : ""}${a.source ? `\n\n${link(a.source, L2("기사 원문 →", "Source →"))}` : ""}` }; }
       case "course": { const g = (D.courses || [])[+id]; if (!g) return null; return { kind, label: g.institution, href: "#/course", q: L2(`${g.institution.replace(/^At\s+/, "")} 강의 목록 알려줘`, `List the courses ${g.institution.toLowerCase()}`), ctx: `[Courses] ${g.institution}: ${g.levels.map((l) => l.name + ": " + l.courses.join(", ")).join(" | ")}`, md: `### ${g.institution}\n\n${g.levels.map((l) => `**${l.name}**\n${l.courses.map((c) => `- ${c}`).join("\n")}`).join("\n\n")}` }; }
       case "professor": return { kind, label: profName(), href: "#/professor", q: L2("심욱 교수님에 대해 소개해줘", "Introduce Prof. Uk Sim"), ctx: labFacts(), md: `### ${profName()}\n${profTitle()} · ${txt(profAffil())}\n\n${profBio().map(txt).join("\n\n")}\n\n- ✉ ${PROF.email || (O.contact || {}).email}\n- ${link("#/professor", L2("프로필 전체 보기 →", "Full profile →"))}` };
@@ -2303,10 +2463,9 @@ ${en.length && LANG === "en" ? `<section class="sec"><div class="container">
     window.addEventListener("scroll", () => { if (pTick) return; pTick = true; requestAnimationFrame(() => { const y = window.scrollY; $$(".page-hero .blob, .home-hero .blob").forEach((b, i) => { b.style.transform = `translate3d(0, ${y * (((i % 3) + 1) * 0.05)}px, 0)`; }); navTone(); pTick = false; }); }, { passive: true });
     bindLightbox(); bindChat(); bindProfile(); bindCite();
     buildNav(); buildFooter(); buildChat(); buildTabbar();
-    window.addEventListener("hashchange", () => { closeProfile(); closeCite(); const { slug } = parseHash(); if (slug !== currentSlug) render(); else { scrollToHashAnchor(); setActiveNav(slug); const m = location.hash.match(/[?&]cite=(\d+)/); if (m) openCite(m[1]); } });
+    window.addEventListener("hashchange", () => { closePop(); closeProfile(); closeCite(); const { slug } = parseHash(); if (slug !== currentSlug) render(); else { scrollToHashAnchor(); setActiveNav(slug); const m = location.hash.match(/[?&]cite=(\d+)/); if (m) openCite(m[1]); } });
     render();
-    if (!LANG) { $("#lang-modal").classList.remove("hide"); $$(".lang-choice").forEach((b) => b.onclick = () => setLang(b.dataset.lang)); }
-    else $("#lang-modal").style.display = "none";
+    if (!LANG) openGate(); else { $("#lang-modal").style.display = "none"; schedulePop(1600); }
     const askQ = new URLSearchParams(location.search).get("ask");
     if (askQ) setTimeout(() => { chatMode = "ai"; buildChat(); openChat(); ask(askQ); }, 300);
     document.addEventListener("click", (e) => { const a = e.target.closest("a[href^='#']"); if (!a) return; const href = a.getAttribute("href"); if (href.startsWith("#/")) return; if (href.length < 2) return; const el = document.getElementById(href.slice(1)); if (el) { e.preventDefault(); window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 76, behavior: "smooth" }); } });

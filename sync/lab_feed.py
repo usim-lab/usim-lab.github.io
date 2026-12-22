@@ -316,6 +316,7 @@ def clean_talk(raw):
     s = re.sub(r"\(([^()]*)\)", lambda m: "(" + m.group(1).replace("/", "·") + ")", raw)  # "(저장/이송)" stays whole
     s = re.sub(r"^[가-힣]{3}(\s+[가-힣]{3})+\s+(?=(욱|심욱)\s)", " ", s)  # "홍길동 김철수 욱 …": co-speakers' names
     s = re.sub(r"[가-힣]{2,4}\s*교수(님)?", " ", s)  # "홍길동교수" — the host, not the talk
+    s = re.sub(r"\s+from\s+[가-힣]{2,4}\s*초청", " ", s)  # "… from 홍길동초청" — the host again
     s = ME.sub(" ", s)
     s = re.sub(r"\[[^\]]*\]", " ", s)
     s = re.sub(r"(오전|오후)\s*", " ", s)

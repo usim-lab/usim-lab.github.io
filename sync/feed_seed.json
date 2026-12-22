@@ -222,6 +222,15 @@
    {
     "key": "c3a198e7f1c80c67",
     "skip": true
+   },
+   {
+    "key": "eb55afc8aa162e7f",
+    "date": "2026.12.08",
+    "year": 2026,
+    "month": 12,
+    "type": "Invited Seminar",
+    "text": "Uk Sim, Invited Seminar, Department of Materials Science and Engineering, Korea University, 2026.12.08",
+    "text_ko": "고려대학교 신소재공학과 초청 세미나"
    }
   ],
   "roles": [

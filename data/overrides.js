@@ -20,6 +20,8 @@ window.NEEL_OVERRIDES = {
     "tagline_ko": "AI로 소재를 설계하고 원자 단위로 구현해, <br>반도체 · 촉매 · 수소 · 배터리의 미래를 만드는 연구실",
     "tagline_en": "We design materials with AI, build them atom by atom, <br>and bring them to chips, catalysts, hydrogen and batteries."
   },
+  // 연말 Recap: 12/15~1/31 에 저절로 켜지고 꺼집니다(sync/yearend.py). 미리 끄려면 false
+  "recap": { "popup": true, "banner": true },
   "hero3d": {
     "chapters": [
       { "tab_ko": "AI 설계", "tab_en": "AI design", "title_ko": "AI가 먼저 설계합니다", "title_en": "Designed first by AI",

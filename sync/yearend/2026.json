@@ -1,0 +1,454 @@
+{
+ "_source": "NEEL_Research_Highlights_2026.docx (2026-12-22)",
+ "from": "2026-12-22",
+ "date": "2026.12.22",
+ "title_ko": "NEEL Research Highlights 2026",
+ "title_en": "NEEL Research Highlights 2026",
+ "sub_ko": "원자·나노 수준의 첨단소재 설계에서 미래 에너지 기술까지",
+ "sub_en": "From atomic- and nanoscale materials design to future energy technology",
+ "image": "assets/year/2026-concept.jpg",
+ "caption_ko": "첨단소재 정밀 설계, 전기화학적 에너지 변환, 에너지 저장 및 AI 기반 소재 연구 (홍보용 개념 이미지)",
+ "caption_en": "Precision materials design, electrochemical energy conversion, energy storage and AI-driven materials research (concept image)",
+ "covers": [
+  "assets/img/a10ce7cf48e6.jpg",
+  "assets/img/004aed85ead8.jpg",
+  "assets/img/f8b29d5bd2ad.jpg"
+ ],
+ "record": {
+  "kind": "number",
+  "n": 30000,
+  "unit_ko": "회 충·방전",
+  "unit_en": "cycles",
+  "title_ko": "3만 번을 버틴 아연–요오드 전지",
+  "title_en": "The zinc–iodine battery that kept going",
+  "desc_ko": "구리 원자를 하나하나 떼어 놓은 전극 덕분입니다. Small 후면 표지로도 선정됐습니다.",
+  "desc_en": "Thanks to an electrode with copper atoms placed one by one. Also a Back Cover of Small."
+ },
+ "type": {
+  "ko": "원자 건축가",
+  "en": "The Atom Architect",
+  "desc_ko": "결함, 활성점, 계면, 나노공간까지. 보이지 않는 곳을 설계해 에너지를 바꿨습니다.",
+  "desc_en": "Defects, active sites, interfaces, nanospaces. We designed the unseen to change energy."
+ },
+ "opening_ko": "3월, 성균관대 SAINT에서 새 출발.",
+ "opening_en": "In March we started anew at SKKU SAINT.",
+ "lead_ko": [
+  "성균관대학교 성균나노과학기술원(SAINT) 심욱 교수 연구팀(NEEL Research Group)은 2026년 원자 및 나노 수준에서 소재의 구조와 화학환경을 정밀하게 제어하는 첨단 기능성 소재 연구를 중심으로 다양한 학술적·기술적 연구성과를 도출했다.",
+  "연구팀은 소재의 조성, 원자 결함, 활성점, 전자구조, 나노공간 및 표면·계면을 정밀하게 설계하고, 이러한 구조적·화학적 특성이 소재의 기능과 반응 메커니즘에 미치는 영향을 규명하는 연구를 수행하고 있다.",
+  "특히 전기화학적 에너지 변환 및 저장, 친환경 수소와 암모니아 생산, 고엔트로피 소재, 단일원자 촉매, 기능성 나노소재, 광전자 소재 및 AI 기반 소재 설계 등으로 연구 영역을 확대했다.",
+  "2026년에는 Advanced Functional Materials, Small, Industrial Chemistry & Materials, Materials Reports: Energy, Chemical Engineering Journal, Progress in Quantum Electronics, Corrosion Communications, Desalination 등 국내외 주요 학술지에 총 27편의 연구논문을 게재하거나 게재를 확정했다."
+ ],
+ "lead_en": [
+  "In 2026 the NEEL Research Group, led by Prof. Uk Sim at the SKKU Advanced Institute of Nanotechnology (SAINT), Sungkyunkwan University, produced a wide range of academic and technological results, centred on advanced functional materials whose structure and chemistry are controlled at the atomic and nanoscale.",
+  "The team precisely designs composition, atomic defects, active sites, electronic structure, nanospaces, surfaces and interfaces, and works out how these structural and chemical features govern function and reaction mechanisms.",
+  "Its research expanded across electrochemical energy conversion and storage, clean hydrogen and ammonia production, high-entropy materials, single-atom catalysts, functional nanomaterials, optoelectronic materials and AI-based materials design.",
+  "In 2026 the team published or had accepted 27 papers in journals including Advanced Functional Materials, Small, Industrial Chemistry & Materials, Materials Reports: Energy, Chemical Engineering Journal, Progress in Quantum Electronics, Corrosion Communications and Desalination."
+ ],
+ "sections": [
+  {
+   "key": "hydrogen",
+   "ko": "수소 생산 및 전기화학적 에너지 변환",
+   "en": "Hydrogen production and electrochemical energy conversion",
+   "short_ko": "수소 · 에너지 변환",
+   "short_en": "Hydrogen & conversion",
+   "img": "assets/year/2026-electrolyzer.jpg",
+   "items": [
+    {
+     "num": 163,
+     "ko": "고엔트로피 칼코겐화물의 원자 결함 설계를 통한 에너지 절감형 수소 생산",
+     "en": "Energy-saving hydrogen from atomic defects in high-entropy chalcogenides",
+     "desc_ko": "다양한 금속 원소가 결합된 고엔트로피 칼코겐화물에서 음이온 공공과 국소 화학환경을 제어해 요소 산화 반응을 촉진하는 촉매 소재를 개발했다. 이를 통해 기존 물 전기분해의 에너지 소비를 줄일 수 있는 수소 생산용 소재 설계 전략을 제시했다.",
+     "desc_en": "By controlling anion vacancies and the local chemical environment in high-entropy chalcogenides that combine many metals, we developed a catalyst that accelerates urea oxidation. It offers a materials strategy for producing hydrogen with less energy than conventional water electrolysis.",
+     "journal": "Advanced Functional Materials",
+     "title": "Anion-Vacancy-Rich High-Entropy Dichalcogenide for Accelerated Urea Oxidation and Energy-Efficient Hydrogen Production",
+     "if": "19.9",
+     "top": "4.2",
+     "role": "corr"
+    },
+    {
+     "num": 159,
+     "ko": "자가 재구성 기반 몰리브데이트 생성 및 염화물 저항성 촉매 개발",
+     "en": "Self-reconstructing catalysts that generate molybdate and resist chloride",
+     "desc_ko": "니켈-몰리브데넘 질화물 기반 촉매가 전기화학적 반응 과정에서 자가 재구성되며 몰리브데이트 화학종을 형성하는 현상에 주목했다. 소재의 동적 구조 변화와 염화물 저항성을 연계해 안정적인 해수 기반 수소 생산을 위한 촉매 설계 전략을 제시했다.",
+     "desc_en": "We focused on how nickel–molybdenum nitride catalysts reconstruct themselves during the electrochemical reaction and form molybdate species. Linking this dynamic change to chloride resistance gives a design strategy for stable hydrogen production from seawater.",
+     "journal": "Corrosion Communications",
+     "title": "Self-Reconstruction-Induced MoO₄²⁻ Generation in Ni-MoN@NF for Chloride-Resistant Seawater-to-H₂ Conversion",
+     "if": "10.7",
+     "top": "3.6",
+     "role": "corr"
+    },
+    {
+     "num": 152,
+     "ko": "결정질·비정질 계면 제어 및 격자 산소 반응 메커니즘을 활용한 해수 수전해",
+     "en": "Seawater electrolysis through crystalline/amorphous interfaces and lattice oxygen",
+     "desc_ko": "결정질 NiFeP와 비정질 NiFe-LDH를 결합한 이종구조를 설계해 격자 산소 반응과 촉매의 화학적 안정성을 제어하는 연구를 수행했다. 염화물의 접근을 억제하는 소재 설계를 통해 해수 수전해 환경에서 높은 활성과 내구성을 확보할 수 있는 가능성을 제시했다.",
+     "desc_en": "We built a heterostructure of crystalline NiFeP and amorphous NiFe-LDH to control the lattice-oxygen reaction and the chemical stability of the catalyst. Keeping chloride away from the surface points to high activity and durability in seawater electrolysis.",
+     "journal": "Desalination",
+     "title": "Chloride-repelling NiFeP/amorphous NiFe-LDH as a robust lattice-oxygen-mediated electrocatalyst for alkaline and seawater electrolysis",
+     "if": "9.9",
+     "top": "2.7",
+     "role": "corr"
+    },
+    {
+     "num": 148,
+     "ko": "구리 산화물·흑연질 탄소 계면 설계를 통한 폐수 처리 및 수소 생산",
+     "en": "Wastewater treatment plus hydrogen from copper oxide–graphitic carbon interfaces",
+     "desc_ko": "구리 산화물과 흑연질 탄소 간의 계면을 설계한 촉매 소재를 활용해 요소 함유 폐수의 전기화학적 처리와 수소 생산을 연계하는 연구를 수행했다. 수질오염물질의 처리와 에너지 생산을 동시에 달성하기 위한 자원순환형 전기화학 기술의 가능성을 제시했다.",
+     "desc_en": "With catalysts engineered at the interface between copper oxide and graphitic carbon, we coupled the electrochemical treatment of urea-containing wastewater with hydrogen production, a resource-circulating route that cleans water and produces energy at the same time.",
+     "journal": "Environmental Research",
+     "title": "Coupling Urea Wastewater Treatment with Hydrogen Production Using Interface-Engineered Copper Oxide–Graphitic Carbon Catalysts",
+     "if": "8.2",
+     "top": "4.6",
+     "role": "corr"
+    },
+    {
+     "num": 144,
+     "ko": "산소음이온 조절 기반 고내구성 해수 수전해 촉매",
+     "en": "Durable seawater electrolysis through oxyanion regulation",
+     "desc_ko": "철이 도입된 니켈-몰리브데넘 질화물 촉매의 계면 및 산소음이온 조절을 통해 알칼라인 해수 수전해의 반응성과 안정성을 향상시키는 연구를 수행했다. 소재와 전해질 사이의 화학적 상호작용을 고려한 계면 설계의 중요성을 제시했다.",
+     "desc_en": "Regulating the interface and oxyanions of an iron-incorporated nickel–molybdenum nitride catalyst improved both the activity and the stability of alkaline seawater electrolysis, showing why interface design must consider the chemistry between material and electrolyte.",
+     "journal": "International Journal of Hydrogen Energy",
+     "title": "Oxyanion-Regulated Fe-NiMoN Electrocatalyst for Efficient and Durable Alkaline Seawater Electrolysis: Advancing Energy Chemistry through Interface Engineering",
+     "if": "9.2",
+     "top": "12.5",
+     "role": "corr"
+    },
+    {
+     "num": 142,
+     "ko": "에피택셜 성장 기반 이중금속 인화물 수전해 촉매 개발",
+     "en": "Epitaxially grown bimetallic phosphide for water electrolysis",
+     "desc_ko": "결정학적 방향성을 고려한 이중금속 인화물의 에피택셜 성장을 통해 수소 및 산소 발생 반응에 활용할 수 있는 이중기능성 전기촉매를 개발하는 공동연구를 수행했다. 차세대 음이온교환막 수전해(AEMWE) 기술을 위한 고활성·고내구성 소재 개발에 기여했다.",
+     "desc_en": "In a joint study, we developed a bifunctional electrocatalyst for hydrogen and oxygen evolution through epitaxial growth of a bimetallic phosphide, contributing highly active and durable materials for anion exchange membrane water electrolysis (AEMWE).",
+     "journal": "Advanced Functional Materials",
+     "title": "Epitaxially Grown Bimetallic Phosphide With High Activity and Durability for Bifunctional Alkaline Anion Exchange Membrane Water Electrolysis",
+     "if": "19.9",
+     "top": "4.2",
+     "role": "co"
+    },
+    {
+     "num": 137,
+     "ko": "보조 산화 반응 기반 수전해용 이차원 촉매 설계 원리 정립",
+     "en": "Design principles of 2D catalysts for assisted water electrolysis",
+     "desc_ko": "이차원 촉매를 활용한 보조 반응 결합형 수전해 기술에 대한 연구동향을 종합적으로 분석했다. 촉매의 구조적 특성, 반응 메커니즘 및 이론적 접근법을 바탕으로 산업적 수소 생산을 위한 차세대 소재 설계 방향을 제시했다.",
+     "desc_en": "A comprehensive review of electrolysis coupled with assisting reactions on two-dimensional catalysts. From structure, mechanism and theory, it sets out design directions for next-generation materials for industrial hydrogen production.",
+     "journal": "Industrial Chemistry & Materials",
+     "title": "2D catalysts for assisted water electrolysis: mechanistic insights and theoretical perspectives for industrial hydrogen generation",
+     "if": "15.7",
+     "top": "4.1",
+     "role": "corr",
+     "review": true
+    },
+    {
+     "num": 146,
+     "ko": "태양광 물분해 소재의 장기 내구성 및 열화 메커니즘 분석",
+     "en": "Long-term durability and degradation in solar water splitting",
+     "desc_ko": "광전기화학적 물분해 시스템에서 발생하는 소재의 열화 현상과 안정화 전략을 체계적으로 분석했다. 장기적으로 안정적인 태양광 기반 수소 생산을 구현하기 위한 광전극 및 보호층, 촉매 소재의 연구 방향을 제시했다.",
+     "desc_en": "A systematic analysis of how materials degrade in photoelectrochemical water splitting and how to stabilize them, with research directions for photoelectrodes, protective layers and catalysts that keep solar hydrogen production stable over the long term.",
+     "journal": "Journal of the Korean Ceramic Society",
+     "title": "Achieving long-term durability in solar water splitting: a comprehensive review of degradation mechanisms and stabilization strategies",
+     "if": "4.4",
+     "top": "10.3",
+     "role": "corr",
+     "review": true
+    },
+    {
+     "num": 150,
+     "ko": "가역형 연료전지용 금속·탄소 복합 분리판 소재 연구",
+     "en": "Metal–carbon composite bipolar plates for reversible fuel cells",
+     "desc_ko": "일체형 가역 연료전지(Unitized Regenerative Fuel Cell)의 핵심 구성 요소인 분리판의 소재 설계 및 제조 기술을 분석했다. 금속과 탄소 기반 소재의 복합화 전략을 중심으로 전기전도성, 내식성 및 장기 안정성을 함께 확보하기 위한 연구 방향을 제시했다.",
+     "desc_en": "A review of the design and manufacture of bipolar plates, a key component of unitized regenerative fuel cells. It focuses on combining metal and carbon to secure conductivity, corrosion resistance and long-term stability together.",
+     "journal": "Electronic Materials Letters",
+     "title": "Design and Development of Metal–Carbon Composite Bipolar Plates for Unitized Regenerative Fuel Cells: A Materials Review",
+     "if": "3.1",
+     "q": "Q3",
+     "role": "corr",
+     "review": true
+    }
+   ]
+  },
+  {
+   "key": "nitrogen",
+   "ko": "질소화합물 전환 및 고기능성 전기촉매",
+   "en": "Nitrogen conversion and high-performance electrocatalysts",
+   "short_ko": "질소 전환 · 전기촉매",
+   "short_en": "Nitrogen & catalysts",
+   "img": "assets/year/2026-alloy.jpg",
+   "items": [
+    {
+     "num": null,
+     "ko": "다원소 간 협력 작용을 활용한 고엔트로피 스피넬 산화물 개발",
+     "en": "High-entropy spinel oxide built on multielement cooperation",
+     "desc_ko": "여러 금속 원소가 하나의 결정 구조를 이루는 고엔트로피 스피넬 산화물을 설계하고 구성 원소 간의 협력 작용을 활용해 질산염 환원과 산소 발생 반응을 모두 수행할 수 있는 이중기능성 전기촉매 소재를 개발했다. 2026년 12월 22일 Small 게재가 확정됐다.",
+     "desc_en": "We designed a high-entropy spinel oxide in which several metals share one crystal structure, and used their cooperation to create a bifunctional electrocatalyst for both nitrate reduction and oxygen evolution. Accepted in Small on December 22, 2026.",
+     "journal": "Small",
+     "title": "Multielement Cooperation in a High-Entropy Spinel Oxide Enables Bifunctional Nitrate Reduction and Oxygen Evolution",
+     "if": "11.9",
+     "top": "8.1",
+     "role": "corr",
+     "status": "accepted"
+    },
+    {
+     "num": 164,
+     "ko": "스피넬 코발트 산화물 기반 질산염 환원 촉매의 구조 변화 연구",
+     "en": "Structural evolution of spinel cobalt oxide catalysts for nitrate reduction",
+     "desc_ko": "스피넬 구조의 코발트 산화물 기반 전기촉매를 중심으로 질산염의 암모니아 전환 반응과 촉매의 동적 표면 재구성 현상을 연구했다. 반응 과정에서 변화하는 소재의 구조와 표면 화학환경을 고려한 촉매 설계의 중요성을 제시했다.",
+     "desc_en": "Centred on spinel cobalt oxide electrocatalysts, this work examines nitrate-to-ammonia conversion and dynamic surface reconstruction, and shows why catalyst design must follow the structure and surface chemistry as they change during the reaction.",
+     "journal": "Electronic Materials Letters",
+     "title": "Spinel Cobalt Oxide-based Electrocatalysts for Nitrate-to-Ammonia Conversion: Catalyst Design and Dynamic Surface Reconstruction",
+     "if": "3.1",
+     "q": "Q3",
+     "role": "corr"
+    },
+    {
+     "num": 155,
+     "ko": "조성 및 미세구조 제어를 통한 고효율 질산염 환원 전극 개발",
+     "en": "Nitrate-reduction electrodes with controlled composition and microstructure",
+     "desc_ko": "니켈과 코발트 기반 산화물의 화학적 조성과 마이크로큐브 구조를 정밀하게 제어한 무바인더 전극을 개발했다. 촉매 자체의 반응성과 전극 내부의 물질전달 특성을 함께 고려함으로써 효율적인 암모니아 생산을 위한 전극 설계 방향을 제시했다.",
+     "desc_en": "We developed a binder-free electrode with precisely controlled nickel–cobalt oxide composition and a microcube architecture. Considering catalytic activity together with mass transport inside the electrode gives a design direction for efficient ammonia production.",
+     "journal": "Small",
+     "title": "Composition-Dependent Microcube NiCoO₂ Binder-Free Electrode with Enhanced Diffusion for Efficient Electrochemical Nitrate Reduction to Ammonia",
+     "if": "11.9",
+     "top": "8.1",
+     "role": "corr"
+    },
+    {
+     "num": 153,
+     "ko": "탄소 질화물의 결정 구조 및 도핑 제어를 통한 질소 환원 반응 연구",
+     "en": "Crystal structure and doping of carbon nitride for nitrogen reduction",
+     "desc_ko": "헤프타진(Heptazine)과 트리아진(Triazine) 기반 탄소 질화물의 구조적 차이와 바나듐 도핑이 전기화학적 질소 환원 반응에 미치는 영향을 분석했다. 소재의 결정 구조와 전자적 특성을 함께 고려한 암모니아 생산용 촉매 설계 전략을 제시했다. 해당 연구는 ACS Applied Materials & Interfaces의 표지 논문으로도 선정됐다.",
+     "desc_en": "We analysed how the structural difference between heptazine- and triazine-based carbon nitrides, together with vanadium doping, affects electrochemical nitrogen reduction. The work was also selected as a cover article of ACS Applied Materials & Interfaces.",
+     "journal": "ACS Applied Materials & Interfaces",
+     "title": "Heptazine versus Triazine: Phase-Dependent Activity of V-Doped C₃N₄ Catalysts in Electrochemical N₂ Reduction",
+     "if": "7.9",
+     "top": "22",
+     "role": "corr",
+     "cover": "Cover"
+    },
+    {
+     "num": 151,
+     "ko": "산화물 기반 나노복합소재의 활성점 제어를 통한 질소 고정",
+     "en": "Nitrogen fixation with controlled active sites in oxide nanocomposites",
+     "desc_ko": "바나듐 산화물(V₂O₃) 기반 나노복합소재에 니켈 나노입자를 균일하게 분산시키는 소재 설계 전략을 제시했다. 상온·상압 조건에서 전기화학적으로 질소를 암모니아로 전환하는 촉매 기술의 가능성을 연구했다.",
+     "desc_en": "We presented a strategy for dispersing nickel nanoparticles uniformly in vanadium oxide (V₂O₃) nanocomposites, and explored catalysts that convert nitrogen to ammonia electrochemically at ambient temperature and pressure.",
+     "journal": "Journal of the Korean Ceramic Society",
+     "title": "Homogeneously Dispersed Ni Nanoparticles in V₂O₃ Nanocomposites for Electrocatalytic Nitrogen Fixation to Ammonia under Ambient Conditions",
+     "if": "4.4",
+     "top": "10.3",
+     "role": "corr"
+    },
+    {
+     "num": 147,
+     "ko": "질소화합물의 전기화학적 물질전환에 대한 열역학적 설계 기준 정립",
+     "en": "Thermodynamic design criteria for nitrogen-compound conversion",
+     "desc_ko": "다양한 질소화합물의 전기화학적 전환 반응에 대해 열역학적 반응 경계와 전위, pH 및 반응 조건에 따른 특성을 분석했다. 질소화합물 전환 반응과 수전해 반응의 연계를 위한 이론적 기준을 제시함으로써 향후 고효율 촉매 및 전기화학 시스템 설계를 위한 학술적 기반을 마련했다. 해당 연구는 ACS ES&T Engineering의 표지 논문으로 선정됐다.",
+     "desc_en": "We analysed thermodynamic reaction boundaries for converting nitrogen compounds as a function of potential, pH and conditions, and set theoretical criteria for coupling them with water electrolysis. Selected as a cover article of ACS ES&T Engineering.",
+     "journal": "ACS ES&T Engineering",
+     "title": "Insights into the Thermodynamic Boundaries of Electrochemical Nitrogen Compound Conversion and Coupled Water Electrolysis",
+     "if": "6.3",
+     "top": "31",
+     "role": "corr",
+     "cover": "Cover"
+    },
+    {
+     "num": 157,
+     "ko": "고엔트로피 합금 촉매의 활성점 통계 및 차세대 설계 원리",
+     "en": "High-entropy alloy catalysts: site statistics and design rules",
+     "desc_ko": "고엔트로피 합금 기반 촉매에서 다양한 원소의 조합과 활성점 분포가 주요 전기화학적 환원 반응에 미치는 영향을 체계적으로 분석했다. 수소 발생, 이산화탄소 환원, 질소 환원 및 질산염 환원에 대한 소재 설계 전략을 종합하고, 이론 계산, 실시간 분석 및 데이터 기반 촉매 개발 방향을 제시했다.",
+     "desc_en": "A systematic analysis of how element combinations and active-site distributions in high-entropy alloys shape key reduction reactions: hydrogen evolution and CO₂, nitrogen and nitrate reduction. It brings together theory, operando analysis and data-driven catalyst development.",
+     "journal": "Progress in Quantum Electronics",
+     "title": "High-Entropy Alloy Electrocatalysts for Key Reduction Reactions, from Site Statistics to Design Rules",
+     "if": "10.8",
+     "top": "3.9",
+     "role": "corr",
+     "review": true
+    }
+   ]
+  },
+  {
+   "key": "storage",
+   "ko": "차세대 에너지 저장 소재 및 기능성 시스템",
+   "en": "Next-generation energy storage materials and systems",
+   "short_ko": "에너지 저장",
+   "short_en": "Energy storage",
+   "img": "assets/year/2026-battery.jpg",
+   "items": [
+    {
+     "num": 156,
+     "ko": "원자 단위 구리 활성점 설계를 통한 차세대 아연-요오드 전지 개발",
+     "en": "Zinc–iodine batteries with atomically dispersed copper sites",
+     "desc_ko": "탄소 소재 내에 개별적으로 분산된 구리 원자의 화학적 결합 환경을 제어해 요오드의 전기화학적 전환 반응을 촉진하고 폴리요오드 화학종의 확산을 억제하는 전극 소재를 개발했다. 개발된 소재를 적용한 수계 아연-요오드 전지는 3만 회의 충·방전 시험에서도 우수한 안정성을 나타냈으며, 해당 연구성과는 Small의 후면 표지 논문(Back Cover)으로 선정됐다.",
+     "desc_en": "By controlling the bonding of individually dispersed copper atoms in carbon, we developed an electrode that speeds up iodine conversion and suppresses polyiodide diffusion. The aqueous zinc–iodine battery stayed stable through 30,000 charge–discharge cycles, and the work was selected as a Back Cover of Small.",
+     "journal": "Small",
+     "title": "Atomically Dispersed Cu Sites Promote Facile Iodine Conversion for High-Performance Zinc–Iodine Batteries",
+     "if": "11.9",
+     "top": "8.1",
+     "role": "corr",
+     "cover": "Back Cover"
+    },
+    {
+     "num": 162,
+     "ko": "코발트·질소 도핑 탄소 복합소재를 활용한 전지·수전해 시스템 구현",
+     "en": "Cobalt/N-doped carbon composites, from battery to electrolyzer",
+     "desc_ko": "플라즈마 아크 방전 공정을 기반으로 코발트와 질소 도핑 탄소 소재 간의 상호작용을 활용하는 복합 촉매를 개발했다. 이를 충전식 아연공기전지와 수전해 장치를 연결한 수소 생산 시스템에 적용함으로써 첨단소재 설계에서 실제 에너지 시스템 구현으로 연구를 확장했다.",
+     "desc_en": "Using a plasma-arc discharge process, we developed a composite catalyst that exploits the interaction between cobalt and nitrogen-doped carbon. Applied to a hydrogen system that links a rechargeable zinc–air battery to a water electrolyzer, it extends materials design to a working energy system.",
+     "journal": "Chemical Engineering Journal",
+     "title": "Synergistic Modulation in Cobalt@N-Doped Carbon Prepared by Plasma-Arc Discharge Process: Toward Sustained Rechargeable Zinc-Air Battery Driven Water Electrolyzer",
+     "if": "12.5",
+     "top": "4",
+     "role": "corr",
+     "status": "accepted"
+    },
+    {
+     "num": 145,
+     "ko": "바나듐 레독스 흐름전지용 고분자 복합막 연구",
+     "en": "Composite membranes for vanadium redox flow batteries",
+     "desc_ko": "대규모 에너지 저장 기술인 바나듐 레독스 흐름전지(VRFB)에 활용되는 과불소계 술폰산(PFSA) 기반 복합막 소재의 연구동향을 분석했다. 이온전도성, 선택적 물질전달 및 장기 안정성 향상을 위한 고분자 복합소재 설계 전략을 종합적으로 제시했다.",
+     "desc_en": "A review of perfluorosulfonic acid (PFSA) composite membranes for vanadium redox flow batteries, a large-scale energy storage technology, with strategies for ionic conductivity, selective transport and long-term stability.",
+     "journal": "Journal of Energy Storage",
+     "title": "Perfluorosulfonic acid (PFSA) based composite membranes for vanadium redox flow batteries (VRFBs): A review",
+     "if": "10.7",
+     "top": "14.9",
+     "role": "co",
+     "review": true
+    },
+    {
+     "num": 141,
+     "ko": "유연 슈퍼커패시터용 첨단 에너지 저장 소재 및 소자 기술",
+     "en": "Materials and devices for flexible supercapacitors",
+     "desc_ko": "유연 슈퍼커패시터의 기능성 전극 소재, 제조 공정, 소자 구조 및 성능 평가 방법을 종합적으로 분석했다. 웨어러블 전자기기 및 차세대 유연 에너지 저장 소자의 구현을 위한 소재 설계와 제조 기술의 발전 방향을 제시했다.",
+     "desc_en": "A comprehensive analysis of electrode materials, fabrication, device structures and performance evaluation for flexible supercapacitors, with directions for wearable electronics and next-generation flexible energy storage.",
+     "journal": "Materials Reports: Energy",
+     "title": "Comprehending the Frontiers of Flexible Supercapacitors: Materials, Fabrication Techniques, and Performance Metrics",
+     "if": "16.2",
+     "top": "7.3",
+     "role": "corr",
+     "review": true
+    }
+   ]
+  },
+  {
+   "key": "materials",
+   "ko": "첨단 기능성 소재 및 융합 소재과학",
+   "en": "Advanced functional materials and convergent materials science",
+   "short_ko": "기능성 · 융합 소재",
+   "short_en": "Functional materials",
+   "img": "assets/year/2026-ai.jpg",
+   "items": [
+    {
+     "num": 165,
+     "ko": "제올라이트 나노공간 내 물 매개 화학적 결합 제어를 통한 발광 소재 개발",
+     "en": "Luminescent materials through water-mediated coupling in zeolite nanospaces",
+     "desc_ko": "제올라이트의 제한된 나노공간 내에서 물을 매개로 할라이드 양자점 사이의 선택적 결합을 제어하는 소재 설계 전략을 개발했다. 일반적으로 양자점의 안정성을 저해할 수 있는 물을 오히려 전자적 결합을 조절하는 인자로 활용해 최대 66.5%의 광발광 양자수율과 좁은 발광 선폭을 구현했다. 차세대 고색순도 광전자 및 디스플레이 소재 개발을 위한 새로운 접근법을 제시했다.",
+     "desc_en": "We developed a strategy that uses water to control selective coupling between halide quantum dots confined in zeolite. Water usually destabilizes quantum dots; here it tunes their electronic coupling, giving photoluminescence quantum yields up to 66.5% with narrow emission for high-colour-purity optoelectronics and displays.",
+     "journal": "Advanced Functional Materials",
+     "title": "Water-Mediated Halide-Selective Coupling in Zeolite-Confined Lead Halide Quantum Dots with Narrow Emission Bandwidths",
+     "if": "19.9",
+     "top": "4.2",
+     "role": "corr"
+    },
+    {
+     "num": 166,
+     "ko": "머신러닝 기반 원자간 포텐셜을 활용한 차세대 소재 설계",
+     "en": "Next-generation materials design with machine-learning interatomic potentials",
+     "desc_ko": "기계학습 기반 원자간 포텐셜(Machine-Learning Interatomic Potentials, MLIPs)의 발전 과정과 소재과학적 활용 가능성을 분석했다. 양자역학 기반 계산의 정확도와 대규모 원자 수준 시뮬레이션의 효율성을 연계할 수 있는 머신러닝 모델의 발전 방향을 제시하고, 기존 방법론의 한계와 향후 AI 기반 소재 연구의 주요 과제를 종합적으로 검토했다.",
+     "desc_en": "A review of how machine-learning interatomic potentials (MLIPs) emerged and what they enable in materials science, connecting quantum-mechanical accuracy with large-scale atomistic simulation, and of the limits and open challenges for AI-driven materials research.",
+     "journal": "Electronic Materials Letters",
+     "title": "Machine-Learning Interatomic Potentials for Materials: Why They Emerged, What They Enable, and Where They Fail",
+     "if": "3.1",
+     "q": "Q3",
+     "role": "corr",
+     "review": true
+    },
+    {
+     "num": 158,
+     "ko": "폐배터리 유래 금속의 선택적 회수 및 분자 촉매 소재화",
+     "en": "Selective recovery of battery metals and their reuse as molecular catalysts",
+     "desc_ko": "수용성 포르피린과 금속 이온 간의 배위결합 특성을 활용해 폐배터리로부터 구리를 선택적으로 회수하고 이를 산소 발생 반응용 분자 촉매로 활용하는 연구를 수행했다. 폐자원의 단순 재활용을 넘어 분자 수준에서 금속의 화학적 결합 환경을 제어하고 새로운 기능성 소재로 전환하는 자원순환형 첨단소재 연구의 가능성을 제시했다.",
+     "desc_en": "Using coordination between water-soluble porphyrins and metal ions, we selectively recovered copper from spent batteries and used it as a molecular catalyst for oxygen evolution, moving beyond simple recycling to turning waste into new functional materials.",
+     "journal": "Journal of Materials Chemistry A",
+     "title": "From battery waste to molecular OER catalysts: Coordination-driven selective copper recovery via water soluble porphyrins",
+     "if": "9.2",
+     "top": "17.2",
+     "role": "corr"
+    },
+    {
+     "num": 154,
+     "ko": "화학·바이오 센싱용 기능성 소재 연구",
+     "en": "Functional materials for chemical and biological sensing",
+     "desc_ko": "다양한 화학적·생물학적 분석 대상의 감지에 활용되는 기능성 소재에 대한 최신 연구동향을 종합적으로 분석했다. 소재의 구조적·화학적 특성과 센싱 성능 간의 상관관계를 중심으로 차세대 고감도 및 고선택성 센서 소재의 연구 방향을 제시했다.",
+     "desc_en": "A comprehensive review of functional materials for detecting chemical and biological targets, centred on how structure and chemistry relate to sensing performance, with directions for highly sensitive and selective sensors.",
+     "journal": "Electronic Materials Letters",
+     "title": "Functional Materials for Chemical and Biological Sensing: Recent Advances and Future Perspectives",
+     "if": "3.1",
+     "q": "Q3",
+     "role": "corr",
+     "review": true
+    },
+    {
+     "num": 149,
+     "ko": "의약품 중간체 합성을 위한 비대칭 수소화 반응 연구",
+     "en": "Asymmetric hydrogenation for pharmaceutical intermediates",
+     "desc_ko": "질소를 포함하는 헤테로고리 화합물의 선택적 비대칭 수소화 반응에 대한 공동연구를 수행했다. 촉매를 활용한 유기화합물 합성 전략과 이론적 반응 메커니즘을 종합함으로써 기능성 촉매 연구의 응용 범위를 정밀화학 및 의약 소재 분야로 확장했다.",
+     "desc_en": "A joint study on selective asymmetric hydrogenation of nitrogen-containing heterocycles. It brings together synthetic strategies and theoretical mechanisms, extending functional catalysis to fine chemicals and pharmaceuticals.",
+     "journal": "Organic & Biomolecular Chemistry",
+     "title": "Asymmetric hydrogenation of N-heterocycles for pharmaceutical intermediates: synthetic strategies and theoretical perspectives",
+     "if": "2.8",
+     "top": "28",
+     "role": "co",
+     "review": true
+    }
+   ]
+  },
+  {
+   "key": "pv",
+   "ko": "태양광 발전 및 영농형 에너지 시스템",
+   "en": "Photovoltaics and agrivoltaic energy systems",
+   "short_ko": "영농형 태양광",
+   "short_en": "Agrivoltaics",
+   "img": "",
+   "items": [
+    {
+     "num": 161,
+     "ko": "영농형 태양광 시스템의 광환경 및 미세기후 연구",
+     "en": "Light environment and microclimate under agrivoltaic systems",
+     "desc_ko": "영농형 태양광(Agrivoltaics) 시스템에서 태양광 모듈의 설치에 따른 광환경과 미세기후 변화가 작물 생육에 미치는 영향을 종합적으로 분석했다. 농업 생산성과 재생에너지 발전을 함께 고려한 영농형 태양광 시스템의 설계 및 운영 방향을 제시했다.",
+     "desc_en": "A comprehensive analysis of how photovoltaic modules change light and microclimate and what that means for crop growth, with design and operation directions that consider farm productivity and renewable generation together.",
+     "journal": "Current Photovoltaic Research",
+     "title": "A Review of Light and Microclimate Effects on Crop Growth under Agrivoltaic Systems",
+     "role": "corr",
+     "review": true
+    },
+    {
+     "num": 160,
+     "ko": "GIS 기반 국내 영농형 태양광 발전 잠재량 분석",
+     "en": "GIS-based potential of agrivoltaics in South Korea",
+     "desc_ko": "지리정보시스템(GIS)을 활용해 국내 논 지역의 영농형 태양광 발전 적합성을 분석하고, 다양한 시나리오에 따른 잠재 설치용량을 평가했다. 개별 소재 및 소자에 대한 연구를 넘어 실제 에너지 기술의 활용 가능성과 보급 잠재량을 정량적으로 분석함으로써 재생에너지 시스템 및 에너지 전환 정책과의 연계를 모색했다.",
+     "desc_en": "Using geographic information systems, we analysed the suitability of the nation's paddy fields for agrivoltaics and evaluated installable capacity under several scenarios, connecting the research to renewable-energy systems and energy-transition policy.",
+     "journal": "Current Photovoltaic Research",
+     "title": "GIS-based Assessment of Nationwide Paddy-field Agrivoltaic Suitability and Scenario-based Installed-capacity Potential in South Korea",
+     "role": "corr"
+    }
+   ]
+  }
+ ],
+ "vision_title_ko": "NEEL의 연구 방향과 미래 비전",
+ "vision_title_en": "Where NEEL is heading",
+ "vision_ko": [
+  "2026년 NEEL 연구팀의 연구성과는 원자·나노 수준의 기초 소재 설계, 반응 메커니즘 이해, 기능성 전극 및 소자 개발, 에너지 시스템 구현으로 이어지는 연구의 확장성을 보여준다.",
+  "특히 고엔트로피 소재, 단일원자 활성점, 원자 결함, 표면·계면, 국소 화학환경 및 나노공간을 정밀하게 제어하는 첨단소재 설계 전략을 기반으로 전기화학적 에너지 변환과 저장 분야의 핵심 소재 원천기술 확보를 추진하고 있다.",
+  "앞으로 NEEL 연구팀은 실험적 소재 설계와 합성 기술, 고도화된 구조 및 반응 분석, 이론 계산과 인공지능 기반 소재 탐색 기술을 유기적으로 연계하는 연구를 확대해 나갈 계획이다.",
+  "이를 통해 소재의 구조와 기능 사이의 근본적인 상관관계를 이해하고, 실험과 데이터, 이론 및 인공지능이 함께 연결되는 첨단소재 연구 체계를 구축하고자 한다.",
+  "또한 성균나노과학기술원(SAINT)의 우수한 연구 인프라와 국내외 대학·연구기관 및 산업체의 공동연구 네트워크를 기반으로 기초과학적 연구성과를 미래 에너지 및 첨단산업에 필요한 핵심 원천기술로 발전시키고자 한다.",
+  "2026년의 연구성과는 함께 연구에 참여한 대학원생, 학부연구생, 박사후연구원, 연구교수, 졸업생 및 국내외 공동연구진의 지속적인 노력과 협력으로 이루어졌다. 그동안 연구팀의 발전을 위해 함께해 주신 모든 연구자와 공동연구기관에 감사드린다."
+ ],
+ "vision_en": [
+  "The results of 2026 show how far NEEL's research reaches, from atomic- and nanoscale materials design and mechanistic understanding to functional electrodes, devices and complete energy systems.",
+  "Building on precise control of high-entropy materials, single-atom sites, atomic defects, surfaces and interfaces, local chemical environments and nanospaces, the team is working to secure core materials technology for electrochemical energy conversion and storage.",
+  "NEEL will keep expanding research that connects experimental design and synthesis, advanced structural and reaction analysis, theoretical calculation and AI-based materials discovery.",
+  "The aim is a research system in which experiment, data, theory and artificial intelligence work together to explain how structure determines function.",
+  "With the research infrastructure of SAINT and a network of universities, institutes and companies in Korea and abroad, the team will develop fundamental results into core technologies for future energy and advanced industries.",
+  "The achievements of 2026 were made possible by the sustained effort of our graduate and undergraduate researchers, postdoctoral researchers, research professors, alumni and collaborators in Korea and abroad. We thank every researcher and partner institution who has been part of it."
+ ],
+ "note_ko": "2026년 12월 22일 기준. 게재 확정 논문 포함. 학술지 IF 및 JCR 순위는 연구실 홈페이지의 최신 2025 JCR 기준.",
+ "note_en": "As of December 22, 2026, including accepted papers. Impact Factors and JCR ranks follow JCR 2025, as listed on this website."
+}

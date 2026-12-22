@@ -107,13 +107,16 @@ def _merge_presentations(data, feed, ko2en, log):
 
     def on_site(title, year, month, first, pool, conf=None):
         t = _norm(title)
+        cn = _norm(_fix_conf(conf or ""))
         for st, full, d, fa, it in pool:
             if d[0] != year:
                 continue
             if conf and id(it) in conf_of and conf_of[id(it)] != conf:
                 continue
             if month and d[1] and abs(d[1] - month) > 1:
-                continue
+                # the sheet can carry a wrong month: the same title at the same named event is still one talk
+                if not (len(t) > 25 and t[:40] in full and len(cn) > 12 and cn in full):
+                    continue
             if len(t) > 25 and t[:40] in full:
                 return True
             r = difflib.SequenceMatcher(None, t, st).ratio()
@@ -143,7 +146,9 @@ def _merge_presentations(data, feed, ko2en, log):
         y, mo = int(t.get("year") or str(t["date"])[:4]), t.get("month")
         day = (_ym(t["date"]) or (0, 0, 0))[2]
         text = t.get("text") or ""
-        toks = _conf_tokens(text) - {"invited", "talk", "lecture", "seminar", "hydrogen"}
+        # words that only say "a university": two universities in one month are two talks
+        toks = _conf_tokens(text) - {"invited", "talk", "lecture", "seminar", "hydrogen", "university", "national", "department", "school", "institutes",
+                                     "science", "engineering", "technology", "advanced"}
         # already listed as the professor's talk that month: same day, or the same venue named
         dup = any(fa == "uksim" and d[0] == y and mo and d[1] == mo and ((day and d[2] == day) or (toks & set(full.split())))
                   for _, full, d, fa, it in index)
@@ -402,6 +407,13 @@ def _updates(data, feed, ko2en, log):
         if all(r.get("invited") for r in rows):  # the professor's own invited talk: listed below as a talk
             continue
         dates = sorted(str(r["date"]) for r in rows)
+        # the Google Site names the exact days of an event; the sheet only a (sometimes wrong) month
+        cn = _norm(conf)
+        for it in (it for y in data.get("presentations", {}).get("years", []) if str(y["year"]) == dates[0][:4] for it in y["items"]):
+            sd = _ym(it["text"]) if it.get("src") != "sheet" and len(cn) > 12 and cn in _norm(it["text"]) else None
+            if sd and sd[1]:
+                dates = ["%d.%02d" % (sd[0], sd[1])]
+                break
         cm = _ym(dates[0])
         winners = []
         toks = _conf_tokens(conf)
@@ -445,18 +457,18 @@ def _updates(data, feed, ko2en, log):
             ups.append({"date": ym, "kind": "talk", "text": "Prof. Uk Sim — " + body, "text_ko": "심욱 교수 — " + ko, "page": "presentation"})
     # 3) awards (conference awards already sit on their conference line)
     for a in data.get("awards", {}).get("items", []):
-        if not str(a.get("year", "")).startswith("2026") or a["num"] in conf_awards:
+        if str(a.get("year", ""))[:4] < SINCE[:4] or a["num"] in conf_awards:
             continue
         ym = _ym_str(a.get("date"), a.get("headline"), *(a.get("details") or []))
         if not ym or ym[:7] < SINCE:  # an award without a month may be from before the move: Awards page only
             continue
         h = re.sub(r"<[^>]+>", "", a["headline"])
-        ups.append({"date": ym or "2026", "kind": "academic" if a.get("category") == "academic" else "award", "text": h, "page": "award",
+        ups.append({"date": ym, "kind": "academic" if a.get("category") == "academic" else "award", "text": h, "page": "award",
                     "link": a.get("source", "")})
     # 4) journal covers
     for p in data.get("publications", {}).get("items", []):
-        if p.get("cover") and p.get("year") == 2026:
-            when = "2026.11" if "smll.202600060" in (p.get("doi") or "") else "2026"
+        if p.get("cover") and int(p.get("year") or 0) >= int(SINCE[:4]):
+            when = "2026.11" if "smll.202600060" in (p.get("doi") or "") else str(p["year"])
             t = re.sub(r"<[^>]+>", "", p.get("title") or "").strip('" ')
             ups.append({"date": when, "kind": "cover", "text": "Journal cover — %s: \"%s\"" % (p.get("journal"), t),
                         "text_ko": "%s 표지 선정 — \"%s\"" % (p.get("journal"), t), "page": "publication", "link": p.get("doi", ""), "num": p["num"]})
@@ -464,11 +476,15 @@ def _updates(data, feed, ko2en, log):
     for x in (data.get("news") or {}).get("press", []):
         if (x.get("date") or "")[:7].replace("-", ".") >= SINCE:
             ups.append({"date": x["date"].replace("-", "."), "kind": "press", "text": x["title"], "link": x.get("url", "")})
-    papers = [p for p in data.get("publications", {}).get("items", []) if p.get("year") == 2026]
+    by_year = {}
+    for p in data.get("publications", {}).get("items", []):
+        if int(p.get("year") or 0) >= int(SINCE[:4]):
+            c = by_year.setdefault(str(p["year"]), {"papers": 0, "covers": 0})
+            c["papers"] += 1
+            c["covers"] += 1 if p.get("cover") else 0
     order = {"conference": 1, "award": 2, "academic": 2, "talk": 3, "cover": 4, "press": 5}
     ups.sort(key=lambda u: (u["date"][:7] if len(u["date"]) >= 7 else u["date"] + ".00", u["date"], -order.get(u["kind"], 9)), reverse=True)
-    data.setdefault("news", {})["updates"] = {"since": SINCE, "items": ups, "papers_2026": len(papers),
-                                              "covers_2026": sum(1 for p in papers if p.get("cover"))}
+    data.setdefault("news", {})["updates"] = {"since": SINCE, "items": ups, "years": by_year}
     log("   feed → news updates %d" % len(ups))
 
 

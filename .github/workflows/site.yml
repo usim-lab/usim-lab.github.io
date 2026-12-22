@@ -102,6 +102,29 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python3 sync/metrics.py --max-age ${{ inputs.refresh_cites && '0' || '70' }}
+      - name: Year in review (Recap · Research Highlights)
+        # 연말 결산(data/yearend.js)을 자동으로 만듭니다: 12/1 초안 → 12/15 공개 → 1/31 까지 팝업·홈 배너 → 2/28 까지 뉴스 맨 위.
+        # 교수님 문서나 손으로 쓴 소개가 있으면 sync/yearend/<연도>.json 이 우선합니다. 그 밖의 달에는 아무것도 하지 않습니다.
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          I18N_TOKEN: ${{ secrets.I18N_TOKEN }}
+        run: python3 sync/yearend.py ${{ vars.AI_ENDPOINT != '' && format('--translate {0}/translate', vars.AI_ENDPOINT) || '' }}
+      - name: Remind to add the year-end story
+        # 12월에 그해의 sync/yearend/<연도>.json 이 없으면 알림 이슈를 한 번 엽니다. 없어도 Recap 은 자동으로 나갑니다.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          y=$(TZ=Asia/Seoul date +%Y); m=$(TZ=Asia/Seoul date +%m)
+          if [ "$m" = 12 ] && [ ! -f "sync/yearend/$y.json" ]; then
+            title="$y NEEL Recap — 12/15 자동 공개 예정"
+            n=$(gh issue list --repo "$GITHUB_REPOSITORY" --state all --search "\"$title\" in:title" --json number --jq length || echo 1)
+            if [ "${n:-1}" = 0 ]; then
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "홈페이지 기록으로 만든 $y 결산이 12월 15일에 자동 공개됩니다. 그대로 두셔도 됩니다.
+          교수님의 Research Highlights 문서가 있으면 README 의 '연말 Recap' 순서대로 넣으면 그 내용이 우선합니다."
+            fi
+          fi
       - name: Remind when a new JCR is out
         # JCR(Impact Factor)은 매년 6월 말에 나오고 무료 API 가 없어, data/jcr.js 를 1년에 한 번 갱신합니다
         # (sync/jcr_import.py 설명 참고). 7월 이후에도 작년 JCR 이면 이슈를 하나 열어 알립니다 (같은 이슈가 열려 있으면 다시 안 엶).
@@ -131,7 +154,7 @@ jobs:
         run: |
           git config user.name "neel-sync-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data assets/img sync/doi_map.json sync/cite_cache sync/feed.json sync/journal_map.json
+          git add -A data assets/img sync/doi_map.json sync/cite_cache sync/feed.json sync/journal_map.json sync/yearend
           if git diff --cached --quiet; then
             echo "no changes"
             exit 0
