@@ -108,15 +108,15 @@
 "pmc": "PMC13392698",
 "ok": false,
 "err": true,
-"at": "2026-12-19",
-"tries": 2
+"at": "2026-12-22",
+"tries": 3
 },
 "W7171735488": {
 "pmc": "PMC13555671",
 "ok": false,
 "err": true,
-"at": "2026-12-19",
-"tries": 2
+"at": "2026-12-22",
+"tries": 3
 },
 "W7216563721": {
 "pmc": "PMC13772217",
@@ -146,8 +146,8 @@
 "pmc": "PMC13376224",
 "ok": false,
 "err": true,
-"at": "2026-12-19",
-"tries": 2
+"at": "2026-12-22",
+"tries": 3
 },
 "W7221313015": {
 "pmc": "PMC13688566",
@@ -235,8 +235,8 @@
 "pmc": "PMC13480837",
 "ok": false,
 "err": true,
-"at": "2026-12-19",
-"tries": 2
+"at": "2026-12-22",
+"tries": 3
 },
 "W7213393705": {
 "pmc": "PMC13583560",
@@ -276,22 +276,26 @@
 "pmc": "PMC13427138",
 "ok": false,
 "err": true,
-"at": "2026-12-19",
-"tries": 2
+"at": "2026-12-22",
+"tries": 3
 },
 "W4411698689": {
 "pmc": "PMC12208212",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 2
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
 },
 "W4413201831": {
 "pmc": "PMC12376872",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 2
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1002/smll.202406539",
+"s": "Organic frameworks are crystalline porous materials with a high surface area, facilitating efficient transportation and storage.⟦113⟧ An overview of recent electrochemical biosensors employing metal–organic framework (MOF)- and covalent–organic framework (COF)-based materials is provided in Table 4.",
+"sec": "Electrochemical biosensors for influenza detection"
+}
+]
 },
 "W7164988038": {
 "pmc": "PMC13306083",
@@ -339,10 +343,9 @@
 },
 "W4413839265": {
 "pmc": "PMC12398558",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 2
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
 },
 "W4415716323": {
 "pmc": "PMC12612884",
@@ -410,10 +413,15 @@
 },
 "W7124872828": {
 "pmc": "PMC12861303",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 2
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1007/s42823-024-00781-7",
+"s": "CQDs, as nanomaterials with promising development prospects, have been confirmed by research to possess excellent antibacterial activity (⟦Jeong et al., 2024⟧).",
+"sec": "Antibacterial mechanisms of CQDs"
+}
+]
 },
 "W4411466434": {
 "pmc": "PMC12223810",
@@ -435,10 +443,20 @@
 },
 "W7252396453": {
 "pmc": "PMC13871294",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 1
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.apsusc.2025.162352",
+"s": "Consequently, multimetallic synergy has emerged as an effective strategy for optimizing intermediate adsorption energies, facilitating interfacial reconstruction, and balancing catalytic activity with structural stability.12–15 For example, Na incorporation into NiO/NiCo2O4 heterostructures has been used to tune phase composition, defect states and interfacial electronic properties for electrochemical water splitting⟦16⟧ Recent reviews have comprehensively summarized the advances in …",
+"sec": ""
+},
+{
+"d": "10.1016/j.desal.2026.120445",
+"s": "Such structurally heterogeneous regions may provide more diverse local coordination environments, while the crystalline domains may contribute to structural continuity and the disordered regions may offer greater local coordination flexibility.28–32 A related heterointerface design coupling NiFeP with amorphous NiFe-LDH has also been reported for alkaline and seawater electrolysis, illustrating the broader potential of combining distinct coordination environments in OER catalysts.⟦33⟧",
+"sec": ""
+}
+]
 },
 "W4405368924": {
 "pmc": "PMC11731352",
@@ -459,31 +477,27 @@
 },
 "W4417485256": {
 "pmc": "PMC12893275",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 1
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
 },
 "W4417064576": {
 "pmc": "PMC13210092",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 1
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
 },
 "W7213973296": {
 "pmc": "PMC13611665",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 1
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
 },
 "W4414756001": {
 "pmc": "PMC12752660",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 1
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
 },
 "W4404291185": {
 "pmc": "PMC11714146",
@@ -505,44 +519,672 @@
 },
 "W7225272876": {
 "pmc": "PMC13780446",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 1
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.jechem.2024.01.049",
+"s": "Recent studies have also demonstrated that defect engineering, heteroatom incorporation, and surface termination regulation can further improve active-site accessibility and intrinsic HER activity.⟦46,47⟧ These strategies highlight the potential of MXene-based hybrids as non-noble-metal electrocatalysts for hydrogen production.",
+"sec": "MXene-based hybrid for water electrolysis"
+}
+]
 },
 "W7167459888": {
 "pmc": "PMC13362547",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 1
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.20517/energymater.2023.67",
+"s": "Unlike the inert N≡N triple bond in N2, the relatively low bond energy of N=O bonds in nitrate allows easier activation and reduction, making NO3RR a more promising alternative to the nitrogen reduction reaction (NRR) for decentralized ammonia production [11,12,13,14,⟦15⟧].",
+"sec": "1. Introduction"
+}
+]
 },
 "W4411336152": {
 "pmc": "PMC12264862",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 1
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.20517/energymater.2023.67",
+"s": "⟦*⟧,* Other vanadium sulfide stoichiometries have been less explored for the NO3RR and remain an area of opportunity.",
+"sec": "Introduction"
+}
+]
 },
 "W7152629101": {
 "pmc": "PMC13170277",
-"ok": false,
-"err": true,
-"at": "2026-12-19",
-"tries": 1
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
 },
 "W7213352641": {
 "pmc": "PMC13578993",
 "ok": false,
 "err": true,
-"at": "2026-12-19",
-"tries": 1
+"at": "2026-12-22",
+"tries": 2
 },
 "W4417144515": {
 "pmc": "PMC13394229",
 "ok": false,
 "err": true,
-"at": "2026-12-19",
+"at": "2026-12-22",
+"tries": 2
+},
+"W4392354854": {
+"pmc": "PMC10941191",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.matlet.2023.135593",
+"s": "As compared with other materials available in the literature (see Table S5, in SI), our bifunctional NiO-1.0@CNTR electrode exhibited a promising OWS potential (E10 of ∼1.81 V), with the minimal loading of the NiO QD catalyst (≈83 μg/cm2 only), which is comparable to the E10 values reported in other single (transition) metal-based bifunctional catalysts with at least 1 order of magnitude higher “catalyst loading”,10,14,15,44−46,55−61 such as NiO nanosheets (NSs) on a nickel foam or NF (E3 > 1.8 …",
+"sec": "Results and Discussion"
+},
+{
+"d": "10.1016/j.matlet.2023.135593",
+"s": "A comparative study10,13−16,43,44,47,55,56,⟦59⟧−66 of current (or potential) retention over time, as reported in a previous literature, is shown in Figure 6e, which indicates the superior nature of our electrodes in terms of long-standing stability for OWS application.",
+"sec": "Results and Discussion"
+}
+]
+},
+"W7124291688": {
+"pmc": "PMC12915225",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.20517/energymater.2023.66",
+"s": "Still, their full potential is limited by poor oxygen mass transport, slow kinetics in oxygen evolution and reduction reactions (OER and ORR), low conductivity, and insufficient nano-microstructural design.4,7,⟦10⟧ The air cathode is a major challenge, often causing high overpotentials and low round-trip efficiency.",
+"sec": "Introduction"
+}
+]
+},
+"W7160392633": {
+"pmc": "PMC13191711",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4412499951": {
+"pmc": "PMC12277402",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4414338560": {
+"pmc": "PMC12444307",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4404189684": {
+"pmc": "PMC11714166",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W7154966286": {
+"pmc": "PMC13335566",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1002/agt2.430",
+"s": "However, although MoSe2 typically exhibits the desired HER performance, its inherent OER activity in a single‐cell system remains insufficient, which limits its anode efficiency when paired with high‐performance cathodes (e.g., Pt/C); thus, there is a crucial need for interface engineering strategies [27, ⟦28⟧].",
+"sec": "Introduction"
+}
+]
+},
+"W4414922979": {
+"pmc": "PMC12752562",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4414987060": {
+"pmc": "PMC12511424",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1007/s43207-023-00331-3",
+"s": "Moreover, it has found widespread application across multiple engineering disciplines and industries as a stable lubricant for computer hard drives in electronics, as a working fluid in vacuum pumps within the chemical sector, in uranium enrichment processes in the nuclear industry, and the mechanics of aerospace systems used in aviation and space exploration10–⟦15⟧.",
+"sec": "Introduction"
+}
+]
+},
+"W4414614488": {
+"pmc": "PMC12697910",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4398197675": {
+"pmc": "PMC11111681",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1021/acsami.3c07947",
+"s": "Meanwhile, the peaks at 933.5 and 953.3 eV were attributed to Cu(II) (Supplementary Fig. 5B)⟦28⟧, indicating the co-presence of Cu(II) and Cu(I) in the Cu2-xSe NPs.",
+"sec": "Results"
+}
+]
+},
+"W4391847332": {
+"pmc": "PMC11504602",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1021/acsami.2c05653",
+"s": "As one of the most fundamental industrial products, ammonia (NH3) is not only an indispensable chemical in fertilizer, medicine, dye, and other industries but also an important carbon-free energy storage medium.1−3 Currently, the predominant method of NH3 synthesis, the Haber–Bosch process, requires extreme reaction conditions of high temperature (400–500 °C) and high pressure (150–300 bar) with only 10–20% conversion efficiency.4−6 It is reported that the annual energy consumption for NH3 …",
+"sec": "Introduction"
+},
+{
+"d": "10.1021/acsami.3c07947",
+"s": "As one of the most fundamental industrial products, ammonia (NH3) is not only an indispensable chemical in fertilizer, medicine, dye, and other industries but also an important carbon-free energy storage medium.1−3 Currently, the predominant method of NH3 synthesis, the Haber–Bosch process, requires extreme reaction conditions of high temperature (400–500 °C) and high pressure (150–300 bar) with only 10–20% conversion efficiency.4−6 It is reported that the annual energy consumption for NH3 …",
+"sec": "Introduction"
+}
+]
+},
+"W4415351837": {
+"pmc": "PMC12715625",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1021/acsami.3c07947",
+"s": "Dual plasmonic heteronanostructures composed of noble metals and semiconductors are receiving increasing scientific attention, partly due to their intriguing optical properties arising from plasmonic coupling. *−* * * * Particularly, heterostructures comprising Au NPs and vacancy-doped copper chalcogenides (Cu2‑xE, x > 0, E = S, Se, Te) are known for harnessing the phenomenon of the attractive localized surface plasmon resonance (LSPR) and possess great potential for enhancing the light-driven …",
+"sec": "Background"
+}
+]
+},
+"W7163184933": {
+"pmc": "PMC13288392",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1021/acsami.3c07947",
+"s": "The lithium-mediated route for NH3 synthesis has been successfully demonstrated by using strict N2 isotopic controls to eliminate contaminants, confirming that Li in its reduced metallic form has a high affinity for NRR conversion under ambient conditions. *,* However, most of the available reports on Li-mediated NRR are under single-digit or lower current densities, *−* * ⟦*⟧ * * * * which raises concerns about the reliability of the claimed performances toward commercial applications as these …",
+"sec": "Introduction"
+}
+]
+},
+"W4397042543": {
+"pmc": "PMC11267354",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W7148341933": {
+"pmc": "PMC13074961",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.jechem.2023.09.007",
+"s": "To overcome these issues, researchers have enhanced the photocatalytic performance of ZnO through various strategies, including elemental doping [31,⟦32⟧,33], noble metal deposition [34,35,36] and morphology control [37,38].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4407038023": {
+"pmc": "PMC11947998",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W7171806648": {
+"pmc": "PMC13424070",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1002/aenm.202301918",
+"s": "This electronic structure reconstruction can effectively optimize the adsorption strength of the active sites for reaction intermediates, significantly lowering the energy barrier of the ORR or OER, and improving catalytic activity and selectivity [⟦78⟧].",
+"sec": "Strategies for Improving Performance of COF-Based Electrocatalysts"
+}
+]
+},
+"W4404756219": {
+"pmc": "PMC11643343",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1002/aenm.202301918",
+"s": "Furthermore, the synergy between COFs and nanomaterials—such as metal nanoparticles or carbon-based materials—introduces additional active sites, optimizes electron transfer pathways, and significantly improves the conductivity and catalytic performance [⟦31⟧].",
+"sec": "2. Application Prospects of COF-Based Nanocomposite Catalysts"
+}
+]
+},
+"W4405279486": {
+"pmc": "PMC11792050",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4390374715": {
+"pmc": "PMC10848706",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1039/d3qm00291h",
+"s": "NiSe2, a typical transition metal selenide with good electrical conductivity,⟦25⟧ chemical stability, and relatively weak oxophilicity,26,27 has been adopted to gradually replace the commercial carbon black supports to anchor Ru nanocrystals, denoted as Ru/NiSe2/C-X (where X = 10, 20, 30, or 80, representing the mass percent of NiSe2 in the catalysts).",
+"sec": "Introduction"
+},
+{
+"d": "10.1016/j.cej.2023.142314",
+"s": "The peaks of Ni 2p at around 856.3 eV and 873.8 eV are still perceptible,⟦39⟧ and the extra peak at ∼862.5 eV is the F KLL due to the existence of perfluorinated sulfonic acid resin from the Nafion binder (Fig. S13c†).",
+"sec": "Results and discussion"
+}
+]
+},
+"W7128726988": {
+"pmc": "PMC12946991",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4392648935": {
+"pmc": "PMC10981096",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.rser.2023.113227",
+"s": "This is greatly beneficial for applications like water purification in remote communities.4 In addition, H2O2 production at one electrode can be combined with other reactions at the counter electrode to provide dual product streams of value-added chemicals in a modular fashion.⟦5⟧,⟦6⟧,⟦7⟧,⟦8⟧",
+"sec": "Introduction"
+},
+{
+"d": "10.1016/j.cej.2023.142314",
+"s": "This is greatly beneficial for applications like water purification in remote communities.4 In addition, H2O2 production at one electrode can be combined with other reactions at the counter electrode to provide dual product streams of value-added chemicals in a modular fashion.⟦5⟧,⟦6⟧,⟦7⟧,⟦8⟧",
+"sec": "Introduction"
+},
+{
+"d": "10.1039/d3qm00291h",
+"s": "This is greatly beneficial for applications like water purification in remote communities.4 In addition, H2O2 production at one electrode can be combined with other reactions at the counter electrode to provide dual product streams of value-added chemicals in a modular fashion.⟦5⟧,⟦6⟧,⟦7⟧,⟦8⟧",
+"sec": "Introduction"
+},
+{
+"d": "10.1039/d1en00529d",
+"s": "This is greatly beneficial for applications like water purification in remote communities.4 In addition, H2O2 production at one electrode can be combined with other reactions at the counter electrode to provide dual product streams of value-added chemicals in a modular fashion.⟦5⟧,⟦6⟧,⟦7⟧,⟦8⟧",
+"sec": "Introduction"
+}
+]
+},
+"W4411786099": {
+"pmc": "PMC12499478",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4413180381": {
+"pmc": "PMC12380823",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.jcis.2023.06.184",
+"s": "Statistical analysis confirmed that PCL/PDA and PCL/PDA/Cu scaffolds exhibited significantly higher weight loss than pure PCL (P < 0.05), but no significant difference was observed between PCL/PDA and PCL/PDA/Cu (⟦Kim et al., 2023⟧).",
+"sec": "3 Results and discussions"
+},
+{
+"d": "10.1016/j.jcis.2023.06.184",
+"s": "The rapid release of copper ions effectively inhibit bacterial proliferation; however, in a neutral environment, copper ions are gradually released, facilitating osteoblast proliferation and differentiation (⟦Kim et al., 2023⟧).",
+"sec": "3 Results and discussions"
+}
+]
+},
+"W4394821614": {
+"pmc": "PMC11050635",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.jcis.2023.06.184",
+"s": "Polydopamine is a highly biocompatible bioinspired material that incorporates many functional groups such as catechol, amine, and imine that can be used to bind specific molecules or to load transition metal ions [⟦10⟧,11,12,13].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4393163880": {
+"pmc": "PMC11012934",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.jcis.2023.06.184",
+"s": "Similarly, electrocatalytic methods for hydrogen production, while efficient, face drawbacks such as energy consumption and the production of economically less viable by-products, hindering their extensive development [9,10,11,⟦12⟧,13].",
+"sec": "1. Introduction"
+}
+]
+},
+"W7237183701": {
+"pmc": "PMC13844528",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.jcis.2023.06.184",
+"s": "CuPDA nanozymes were synthesized via a one-pot co-assembly strategy based on the oxidative self-polymerization of dopamine under mildly alkaline aqueous conditions coupled with in-situ coordination of copper ions ⟦[33]⟧.",
+"sec": "Results and discussion"
+}
+]
+},
+"W4404629259": {
+"pmc": "PMC11584092",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1002/cnma.202300092",
+"s": "Nanomaterials have pivotal features, paving the way for several advances in biomedical applications [3–⟦8⟧].",
+"sec": "Introduction"
+}
+]
+},
+"W4403902209": {
+"pmc": "PMC11566681",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.3389/fchem.2023.1178787",
+"s": "Nowadays BPs consist of two separate plates (anode and cathode) which are firmly coupled to each other [⟦59⟧].",
+"sec": "Introduction"
+}
+]
+},
+"W7125504205": {
+"pmc": "PMC12903856",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4391385903": {
+"pmc": "PMC10856751",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.cej.2023.142314",
+"s": "Electronic structure regulation by doping heterogeneous elements is a beneficial method to enhance the electrocatalytic performance of nickel-based or cobalt-based phosphides [22,23,24,25,⟦26⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W7203754521": {
+"pmc": "PMC13821479",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4414806600": {
+"pmc": "PMC13424181",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.rser.2023.113227",
+"s": "Among various production methods, water electrolysis stands out for its ability to generate high-purity hydrogen using green electricity [[5], [6], [7], ⟦[8]⟧, [9]].",
+"sec": "Introduction"
+}
+]
+},
+"W4403873372": {
+"pmc": "PMC11559037",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.rser.2023.113227",
+"s": "[94,⟦95⟧] Various feedstocks, such as methanol, ethanol, glycerol, aldehydes, amines, and urea, have been used as alternative electron donors for the OER during the electrolysis process.",
+"sec": "Functional electrodes with yolk-shell nanostructures for various electrochemical processes"
+}
+]
+},
+"W4412160367": {
+"pmc": "PMC12291086",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.rser.2023.113227",
+"s": "Water electrolysis is a key technology in the production of green hydrogen, a clean fuel with potential to drive industries such as transportation, manufacturing, and energy storage to carbon-free alternatives. *,⟦*⟧ When driven by renewable energy sources such as wind or solar power, this technology produces hydrogen without emitting any greenhouse gases, which makes it appealing for sustainability initiatives.",
+"sec": "Introduction"
+}
+]
+},
+"W4413926939": {
+"pmc": "PMC12429316",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.rser.2023.113227",
+"s": "However, the sluggish reaction kinetics and substantial overpotential associated with HER substantially limit the catalytic efficiency of water electrolysis systems [19,⟦20⟧,21,22].",
+"sec": "1. Introduction"
+}
+]
+},
+"W7117156471": {
+"pmc": "PMC12910535",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1016/j.rser.2023.113227",
+"s": "However, the widespread adoption of water electrolyzer technologies remains limited due to their high energy requirements, primarily due to the sluggish kinetics and significant overpotential associated with the oxygen evolution reaction (OER) at the anode, which accounts for approximately 90% of the electrical energy consumption in water electrolysis [⟦5⟧, 6, 7].",
+"sec": "Introduction"
+}
+]
+},
+"W4400177459": {
+"pmc": "PMC11370267",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W7165111448": {
+"pmc": "PMC13397148",
+"ok": false,
+"err": true,
+"at": "2026-12-22",
 "tries": 1
+},
+"W4390910709": {
+"pmc": "PMC10792155",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1021/acsami.2c05653",
+"s": "Ammonia (NH3), as an important inorganic chemical, is not only widely used in industrial manufacture such as fertilizer, plastics and refrigerants, but also in the field of energy storage and conversion, especially the hydrogen storage [1–⟦3⟧].",
+"sec": "Introduction"
+},
+{
+"d": "10.3389/fchem.2023.1122150",
+"s": "Ammonia (NH3), as an important inorganic chemical, is not only widely used in industrial manufacture such as fertilizer, plastics and refrigerants, but also in the field of energy storage and conversion, especially the hydrogen storage [1–⟦3⟧].",
+"sec": "Introduction"
+},
+{
+"d": "10.1016/j.jcis.2022.11.052",
+"s": "Electrocatalytic N2 reduction (ENRR) can directly use N2 and ultrapure water as raw materials to realize NH3 production when powered by electricity, which has become the most promising substitute for the energy-intensive H-B process [10–⟦13⟧].",
+"sec": "Introduction"
+},
+{
+"d": "10.1007/s41918-023-00186-6",
+"s": "However, the extremely low Faradic efficiency and NH3 yield are still far away from the requirements of practical applications due to the high bond energy of N≡N and the drastic competitive hydrogen evolution reaction (HER) [14–⟦17⟧].",
+"sec": "Introduction"
+},
+{
+"d": "10.1007/s43207-021-00142-4",
+"s": "The key to solve these problems is to design and fabricate electrocatalysts with high ENRR selectivity and activity but inert HER activity [18–⟦20⟧].",
+"sec": "Introduction"
+},
+{
+"d": "10.1021/acsami.2c05653",
+"s": "The inset shows the chromogenic reaction of the indicator with N2H4·H2O. g NH3 yields and FEs of Sn@Ti2CTX/Ti2SnC–V at − 0.4 V (vs. RHE) in various electrolytes. h NH3 yield and FE diagram of different Sn- and MXene-based ENRR catalysts [1–⟦12⟧]. i NH3 yields and FEs of Sn@Ti2CTX/Ti2SnC–V, Sn@Ti2SnC and CC in N2- saturated 0.1 M Na2SO4 electrolyte at corresponding potentials",
+"sec": "Results and Discussion"
+},
+{
+"d": "10.3389/fchem.2023.1122150",
+"s": "The inset shows the chromogenic reaction of the indicator with N2H4·H2O. g NH3 yields and FEs of Sn@Ti2CTX/Ti2SnC–V at − 0.4 V (vs. RHE) in various electrolytes. h NH3 yield and FE diagram of different Sn- and MXene-based ENRR catalysts [1–⟦12⟧]. i NH3 yields and FEs of Sn@Ti2CTX/Ti2SnC–V, Sn@Ti2SnC and CC in N2- saturated 0.1 M Na2SO4 electrolyte at corresponding potentials",
+"sec": "Results and Discussion"
+},
+{
+"d": "10.1016/j.jcis.2022.11.052",
+"s": "Last but not least, according to the results of the contact angle test (Fig. 4c), both of two samples loaded on the carbon cloth are hydrophobic, that can effectively prevent water molecules from contacting with active sites for inhibiting HER, thus further accelerating the ENRR process [⟦13⟧, 71].",
+"sec": "Results and Discussion"
+}
+]
+},
+"W4403046624": {
+"pmc": "PMC12271991",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.3389/fchem.2023.1122150",
+"s": "The multi‐step reaction produces some undesired intermediates, which may reduce the efficiency of ammonia production and affect its yield significantly.[ 40, 41, 42, 43, ⟦44⟧ ] Catalysts without a specific interaction mechanism may produce unwanted side products by reacting with intermediates.[ 45 ] To address the problem of a regulated or guided mechanism, the research focus shifted to the use of single atom catalysts (SACs) for NRA.",
+"sec": "Introduction"
+}
+]
+},
+"W4401248641": {
+"pmc": "PMC11565284",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1021/acsami.2c05653",
+"s": "Additionally, zinc (Zn) is stable, abundant, and demonstrates excellent catalytic activity, making it a desirable choice for ENRR.11,12 Recently, transition metal chalcogenides have gained remarkable attention as alternative materials to diverse applications primarily due to their versatile covalent bonding and structural properties.13−⟦16⟧ Tellurides have garnered significant interest due to their unique properties,17 leading to their extensive exploration in diverse electrochemical …",
+"sec": "Introduction"
+},
+{
+"d": "10.3389/fchem.2023.1122150",
+"s": "Additionally, zinc (Zn) is stable, abundant, and demonstrates excellent catalytic activity, making it a desirable choice for ENRR.11,12 Recently, transition metal chalcogenides have gained remarkable attention as alternative materials to diverse applications primarily due to their versatile covalent bonding and structural properties.13−⟦16⟧ Tellurides have garnered significant interest due to their unique properties,17 leading to their extensive exploration in diverse electrochemical …",
+"sec": "Introduction"
+}
+]
+},
+"W4410346046": {
+"pmc": "PMC12112505",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1007/s41918-023-00186-6",
+"s": "This leads to the formation and desorption of the second NH3 molecule, leaving behind the clean metal nitride catalyst [⟦231⟧], as observed for A–Mn–N (A = Li, K, Fe or Co) materials [232].",
+"sec": "5. Elementary Reaction Mechanisms and Reactant–Product Pairs for the Nitrogen Reduction Re"
+},
+{
+"d": "10.1007/s41918-023-00186-6",
+"s": "This is followed by H2 adsorption (c), in line with the mechanistic description reported by Jesudass et al. [⟦231⟧].",
+"sec": "5. Elementary Reaction Mechanisms and Reactant–Product Pairs for the Nitrogen Reduction Re"
+}
+]
+},
+"W7164642831": {
+"pmc": "PMC13452560",
+"ok": false,
+"err": true,
+"at": "2026-12-22",
+"tries": 1
+},
+"W7166588127": {
+"pmc": "PMC13432653",
+"ok": false,
+"err": true,
+"at": "2026-12-22",
+"tries": 1
+},
+"W4407371559": {
+"pmc": "PMC12087785",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4411378539": {
+"pmc": "PMC12178138",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1007/s41918-023-00186-6",
+"s": "While numerous methods exist for cleaving the highly stable N <svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.0\" width=\"23.636364pt\" height=\"16.000000pt\" viewBox=\"0 0 23.636364 16.000000\" preserveAspectRatio=\"xMidYMid meet\"><metadata> Created by potrace 1.16, written by Peter Selinger 2001-2019 </metadata><g transform=\"translate(1.000000,15.000000) scale(0.015909,-0.015909)\" fill=\"currentColor\" stroke=\"none\"><path d=\"M80 600 l0 -40 600 0 600 0 0 40 0 40 -600 0 -600 0 0 -40z M80 440 l0 -40 …",
+"sec": "Introduction"
+}
+]
+},
+"W4395048705": {
+"pmc": "PMC11075086",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4324145398": {
+"pmc": "PMC10043228",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1039/d1en00529d",
+"s": "One factor that limits hydrogen production from water splitting is the sluggish kinetics and high thermodynamic energy barrier in the form of overpotential energy (⟦Choi et al., 2021⟧; Wang et al., 2021).",
+"sec": "1 Introduction"
+},
+{
+"d": "10.1002/admt.202200882",
+"s": "Moreover, heterostructuring could promote single-metal oxide catalysts and reduce the noble metal loading amount (⟦Kim et al., 2022⟧).",
+"sec": "3 Current progress on mixed metal oxide electrocatalysts for the HER"
+},
+{
+"d": "10.1021/acssuschemeng.1c06514",
+"s": "The charge transfer induced from the interfaces enables weakened reactant adsorption, hence preventing surface poisoning from the bonded reactants (⟦Janani et al., 2022⟧; ⟦Surendran et al., 2022⟧), resulting in easier hydrogen adsorption and desorption.",
+"sec": "3 Current progress on mixed metal oxide electrocatalysts for the HER"
+},
+{
+"d": "10.1002/admt.202200572",
+"s": "The charge transfer induced from the interfaces enables weakened reactant adsorption, hence preventing surface poisoning from the bonded reactants (⟦Janani et al., 2022⟧; ⟦Surendran et al., 2022⟧), resulting in easier hydrogen adsorption and desorption.",
+"sec": "3 Current progress on mixed metal oxide electrocatalysts for the HER"
+}
+]
+},
+"W7118311287": {
+"pmc": "PMC12824718",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4402854536": {
+"pmc": "PMC11477529",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4413408891": {
+"pmc": "PMC12520563",
+"ok": true,
+"at": "2026-12-22",
+"ctx": []
+},
+"W4404329118": {
+"pmc": "PMC11598407",
+"ok": true,
+"at": "2026-12-22",
+"ctx": [
+{
+"d": "10.1002/admt.202200572",
+"s": "In recent years, metal oxide-based HER electrocatalysts have been developed, which can be broadly classified into single metal oxides [175], bimetallic oxides [176], perovskite oxides [177,178,179,180], and oxide hybrids containing oxides [181,182,183,184,⟦185⟧,186,187].",
+"sec": "4. Classifications of Electrospun Micro/Nanofiber-Based Electrocatalysts"
+}
+]
 }
 }
