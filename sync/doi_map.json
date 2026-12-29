@@ -1,6 +1,13 @@
 {
  "_about": "DOIs for papers that have none on the Google Site (sync/citations.py). Edit by hand: doi \"\" = no DOI, lock true = keep as is. A DOI on the Google Site wins.",
  "items": {
+  "operatingpotentialwindowengineeringenablesenergyefficientnitratetoammoniaconversionoverqua": {
+   "num": 168,
+   "title": "Operating-Potential-Window Engineering Enables Energy-Efficient Nitrate-to-Ammonia Conversion over Quaternary CoNiCuRu/MWCNT",
+   "doi": "",
+   "how": "none",
+   "tried": "2026-12-29"
+  },
   "multielementcooperationinahighentropyspineloxideenablesbifunctionalnitratereductionandoxyg": {
    "num": 167,
    "title": "Multielement Cooperation in a High-Entropy Spinel Oxide Enables Bifunctional Nitrate Reduction and Oxygen Evolution",

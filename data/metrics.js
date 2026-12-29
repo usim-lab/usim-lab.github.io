@@ -3,6 +3,7 @@ window.NEEL_METRICS = {
  "updated": "2026-12-27T12:50:07+00:00",
  "source": "OpenAlex (CC0) · ORCID · rankless.org",
  "papers": {
+  "168": "1613-6810",
   "167": "1613-6810",
   "166": "1738-8090",
   "165": "1616-301X",
