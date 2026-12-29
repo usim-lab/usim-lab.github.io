@@ -5144,6 +5144,30 @@
   "awards": [
    {
     "year": 2026,
+    "date": "2026.12.29",
+    "recipient": "Uk Sim",
+    "category": "pi",
+    "headline": "Uk Sim. 2026 Asia-Pacific Academic Award (Grand Prize), 2026.12.29, Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+    "headline_ko": "심욱 교수, 2026 아시아·태평양 학술상(Asia-Pacific Academic Award) 대상 — 아·태 유네스코협회연맹",
+    "images": [
+     "assets/img/award-2026-apaa-uksim.jpg"
+    ],
+    "note": "certificate No. 260031 (user, 2026-12-29); birth date masked in the photo"
+   },
+   {
+    "year": 2026,
+    "date": "2026.12.29",
+    "recipient": "Jinuk Choi",
+    "category": "research",
+    "headline": "Jinuk Choi. 2026 Asia-Pacific Emerging Scientist Award (Grand Prize), 2026.12.29, Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+    "headline_ko": "최진욱, 2026 아시아·태평양 신진과학자상(Asia-Pacific Emerging Scientist Award) 대상 — 아·태 유네스코협회연맹",
+    "images": [
+     "assets/img/award-2026-apesa-jinukchoi.jpg"
+    ],
+    "note": "certificate No. 260030 (user, 2026-12-29); birth date masked in the photo"
+   },
+   {
+    "year": 2026,
     "date": "2026.11",
     "recipient": "Seonghyeon Park",
     "category": "academic",
@@ -5164,6 +5188,25 @@
   ],
   "articles": [
    {
+    "date": "2026-12-29",
+    "title": "심욱 교수·최진욱 박사과정생, 2026 아시아·태평양 학술상·신진과학자상 대상 수상",
+    "images": [
+     "assets/img/award-2026-apaa-uksim.jpg",
+     "assets/img/award-2026-apesa-jinukchoi.jpg"
+    ],
+    "body": [
+     "심욱 교수와 최진욱 박사과정생이 2026년 12월 29일 아시아·태평양지역 유네스코협회연맹(AFUCA)이 수여하는 상을 나란히 받았습니다. 심욱 교수는 ‘2026 아시아·태평양 학술상(Asia-Pacific Academic Award)’ 대상을, 최진욱 박사과정생은 ‘2026 아시아·태평양 신진과학자상(Asia-Pacific Emerging Scientist Award)’ 대상을 수상했습니다.",
+     "연맹은 상장에서 두 사람의 뛰어난 학문적·과학적 성과와 함께, 교육·과학·문화와 지속가능한 발전에 기여한 공로를 수상 이유로 밝혔습니다.",
+     "최진욱 박사과정생은 지난해 한국유네스코협회연맹의 ‘2025 젊은과학자상’ 대상에 이어 다시 상을 받았습니다. 하루 전인 12월 28일에는 공동 제1저자로 참여한 질산염–암모니아 전환 촉매(CoNiCuRu/MWCNT) 논문이 국제 학술지 Small에 게재 승인되기도 했습니다.",
+     "아시아·태평양지역 유네스코협회연맹은 1974년 일본에서 설립된 국제 민간단체로, 한국을 비롯한 14개국이 참여하고 있습니다. 연맹은 같은 날 올해 새로 제정한 ‘2026 아·태 평화상’ 대상도 수여했습니다 (<a href=\"https://www.hankyung.com/article/202612297988i\" target=\"_blank\" rel=\"noopener\">한국경제 보도</a>)."
+    ],
+    "source": "https://www.hankyung.com/article/202612297988i",
+    "source_ko": "관련 보도 · 한국경제(아·태 평화상) →",
+    "source_en": "Related coverage · Hankyung (Peace Award, Korean) →",
+    "src": "seed",
+    "note": "the Hankyung article reports the federation's Peace Award of the same day (another recipient); it does not name the lab"
+   },
+   {
     "date": "2026-07-23",
     "title": "심욱 교수, 성균관대 총장단 태국 방문 동행 — SAINT·NANOTEC 연구협력 MOU 체결, 초청강연",
     "images": [
@@ -5179,6 +5222,23 @@
     ],
     "source": "https://www.spressnews.com/news/articleView.html?idxno=138542",
     "src": "seed"
+   }
+  ],
+  "publications": [
+   {
+    "date": "2026-12-28",
+    "year": 2026,
+    "journal": "Small",
+    "publisher": "Wiley",
+    "accepted": true,
+    "src": "seed",
+    "title": "Operating-Potential-Window Engineering Enables Energy-Efficient Nitrate-to-Ammonia Conversion over Quaternary CoNiCuRu/MWCNT",
+    "authors": "Jinuk Choi†, Gyoung Hwa Jeong†, Youngtak Kim†, Hyojung Lim, Bastien Descos, Taegyeong Kim, Yong Joo Choi, Sathya Sheela Subramanian, Dae Jun Moon, Hyacinthe Randriamahazaka*, Geun Ho Gu*, and Uk Sim*",
+    "impact": "",
+    "ack": [
+     "RS-2026-25491959, RS-2026-25501632 (<b>NRL</b>), RS-2026-25554569 (<b>성균관대 글로컬랩</b>), RS-2025-24873259 (<b>개척</b>), RS-2024-00429941 (<b>외부</b>)"
+    ],
+    "note": "accepted 2026-12-28 by Small (user, 2026-12-29). Drops out by itself once the Google Site lists the same title; the DOI is filled from sync/doi_map.json when it is published"
    }
   ]
  }

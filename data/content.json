@@ -44433,11 +44433,11 @@
   }
  ],
  "publications": {
-  "header": "2026 (28 In preparation, 30 Submitted, 167-141 Accepted)",
+  "header": "2026 (28 In preparation, 30 Submitted, 168-141 Accepted)",
   "groups": [
    {
     "year": 2026,
-    "label": "2026 (28 In preparation, 30 Submitted, 167-141 Accepted)"
+    "label": "2026 (28 In preparation, 30 Submitted, 168-141 Accepted)"
    },
    {
     "year": 2025,
@@ -44473,6 +44473,34 @@
    }
   ],
   "items": [
+   {
+    "num": 168,
+    "images": [],
+    "group": 2026,
+    "authors": "Jinuk Choi†, Gyoung Hwa Jeong†, Youngtak Kim†, Hyojung Lim, Bastien Descos, Taegyeong Kim, Yong Joo Choi, Sathya Sheela Subramanian, Dae Jun Moon, Hyacinthe Randriamahazaka*, Geun Ho Gu*, and Uk Sim*",
+    "title": "Operating-Potential-Window Engineering Enables Energy-Efficient Nitrate-to-Ammonia Conversion over Quaternary CoNiCuRu/MWCNT",
+    "title_html": "\"Operating-Potential-Window Engineering Enables Energy-Efficient Nitrate-to-Ammonia Conversion over Quaternary CoNiCuRu/MWCNT\"",
+    "journal_html": "<b><i>Small</i></b><i>, 2026, Accepted</i>",
+    "journal_text": "Small, 2026, Accepted",
+    "journal": "Small",
+    "year": 2026,
+    "doi": "",
+    "pdf": "",
+    "links": [],
+    "impact": "",
+    "accepted": true,
+    "in_press": false,
+    "publisher": "Wiley",
+    "ack": [
+     "RS-2026-25491959, RS-2026-25501632 (<b>NRL</b>), RS-2026-25554569 (<b>성균관대 글로컬랩</b>), RS-2025-24873259 (<b>개척</b>), RS-2024-00429941 (<b>외부</b>)"
+    ],
+    "notes": [],
+    "news": [],
+    "cover": false,
+    "extra_html": [],
+    "src": "seed",
+    "date": "2026-12-28"
+   },
    {
     "num": 167,
     "images": [],
@@ -49768,8 +49796,8 @@
    }
   ],
   "in_prep_link": "https://sites.google.com/view/uksim/publicationin-prep",
-  "count": 167,
-  "max_num": 167
+  "count": 168,
+  "max_num": 168
  },
  "covers": [
   "assets/img/a10ce7cf48e6.jpg",
@@ -55311,6 +55339,36 @@
  "awards": {
   "items": [
    {
+    "num": 77,
+    "year": "2026",
+    "headline": "Uk Sim. 2026 Asia-Pacific Academic Award (Grand Prize), 2026.12.29, Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+    "headline_html": "<b>Uk Sim. 2026 Asia-Pacific Academic Award (Grand Prize), 2026.12.29, Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)</b>",
+    "details": [],
+    "images": [
+     "assets/img/award-2026-apaa-uksim.jpg"
+    ],
+    "recipient": "Uk Sim",
+    "src": "seed",
+    "date": "2026.12.29",
+    "category": "pi",
+    "headline_ko": "심욱 교수, 2026 아시아·태평양 학술상(Asia-Pacific Academic Award) 대상 — 아·태 유네스코협회연맹"
+   },
+   {
+    "num": 76,
+    "year": "2026",
+    "headline": "Jinuk Choi. 2026 Asia-Pacific Emerging Scientist Award (Grand Prize), 2026.12.29, Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+    "headline_html": "<b>Jinuk Choi. 2026 Asia-Pacific Emerging Scientist Award (Grand Prize), 2026.12.29, Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)</b>",
+    "details": [],
+    "images": [
+     "assets/img/award-2026-apesa-jinukchoi.jpg"
+    ],
+    "recipient": "Jinuk Choi",
+    "src": "seed",
+    "date": "2026.12.29",
+    "category": "research",
+    "headline_ko": "최진욱, 2026 아시아·태평양 신진과학자상(Asia-Pacific Emerging Scientist Award) 대상 — 아·태 유네스코협회연맹"
+   },
+   {
     "num": 75,
     "year": "2026",
     "headline": "Seonghyeon Park. 1st Place, Thesis Submission Qualification Exam (TSQE), 2026 Fall, Dept. of Nano Science and Technology, SKKU",
@@ -55321,7 +55379,8 @@
     "src": "seed",
     "date": "2026.11",
     "category": "academic",
-    "source": "https://saint.skku.edu/05_03/472"
+    "source": "https://saint.skku.edu/05_03/472",
+    "headline_ko": "박성현, 나노과학기술학과 논문제출자격시험(TSQE) 2026학년도 2학기 1위"
    },
    {
     "num": 74,
@@ -56227,7 +56286,7 @@
     "category": "pi"
    }
   ],
-  "count": 75
+  "count": 77
  },
  "courses": [
   {
@@ -56713,6 +56772,24 @@
   ],
   "articles": [
    {
+    "title": "심욱 교수·최진욱 박사과정생, 2026 아시아·태평양 학술상·신진과학자상 대상 수상",
+    "images": [
+     "assets/img/award-2026-apaa-uksim.jpg",
+     "assets/img/award-2026-apesa-jinukchoi.jpg"
+    ],
+    "body": [
+     "심욱 교수와 최진욱 박사과정생이 2026년 12월 29일 아시아·태평양지역 유네스코협회연맹(AFUCA)이 수여하는 상을 나란히 받았습니다. 심욱 교수는 ‘2026 아시아·태평양 학술상(Asia-Pacific Academic Award)’ 대상을, 최진욱 박사과정생은 ‘2026 아시아·태평양 신진과학자상(Asia-Pacific Emerging Scientist Award)’ 대상을 수상했습니다.",
+     "연맹은 상장에서 두 사람의 뛰어난 학문적·과학적 성과와 함께, 교육·과학·문화와 지속가능한 발전에 기여한 공로를 수상 이유로 밝혔습니다.",
+     "최진욱 박사과정생은 지난해 한국유네스코협회연맹의 ‘2025 젊은과학자상’ 대상에 이어 다시 상을 받았습니다. 하루 전인 12월 28일에는 공동 제1저자로 참여한 질산염–암모니아 전환 촉매(CoNiCuRu/MWCNT) 논문이 국제 학술지 Small에 게재 승인되기도 했습니다.",
+     "아시아·태평양지역 유네스코협회연맹은 1974년 일본에서 설립된 국제 민간단체로, 한국을 비롯한 14개국이 참여하고 있습니다. 연맹은 같은 날 올해 새로 제정한 ‘2026 아·태 평화상’ 대상도 수여했습니다 (<a href=\"https://www.hankyung.com/article/202612297988i\" target=\"_blank\" rel=\"noopener\">한국경제 보도</a>)."
+    ],
+    "source": "https://www.hankyung.com/article/202612297988i",
+    "date": "2026-12-29",
+    "src": "seed",
+    "source_ko": "관련 보도 · 한국경제(아·태 평화상) →",
+    "source_en": "Related coverage · Hankyung (Peace Award, Korean) →"
+   },
+   {
     "title": "심욱 교수, 성균관대 총장단 태국 방문 동행 — SAINT·NANOTEC 연구협력 MOU 체결, 초청강연",
     "images": [
      "assets/img/523671dcb65f.jpg",
@@ -56774,6 +56851,22 @@
      "text": "Prof. Uk Sim — Technical Seminar, SK hynix",
      "text_ko": "심욱 교수 — SK하이닉스 기술세미나",
      "page": "presentation"
+    },
+    {
+     "date": "2026.12.29",
+     "kind": "award",
+     "text": "Uk Sim. 2026 Asia-Pacific Academic Award (Grand Prize), 2026.12.29, Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+     "page": "award",
+     "link": "",
+     "text_ko": "심욱 교수, 2026 아시아·태평양 학술상(Asia-Pacific Academic Award) 대상 — 아·태 유네스코협회연맹"
+    },
+    {
+     "date": "2026.12.29",
+     "kind": "award",
+     "text": "Jinuk Choi. 2026 Asia-Pacific Emerging Scientist Award (Grand Prize), 2026.12.29, Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+     "page": "award",
+     "link": "",
+     "text_ko": "최진욱, 2026 아시아·태평양 신진과학자상(Asia-Pacific Emerging Scientist Award) 대상 — 아·태 유네스코협회연맹"
     },
     {
      "date": "2026.12.14",
@@ -56849,7 +56942,8 @@
      "kind": "academic",
      "text": "Seonghyeon Park. 1st Place, Thesis Submission Qualification Exam (TSQE), 2026 Fall, Dept. of Nano Science and Technology, SKKU",
      "page": "award",
-     "link": "https://saint.skku.edu/05_03/472"
+     "link": "https://saint.skku.edu/05_03/472",
+     "text_ko": "박성현, 나노과학기술학과 논문제출자격시험(TSQE) 2026학년도 2학기 1위"
     },
     {
      "date": "2026.11",
@@ -57055,7 +57149,7 @@
    ],
    "years": {
     "2026": {
-     "papers": 27,
+     "papers": 28,
      "covers": 3
     }
    }
@@ -60150,12 +60244,12 @@
   }
  ],
  "stats": {
-  "publications": 167,
-  "publications_listed": 167,
+  "publications": 168,
+  "publications_listed": 168,
   "patents_registered": 17,
   "patents_applications": 30,
   "presentations": 446,
-  "awards": 75,
+  "awards": 77,
   "covers": 25,
   "projects": 27,
   "members_current": 17,

@@ -1,0 +1,23 @@
+# NEEL Lab · 방문 통계 서버 (Cloudflare Workers + D1, 무료 플랜)
+# 배포:  deploy/stats-worker/deploy.sh   (처음 한 번은 DB 도 만들어 줍니다)
+name = "neel-stats"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGINS = "https://usim-lab.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "neel-stats"
+database_id = "f1840854-d11a-4713-82f7-aad0b3593efa"
+
+# 방문자 IP당 1분에 40번까지
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "2402"
+
+  [ratelimits.simple]
+  limit = 40
+  period = 60

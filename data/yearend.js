@@ -493,7 +493,7 @@ window.NEEL_YEARS = {
     "asof": "2026.12.29",
     "pres": 74,
     "talks": 16,
-    "awards": 11,
+    "awards": 13,
     "confs": 12,
     "places": [
      [
@@ -520,6 +520,16 @@ window.NEEL_YEARS = {
     "reviews": 82,
     "early": 3,
     "award_list": [
+     {
+      "n": 77,
+      "t": "Uk Sim. 2026 Asia-Pacific Academic Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+      "d": "2026.12.29"
+     },
+     {
+      "n": 76,
+      "t": "Jinuk Choi. 2026 Asia-Pacific Emerging Scientist Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+      "d": "2026.12.29"
+     },
      {
       "n": 75,
       "t": "Seonghyeon Park. 1st Place, Thesis Submission Qualification Exam (TSQE), 2026 Fall, Dept. of Nano Science and Technology, SKKU",
@@ -914,7 +924,7 @@ window.NEEL_YEARS = {
        {
         "k": "award",
         "d": 0,
-        "ko": "Seonghyeon Park. 1st Place, Thesis Submission Qualification Exam (TSQE), 2026 Fall, Dept. of Nano Science and Technology, SKKU",
+        "ko": "박성현, 나노과학기술학과 논문제출자격시험(TSQE) 2026학년도 2학기 1위",
         "en": "Seonghyeon Park. 1st Place, Thesis Submission Qualification Exam (TSQE), 2026 Fall, Dept. of Nano Science and Technology, SKKU",
         "href": "#/award"
        },
@@ -995,6 +1005,20 @@ window.NEEL_YEARS = {
         "ko": "MCARE 2026 초청강연",
         "en": "Invited Talk, MCARE 2026, Bangkok, Thailand",
         "href": "#/presentation"
+       },
+       {
+        "k": "award",
+        "d": 29,
+        "ko": "심욱 교수, 2026 아시아·태평양 학술상(Asia-Pacific Academic Award) 대상 — 아·태 유네스코협회연맹",
+        "en": "Uk Sim. 2026 Asia-Pacific Academic Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+        "href": "#/award"
+       },
+       {
+        "k": "award",
+        "d": 29,
+        "ko": "최진욱, 2026 아시아·태평양 신진과학자상(Asia-Pacific Emerging Scientist Award) 대상 — 아·태 유네스코협회연맹",
+        "en": "Jinuk Choi. 2026 Asia-Pacific Emerging Scientist Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
+        "href": "#/award"
        }
       ]
      }

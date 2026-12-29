@@ -1,0 +1,12 @@
+{
+  "name": "neel-stats",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "./deploy.sh",
+    "dev": "wrangler dev --port 8788 --var ALLOWED_ORIGINS:http://localhost:8765"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}

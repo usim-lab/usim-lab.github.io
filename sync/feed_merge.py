@@ -8,6 +8,7 @@ The Google Site stays the main record; the feed only adds what it does not have 
   roles          session chair / judge lines (calendar + sheet "좌장" notes), not counted as presentations
   awards         sheet award remarks (Best Poster Award …) not on the site + hand-checked additions;
                  every award gets a category (conference / academic / pi / research)
+  publications   newly accepted papers from feed_seed.json, until the Google Site lists the same title
   news.press     SAINT news posts and additions not on the site
   courses_now    this year's classes from the calendar; new course names join the SKKU course list
 Each added item carries src = sheet | calendar | saint | seed, so it can always be told apart.
@@ -213,6 +214,48 @@ def _merge_presentations(data, feed, ko2en, log):
     return len(added)
 
 
+# ------------------------------------------------------------------ publications
+def _merge_publications(data, feed, log):
+    """Papers the lab asked to post before the Google Site lists them (feed_seed.json additions.publications).
+    Same title already on the Google Site → the Google Site's entry stays and this one is ignored."""
+    P = data.get("publications")
+    if not P or not P.get("items"):
+        return 0
+    import doimap
+    dois = doimap.load()
+    have = {doimap.tkey(p.get("title")) for p in P["items"]}
+    add = []
+    for x in (feed.get("additions") or {}).get("publications", []):
+        k = doimap.tkey(x["title"])
+        if k in have:
+            continue
+        have.add(k)
+        doi = x.get("doi", "")
+        status = "Accepted" if x.get("accepted") else ""
+        it = {"num": max(p["num"] for p in P["items"] + add) + 1, "images": list(x.get("images", [])), "group": x["year"],
+              "authors": html.escape(x["authors"], quote=False), "title": x["title"], "title_html": html.escape('"%s"' % x["title"], quote=False),
+              "journal_html": "<b><i>%s</i></b><i>, %d%s</i>" % (html.escape(x["journal"], quote=False), x["year"], ", " + status if status else ""),
+              "journal_text": "%s, %d%s" % (x["journal"], x["year"], ", " + status if status else ""), "journal": x["journal"], "year": x["year"],
+              "doi": doi, "pdf": "", "links": [], "impact": x.get("impact", ""), "accepted": bool(x.get("accepted")), "in_press": False,
+              "publisher": x.get("publisher", ""), "ack": list(x.get("ack", [])), "notes": [], "news": [], "cover": False, "extra_html": [],
+              "src": x.get("src", "seed"), "date": x.get("date", "")}
+        doimap.apply([it], dois)
+        add.append(it)
+    if add:
+        P["items"] = sorted(P["items"] + add, key=lambda p: -p["num"])
+        P["count"], P["max_num"] = len(P["items"]), max(p["num"] for p in P["items"])
+        # "2026 (28 In preparation, 30 Submitted, 167-141 Accepted)" → the accepted range ends at the newest paper
+        for g in P.get("groups") or []:
+            top = max([a["num"] for a in add if a["group"] == g.get("year")] or [0])
+            if top:
+                new = re.sub(r"\b(\d+)(\s*-\s*\d+\s*Accepted)", lambda m: str(max(top, int(m.group(1)))) + m.group(2), g["label"])
+                if P.get("header") == g["label"]:
+                    P["header"] = new
+                g["label"] = new
+    log("   feed → publications +%d" % len(add))
+    return len(add)
+
+
 # ------------------------------------------------------------------ awards
 _GENERIC = set("korean korea society institute conference meeting spring fall annual international the and for of on in materials "
                "rep global summer winter workshop symposium division".split())
@@ -282,9 +325,11 @@ def _merge_awards(data, feed, ko2en, log):
         if any(k == hk for _, k, _, _ in known):
             continue
         a = {"num": 0, "year": str(x["year"]), "headline": x["headline"], "headline_html": "<b>%s</b>" % html.escape(x["headline"], quote=False),
-             "details": [], "images": [], "recipient": x.get("recipient", ""), "src": x.get("src", "seed"), "date": x.get("date", ""), "category": x.get("category", "")}
+             "details": list(x.get("details", [])), "images": list(x.get("images", [])), "recipient": x.get("recipient", ""), "src": x.get("src", "seed"), "date": x.get("date", ""), "category": x.get("category", "")}
         if x.get("source"):
             a["source"] = x["source"]
+        if x.get("headline_ko"):
+            a["headline_ko"] = x["headline_ko"]
         new.append(a)
     if new:
         def ykey(a):
@@ -337,8 +382,12 @@ def _merge_articles(data, feed, log):
     for x in sorted((feed.get("additions") or {}).get("articles", []), key=lambda a: a.get("date", ""), reverse=True):
         if any(_norm(a.get("title"))[:30] == _norm(x["title"])[:30] or (x.get("source") and a.get("source") == x["source"]) for a in arts):
             continue
-        add.append({"title": x["title"], "images": list(x.get("images", [])), "body": list(x.get("body", [])),
-                    "source": x.get("source", ""), "date": x.get("date", ""), "src": x.get("src", "seed")})
+        art = {"title": x["title"], "images": list(x.get("images", [])), "body": list(x.get("body", [])),
+               "source": x.get("source", ""), "date": x.get("date", ""), "src": x.get("src", "seed")}
+        for k in ("source_ko", "source_en"):  # link label when the source is related coverage, not the article itself
+            if x.get(k):
+                art[k] = x[k]
+        add.append(art)
     N["articles"] = add + arts
     log("   feed → articles +%d" % len(add))
     return len(add)
@@ -463,8 +512,10 @@ def _updates(data, feed, ko2en, log):
         if not ym or ym[:7] < SINCE:  # an award without a month may be from before the move: Awards page only
             continue
         h = re.sub(r"<[^>]+>", "", a["headline"])
-        ups.append({"date": ym, "kind": "academic" if a.get("category") == "academic" else "award", "text": h, "page": "award",
-                    "link": a.get("source", "")})
+        u = {"date": ym, "kind": "academic" if a.get("category") == "academic" else "award", "text": h, "page": "award", "link": a.get("source", "")}
+        if a.get("headline_ko"):
+            u["text_ko"] = a["headline_ko"]
+        ups.append(u)
     # 4) journal covers
     for p in data.get("publications", {}).get("items", []):
         if p.get("cover") and int(p.get("year") or 0) >= int(SINCE[:4]):
@@ -494,6 +545,7 @@ def merge(data, log=print):
         return
     feed = json.load(open(path, encoding="utf-8"))
     ko2en = _ko2en(data)
+    _merge_publications(data, feed, log)
     _merge_presentations(data, feed, ko2en, log)
     _merge_awards(data, feed, ko2en, log)
     _merge_news(data, feed, log)

@@ -24,6 +24,7 @@ NEEL-Website/
 ├─ sync/sync_site.py · sync/i18n.py     ← 구글 사이트 동기화 · 번역 사전
 ├─ sync.command / sync.bat              ← (맥 / 윈도우) 더블클릭 동기화
 ├─ deploy/ai-worker/                    ← AI 어시스턴트 서버 (Cloudflare Worker)
+├─ deploy/stats-worker/                 ← 방문 통계 서버 (Cloudflare Worker + D1)
 └─ .github/workflows/site.yml           ← 6시간마다: 동기화 → 새 문장 자동 번역 → 배포
 ```
 
@@ -88,6 +89,20 @@ NEEL-Website/
 - 교수님 문서가 있으면: `python3 sync/yearend.py --docx 문서.docx` → `sync/yearend/<연도>.json` 확인 후 커밋·push. 문서 내용이 자동 문장보다 우선합니다.
 - 미리 끄기: `data/overrides.js` 의 `"recap": { "popup": false, "banner": false }`
 - 표지는 2030년까지 만들어 두었습니다(`assets/year/cover-<연도>.jpg`). 그 뒤는 Blender 가 있는 Mac 에서 `sync/yearend/studio/render_covers.sh 2031`. 표지가 없으면 입자로 그린 연도가 대신 나옵니다.
+
+## 5-3. 방문 현황 (홈 아래 "방문 현황" · 푸터의 오늘/전체)
+- 서버는 `deploy/stats-worker/`(Cloudflare Worker + D1, 무료). 배포: `cd deploy/stats-worker && npx wrangler login` 후 `./deploy.sh`.
+  다시 배포해도 쌓인 숫자는 그대로입니다. 서버가 없거나 응답하지 않으면 화면에서 저절로 숨습니다.
+- **방문자**: 하루에 한 사람은 한 번. 쿠키·IP 를 저장하지 않고, 그날만 쓰는 임시 해시로 중복을 가린 뒤 다음 날 지웁니다. "전체"는 날마다 센 방문자의 합입니다.
+  검색 로봇과 ✎ 편집기 비밀번호를 입력한 브라우저는 세지 않습니다. 집계를 시작하기 전의 방문은 알 수 없습니다.
+- **관심 키워드**: 열어 본 논문·연구주제, 사이트 안 검색·AI 질문을 정해진 주제(`app.js` 의 `VT`)로 바꿔 셉니다. 입력한 글 자체는 보내지 않습니다.
+  주제를 추가하려면 `app.js` 의 `VT` 와 `deploy/stats-worker/src/index.js` 의 `TOPICS` 를 함께 고칩니다.
+- **유입 키워드**: 구글·네이버·빙은 검색어를 사이트에 알려 주지 않습니다(다음은 알려 줌). 구글 검색어는 Search Console 을 연결하면
+  `sync/search_console.py` 가 매일 가져옵니다(연결 순서는 그 파일 맨 위 설명, 비밀값 `GSC_SERVICE_ACCOUNT`). 연구실과 관련된 말만 공개됩니다.
+
+## 5-4. 구글 사이트보다 먼저 올리는 소식
+- 새 논문·수상·기사는 `sync/feed_seed.json` 의 `additions` 에 적으면 다음 동기화 때 들어갑니다. 구글 사이트에 같은 제목의 논문이 올라오면 그쪽 내용으로 저절로 바뀝니다.
+- 상장 사진은 생년월일을 가리고 올립니다. 45일이 안 된 기사는 뉴스 맨 위와 홈 첫 카드에 크게 나옵니다.
 
 ## 6. 문제 해결
 - 사진이 안 보임 → `python3 sync/sync_site.py --full`

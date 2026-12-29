@@ -102,6 +102,13 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python3 sync/metrics.py --max-age ${{ inputs.refresh_cites && '0' || '70' }}
+      - name: Search words (Google Search Console)
+        # 구글에서 어떤 검색어로 들어왔는지(data/search.js, 홈 "방문 현황") — GSC_SERVICE_ACCOUNT 비밀값이 있을 때만 하루 한 번 받습니다.
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+        run: python3 sync/search_console.py --max-age 20
       - name: Year in review (Recap · Research Highlights)
         # 연말 결산(data/yearend.js)을 자동으로 만듭니다: 12/1 초안 → 12/15 공개 → 1/31 까지 팝업·홈 배너 → 2/28 까지 뉴스 맨 위.
         # 교수님 문서나 손으로 쓴 소개가 있으면 sync/yearend/<연도>.json 이 우선합니다. 그 밖의 달에는 아무것도 하지 않습니다.
