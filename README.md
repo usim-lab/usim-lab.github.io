@@ -99,6 +99,7 @@ NEEL-Website/
   주제를 추가하려면 `app.js` 의 `VT` 와 `deploy/stats-worker/src/index.js` 의 `TOPICS` 를 함께 고칩니다.
 - **유입 키워드**: 구글·네이버·빙은 검색어를 사이트에 알려 주지 않습니다(다음은 알려 줌). 구글 검색어는 Search Console 을 연결하면
   `sync/search_console.py` 가 매일 가져옵니다(연결 순서는 그 파일 맨 위 설명, 비밀값 `GSC_SERVICE_ACCOUNT`). 연구실과 관련된 말만 공개됩니다.
+- `googlec16528cfb5ff819a.html` 은 Search Console 소유 확인 파일입니다. 지우면 연결이 끊깁니다. `sitemap.xml`·`robots.txt` 는 검색 엔진 안내용입니다.
 
 ## 5-4. 구글 사이트보다 먼저 올리는 소식
 - 새 논문·수상·기사는 `sync/feed_seed.json` 의 `additions` 에 적으면 다음 동기화 때 들어갑니다. 구글 사이트에 같은 제목의 논문이 올라오면 그쪽 내용으로 저절로 바뀝니다.

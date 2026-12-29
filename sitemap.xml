@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- the site is one page: its sections (#/news …) are not separate addresses for search engines -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://usim-lab.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usim-lab.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://usim-lab.github.io/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usim-lab.github.io/?lang=en"/>
+  </url>
+  <url>
+    <loc>https://usim-lab.github.io/?lang=ko</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usim-lab.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://usim-lab.github.io/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usim-lab.github.io/?lang=en"/>
+  </url>
+  <url>
+    <loc>https://usim-lab.github.io/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usim-lab.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://usim-lab.github.io/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usim-lab.github.io/?lang=en"/>
+  </url>
+</urlset>
