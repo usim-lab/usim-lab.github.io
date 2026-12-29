@@ -15,7 +15,7 @@ window.NEEL_YEARS = {
    "date": "2026.12.22",
    "title_ko": "NEEL Research Highlights 2026",
    "title_en": "NEEL Research Highlights 2026",
-   "sub_ko": "원자·나노 수준의 첨단소재 설계에서 미래 에너지 기술까지",
+   "sub_ko": "원자·나노 수준의 첨단소재 설계에서 미래 에너지 기술까지",
    "sub_en": "From atomic- and nanoscale materials design to future energy technology",
    "image": "assets/year/2026-concept.jpg",
    "caption_ko": "첨단소재 정밀 설계, 전기화학적 에너지 변환, 에너지 저장 및 AI 기반 소재 연구 (홍보용 개념 이미지)",
@@ -47,13 +47,13 @@ window.NEEL_YEARS = {
     "성균관대학교 성균나노과학기술원(SAINT) 심욱 교수 연구팀(NEEL Research Group)은 2026년 원자 및 나노 수준에서 소재의 구조와 화학환경을 정밀하게 제어하는 첨단 기능성 소재 연구를 중심으로 다양한 학술적·기술적 연구성과를 도출했다.",
     "연구팀은 소재의 조성, 원자 결함, 활성점, 전자구조, 나노공간 및 표면·계면을 정밀하게 설계하고, 이러한 구조적·화학적 특성이 소재의 기능과 반응 메커니즘에 미치는 영향을 규명하는 연구를 수행하고 있다.",
     "특히 전기화학적 에너지 변환 및 저장, 친환경 수소와 암모니아 생산, 고엔트로피 소재, 단일원자 촉매, 기능성 나노소재, 광전자 소재 및 AI 기반 소재 설계 등으로 연구 영역을 확대했다.",
-    "2026년에는 Advanced Functional Materials, Small, Industrial Chemistry & Materials, Materials Reports: Energy, Chemical Engineering Journal, Progress in Quantum Electronics, Corrosion Communications, Desalination 등 국내외 주요 학술지에 총 27편의 연구논문을 게재하거나 게재를 확정했다."
+    "2026년에는 Advanced Functional Materials, Small, Industrial Chemistry & Materials, Materials Reports: Energy, Chemical Engineering Journal, Progress in Quantum Electronics, Corrosion Communications, Desalination 등 국내외 주요 학술지에 총 28편의 연구논문을 게재하거나 게재를 확정했다."
    ],
    "lead_en": [
     "In 2026 the NEEL Research Group, led by Prof. Uk Sim at the SKKU Advanced Institute of Nanotechnology (SAINT), Sungkyunkwan University, produced a wide range of academic and technological results, centred on advanced functional materials whose structure and chemistry are controlled at the atomic and nanoscale.",
     "The team precisely designs composition, atomic defects, active sites, electronic structure, nanospaces, surfaces and interfaces, and works out how these structural and chemical features govern function and reaction mechanisms.",
     "Its research expanded across electrochemical energy conversion and storage, clean hydrogen and ammonia production, high-entropy materials, single-atom catalysts, functional nanomaterials, optoelectronic materials and AI-based materials design.",
-    "In 2026 the team published or had accepted 27 papers in journals including Advanced Functional Materials, Small, Industrial Chemistry & Materials, Materials Reports: Energy, Chemical Engineering Journal, Progress in Quantum Electronics, Corrosion Communications and Desalination."
+    "In 2026 the team published or had accepted 28 papers in journals including Advanced Functional Materials, Small, Industrial Chemistry & Materials, Materials Reports: Energy, Chemical Engineering Journal, Progress in Quantum Electronics, Corrosion Communications and Desalination."
    ],
    "sections": [
     {
@@ -185,6 +185,19 @@ window.NEEL_YEARS = {
      "short_en": "Nitrogen & catalysts",
      "img": "assets/year/2026-alloy.jpg",
      "items": [
+      {
+       "num": 168,
+       "ko": "작동 전위창 제어를 통한 고효율 질산염–암모니아 전환 촉매 개발",
+       "en": "Energy-efficient nitrate-to-ammonia conversion through operating-potential-window control",
+       "desc_ko": "코발트·니켈·구리·루테늄 4원계 합금을 탄소나노튜브에 담지한 촉매를 개발하고, 수소 발생이 억제되는 전위 구간에서 작동하도록 설계해 질산염을 암모니아로 전환하는 에너지 효율을 높였다. 0.1 V(vs. RHE)에서 패러데이 효율 91.6%를 얻었고, 제로갭 전해조에서 1.5 A cm⁻²의 높은 전류밀도로 암모니아를 생산하며 100시간 연속 운전을 확인했다. 2026년 12월 28일 Small 게재가 확정됐다.",
+       "desc_en": "We developed a quaternary CoNiCuRu alloy on carbon nanotubes and operated it in a potential window where hydrogen evolution is suppressed, making nitrate-to-ammonia conversion more energy-efficient. It reached a Faradaic efficiency of 91.6% at 0.1 V vs. RHE, and produced ammonia at 1.5 A cm⁻² in a zero-gap electrolyzer with sustained operation over 100 h. Accepted in Small on December 28, 2026.",
+       "journal": "Small",
+       "title": "Operating-Potential-Window Engineering Enables Energy-Efficient Nitrate-to-Ammonia Conversion over Quaternary CoNiCuRu/MWCNT",
+       "if": "11.9",
+       "top": "8.1",
+       "role": "corr",
+       "status": "accepted"
+      },
       {
        "num": 167,
        "ko": "다원소 간 협력 작용을 활용한 고엔트로피 스피넬 산화물 개발",
@@ -460,11 +473,11 @@ window.NEEL_YEARS = {
     "With the research infrastructure of SAINT and a network of universities, institutes and companies in Korea and abroad, the team will develop fundamental results into core technologies for future energy and advanced industries.",
     "The achievements of 2026 were made possible by the sustained effort of our graduate and undergraduate researchers, postdoctoral researchers, research professors, alumni and collaborators in Korea and abroad. We thank every researcher and partner institution who has been part of it."
    ],
-   "note_ko": "2026년 12월 22일 기준. 게재 확정 논문 포함. 학술지 IF 및 JCR 순위는 연구실 홈페이지의 최신 2025 JCR 기준.",
-   "note_en": "As of December 22, 2026, including accepted papers. Impact Factors and JCR ranks follow JCR 2025, as listed on this website.",
+   "note_ko": "2026년 12월 29일 기준. 게재 확정 논문 포함. 학술지 IF 및 JCR 순위는 연구실 홈페이지의 최신 2025 JCR 기준.",
+   "note_en": "As of December 29, 2026, including accepted papers. Impact Factors and JCR ranks follow JCR 2025, as listed on this website.",
    "stats": [
     [
-     27,
+     28,
      "연구논문 (게재 확정 포함)",
      "Papers, incl. accepted"
     ],
@@ -474,12 +487,12 @@ window.NEEL_YEARS = {
      "In JCR top 5% journals"
     ],
     [
-     13,
+     14,
      "JCR 상위 10% 논문",
      "In JCR top 10% journals"
     ],
     [
-     12,
+     13,
      "IF 10 이상 논문",
      "In journals with IF ≥ 10"
     ],

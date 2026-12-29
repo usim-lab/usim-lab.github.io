@@ -6,7 +6,7 @@ compatibility_date = "2026-09-01"
 workers_dev = true
 
 [vars]
-ALLOWED_ORIGINS = "https://usim-lab.github.io"
+ALLOWED_ORIGINS = "https://usim-lab.github.io,https://www.uksim.kr,https://uksim.kr"
 
 [[d1_databases]]
 binding = "DB"

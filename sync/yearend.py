@@ -356,7 +356,7 @@ def docx_lines(path):
     x = z.read("word/document.xml").decode("utf-8")
     out = []
     for p in re.findall(r"<w:p[ >].*?</w:p>", x, re.S):
-        p = re.sub(r"<w:br[^>]*/>|</w:p>", "\n", p)
+        p = re.sub(r"\s*[\u2028\u2029]\s*", " ", re.sub(r"<w:br[^>]*/>|</w:p>", "\n", p))
         t = html.unescape("".join(m[0] or m[1] for m in re.findall(r"<w:t(?: [^>]*)?>([^<]*)</w:t>|(\n)", p)))
         out += [l.strip() for l in t.split("\n") if l.strip()]
     media = sorted(n for n in z.namelist() if n.startswith("word/media/"))

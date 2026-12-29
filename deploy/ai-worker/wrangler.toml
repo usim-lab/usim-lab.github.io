@@ -10,7 +10,7 @@ workers_dev = true
 binding = "AI"
 
 [vars]
-ALLOWED_ORIGINS = "https://usim-lab.github.io,http://localhost:8765"
+ALLOWED_ORIGINS = "https://usim-lab.github.io,https://www.uksim.kr,https://uksim.kr,http://localhost:8765"
 # 답변 모델(정확도 우선) · 웹 검색 판단 모델(빠르고 저렴)
 CF_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 ROUTER_MODEL = "@cf/qwen/qwen3-30b-a3b-fp8"
