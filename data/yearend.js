@@ -555,12 +555,12 @@ window.NEEL_YEARS = {
      },
      {
       "n": 74,
-      "t": "Jinuk Choi. Best Poster Award, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting",
-      "d": "2026.03"
+      "t": "Jinuk Choi, Asia-Pacific Emerging Scientist Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO",
+      "d": ""
      },
      {
       "n": 73,
-      "t": "Jinuk Choi, Asia-Pacific Emerging Scientist Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO",
+      "t": "Jinuk Choi, Best Poster Award",
       "d": ""
      },
      {
@@ -656,8 +656,8 @@ window.NEEL_YEARS = {
        {
         "k": "conference",
         "d": 0,
-        "ko": "한국태양광발전학회 2026 춘계학술대회 발표 8건 · 수상: 최동인, 최진욱",
-        "en": "Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, 8 presentations · Award winners: Dongin Choi, Jinuk Choi",
+        "ko": "한국태양광발전학회 2026 춘계학술대회 발표 8건 · 수상: 최동인",
+        "en": "Korea Photovoltaic Society (KPVS) 2026 Spring Meeting, 8 presentations · Award winners: Dongin Choi",
         "href": "#/presentation"
        },
        {
@@ -963,8 +963,8 @@ window.NEEL_YEARS = {
        {
         "k": "conference",
         "d": 0,
-        "ko": "한국전기화학회 2026 추계학술대회 발표 5건",
-        "en": "Korean Electrochemical Society (KECS) 2026 Fall Meeting, 5 presentations",
+        "ko": "한국전기화학회 2026 추계학술대회 발표 5건 · 수상: 최진욱",
+        "en": "Korean Electrochemical Society (KECS) 2026 Fall Meeting, 5 presentations · Award winners: Jinuk Choi",
         "href": "#/presentation"
        },
        {
