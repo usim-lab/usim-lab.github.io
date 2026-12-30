@@ -506,7 +506,7 @@ window.NEEL_YEARS = {
     "asof": "2026.12.30",
     "pres": 74,
     "talks": 16,
-    "awards": 13,
+    "awards": 14,
     "confs": 12,
     "places": [
      [
@@ -534,29 +534,34 @@ window.NEEL_YEARS = {
     "early": 3,
     "award_list": [
      {
-      "n": 77,
+      "n": 78,
       "t": "Uk Sim. 2026 Asia-Pacific Academic Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
       "d": "2026.12.29"
      },
      {
-      "n": 76,
+      "n": 77,
       "t": "Jinuk Choi. 2026 Asia-Pacific Emerging Scientist Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
       "d": "2026.12.29"
      },
      {
-      "n": 75,
+      "n": 76,
       "t": "Seonghyeon Park. 1st Place, Thesis Submission Qualification Exam (TSQE), 2026 Fall, Dept. of Nano Science and Technology, SKKU",
       "d": "2026.11"
      },
      {
-      "n": 74,
+      "n": 75,
       "t": "Dongin Choi. Best Poster Award, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting",
       "d": "2026.03"
      },
      {
-      "n": 73,
+      "n": 74,
       "t": "Jinuk Choi. Best Poster Award, Korea Photovoltaic Society (KPVS) 2026 Spring Meeting",
       "d": "2026.03"
+     },
+     {
+      "n": 73,
+      "t": "Jinuk Choi, Asia-Pacific Emerging Scientist Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO",
+      "d": ""
      },
      {
       "n": 72,
