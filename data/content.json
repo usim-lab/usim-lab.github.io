@@ -21,10 +21,10 @@
   ],
   "generator": "sync_site.py",
   "feed": {
-   "updated": "2026-12-31T05:28Z",
+   "updated": "2026-12-31T14:00Z",
    "sources": {
     "sheet": "ok",
-    "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
+    "calendar": "calendar: 10 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
     "inbox": "ok: 0 ticked rows",
     "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
     "saint": "kept (HTTPError 503)"
@@ -51014,6 +51014,126 @@
     "year": 2027,
     "items": [
      {
+      "num": 456,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.06.30",
+      "text": "Uk Sim, 삼성 강의, 2027.06.30",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.06.30",
+      "text_ko": "삼성 강의"
+     },
+     {
+      "num": 455,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.06.28",
+      "text": "Uk Sim, 삼성 강의, 2027.06.28",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.06.28",
+      "text_ko": "삼성 강의"
+     },
+     {
+      "num": 454,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.06.23",
+      "text": "Uk Sim, 삼성 강의, 2027.06.23",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.06.23",
+      "text_ko": "삼성 강의"
+     },
+     {
+      "num": 453,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.06.21",
+      "text": "Uk Sim, 삼성 강의, 2027.06.21",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.06.21",
+      "text_ko": "삼성 강의"
+     },
+     {
+      "num": 452,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.06.16",
+      "text": "Uk Sim, 삼성 강의, 2027.06.16",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.06.16",
+      "text_ko": "삼성 강의"
+     },
+     {
+      "num": 451,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.06.14",
+      "text": "Uk Sim, 삼성 강의, 2027.06.14",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.06.14",
+      "text_ko": "삼성 강의"
+     },
+     {
+      "num": 450,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.05.31",
+      "text": "Uk Sim, 삼성 강의, 2027.05.31",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.05.31",
+      "text_ko": "삼성 강의"
+     },
+     {
+      "num": 449,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.05.17",
+      "text": "Uk Sim, 삼성 강의, 2027.05.17",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.05.17",
+      "text_ko": "삼성 강의"
+     },
+     {
+      "num": 448,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.04.26",
+      "text": "Uk Sim, 삼성 강의, 2027.04.26",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.04.26",
+      "text_ko": "삼성 강의"
+     },
+     {
+      "num": 447,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 삼성 강의, 2027.04.14",
+      "text": "Uk Sim, 삼성 강의, 2027.04.14",
+      "invited": true,
+      "year": 2027,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2027.04.14",
+      "text_ko": "삼성 강의"
+     },
+     {
       "num": 446,
       "type": "Invited Seminar",
       "html": "Uk Sim, Technical Seminar, SK hynix, 2027.02.10",
@@ -54865,7 +54985,7 @@
     ]
    }
   ],
-  "count": 446,
+  "count": 456,
   "roles": [
    {
     "date": "2026.11.18-20",
@@ -56993,6 +57113,76 @@
   "updates": {
    "since": "2026.03",
    "items": [
+    {
+     "date": "2027.06.30",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
+    {
+     "date": "2027.06.28",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
+    {
+     "date": "2027.06.23",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
+    {
+     "date": "2027.06.21",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
+    {
+     "date": "2027.06.16",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
+    {
+     "date": "2027.06.14",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
+    {
+     "date": "2027.05.31",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
+    {
+     "date": "2027.05.17",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
+    {
+     "date": "2027.04.26",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
+    {
+     "date": "2027.04.14",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 삼성 강의",
+     "text_ko": "심욱 교수 — 삼성 강의",
+     "page": "presentation"
+    },
     {
      "date": "2027.02.10",
      "kind": "talk",
@@ -60396,7 +60586,7 @@
   "publications_listed": 168,
   "patents_registered": 17,
   "patents_applications": 30,
-  "presentations": 446,
+  "presentations": 456,
   "awards": 78,
   "covers": 25,
   "projects": 27,

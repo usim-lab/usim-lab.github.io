@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T05:28Z",
+ "updated": "2026-12-31T14:00Z",
  "sources": {
   "sheet": "ok",
-  "calendar": "calendar: 0 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
+  "calendar": "calendar: 10 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
   "inbox": "ok: 0 ticked rows",
   "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
   "saint": "kept (HTTPError 503)"
@@ -4766,6 +4766,106 @@
     "type": "Invited Seminar",
     "text": "Uk Sim, Invited Seminar, Department of Materials Science and Engineering, Korea University, 2026.12.08",
     "text_ko": "고려대학교 신소재공학과 초청 세미나"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.04.14",
+    "year": 2027,
+    "month": 4,
+    "key": "a4fdff84a2d6e864",
+    "text": "Uk Sim, 삼성 강의, 2027.04.14",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.04.26",
+    "year": 2027,
+    "month": 4,
+    "key": "8f9ba7636fb6205c",
+    "text": "Uk Sim, 삼성 강의, 2027.04.26",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.05.17",
+    "year": 2027,
+    "month": 5,
+    "key": "740692361db2a092",
+    "text": "Uk Sim, 삼성 강의, 2027.05.17",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.05.31",
+    "year": 2027,
+    "month": 5,
+    "key": "80c04023158bd316",
+    "text": "Uk Sim, 삼성 강의, 2027.05.31",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.06.14",
+    "year": 2027,
+    "month": 6,
+    "key": "86bd9c8bec351c6b",
+    "text": "Uk Sim, 삼성 강의, 2027.06.14",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.06.16",
+    "year": 2027,
+    "month": 6,
+    "key": "fb1ff523fa359e66",
+    "text": "Uk Sim, 삼성 강의, 2027.06.16",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.06.21",
+    "year": 2027,
+    "month": 6,
+    "key": "c9bba9de4cb162ba",
+    "text": "Uk Sim, 삼성 강의, 2027.06.21",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.06.23",
+    "year": 2027,
+    "month": 6,
+    "key": "7314776d651d1df2",
+    "text": "Uk Sim, 삼성 강의, 2027.06.23",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.06.28",
+    "year": 2027,
+    "month": 6,
+    "key": "b352162329d3539d",
+    "text": "Uk Sim, 삼성 강의, 2027.06.28",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
+   },
+   {
+    "src": "calendar",
+    "date": "2027.06.30",
+    "year": 2027,
+    "month": 6,
+    "key": "c7880a95ba212d21",
+    "text": "Uk Sim, 삼성 강의, 2027.06.30",
+    "text_ko": "삼성 강의",
+    "type": "Invited Lecture"
    },
    {
     "src": "conflist",
