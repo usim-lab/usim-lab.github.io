@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T14:00Z",
+ "updated": "2026-12-31T23:14Z",
  "sources": {
   "sheet": "ok",
-  "calendar": "calendar: 10 new talks, 0 new chair/judge lines, 5 classes; 10 evaluation-type lines left out",
+  "calendar": "calendar: 10 new talks, 0 new chair/judge lines, 5 classes; 4 evaluation-type lines left out",
   "inbox": "ok: 0 ticked rows",
   "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
   "saint": "kept (HTTPError 503)"

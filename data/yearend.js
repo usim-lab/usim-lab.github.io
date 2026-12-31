@@ -503,7 +503,7 @@ window.NEEL_YEARS = {
     ]
    ],
    "activity": {
-    "asof": "2026.12.31",
+    "asof": "2027.01.01",
     "pres": 74,
     "talks": 16,
     "awards": 14,
