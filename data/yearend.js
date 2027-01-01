@@ -987,6 +987,10 @@ window.NEEL_YEARS = {
       "m": 12,
       "papers": [
        {
+        "n": 167,
+        "j": "Small"
+       },
+       {
         "n": 166,
         "j": "Electronic Materials Letters"
        },

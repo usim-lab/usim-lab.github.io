@@ -21,7 +21,7 @@
   ],
   "generator": "sync_site.py",
   "feed": {
-   "updated": "2026-12-31T23:14Z",
+   "updated": "2027-01-01T05:49Z",
    "sources": {
     "sheet": "ok",
     "calendar": "calendar: 10 new talks, 0 new chair/judge lines, 5 classes; 4 evaluation-type lines left out",
@@ -44648,7 +44648,7 @@
     "journal_text": "Small, 2026, Accepted",
     "journal": "Small",
     "year": 2026,
-    "doi": "",
+    "doi": "https://doi.org/10.1002/smll.77470",
     "pdf": "",
     "links": [],
     "impact": "Impact Factor 11.8, JCR 8.4% in PHYSICS, APPLIED 16/191",
@@ -44659,7 +44659,8 @@
     "notes": [],
     "news": [],
     "cover": false,
-    "extra_html": []
+    "extra_html": [],
+    "doi_auto": true
    },
    {
     "num": 166,

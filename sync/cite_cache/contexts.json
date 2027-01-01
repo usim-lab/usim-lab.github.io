@@ -570,8 +570,8 @@
 "pmc": "PMC13394229",
 "ok": false,
 "err": true,
-"at": "2026-12-29",
-"tries": 3
+"at": "2027-01-01",
+"tries": 4
 },
 "W4392354854": {
 "pmc": "PMC10941191",
@@ -996,8 +996,8 @@
 "pmc": "PMC13397148",
 "ok": false,
 "err": true,
-"at": "2026-12-29",
-"tries": 2
+"at": "2027-01-01",
+"tries": 3
 },
 "W4390910709": {
 "pmc": "PMC10792155",
@@ -1096,15 +1096,15 @@
 "pmc": "PMC13452560",
 "ok": false,
 "err": true,
-"at": "2026-12-29",
-"tries": 2
+"at": "2027-01-01",
+"tries": 3
 },
 "W7166588127": {
 "pmc": "PMC13432653",
 "ok": false,
 "err": true,
-"at": "2026-12-29",
-"tries": 2
+"at": "2027-01-01",
+"tries": 3
 },
 "W4407371559": {
 "pmc": "PMC12087785",
@@ -1255,8 +1255,8 @@
 "pmc": "PMC13505677",
 "ok": false,
 "err": true,
-"at": "2026-12-29",
-"tries": 1
+"at": "2027-01-01",
+"tries": 2
 },
 "W7171402442": {
 "pmc": "PMC13450610",
@@ -1322,5 +1322,1215 @@
 "ok": true,
 "at": "2026-12-29",
 "ctx": []
+},
+"W4411451902": {
+"pmc": "PMC12442597",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W7172244783": {
+"pmc": "PMC13431895",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d2ta02584a",
+"s": "This strategy enables precise control over composition, crystal structure, morphology, defect density, and surface chemistry [⟦58⟧].",
+"sec": "Synthesis of VN"
+},
+{
+"d": "10.1039/d2ta02584a",
+"s": "In this process, a precursor is dissolved in a solvent and subsequently recrystallized into the desired form under controlled temperature and pressure conditions in a sealed system [⟦58⟧].",
+"sec": "Synthesis of VN"
+},
+{
+"d": "10.1039/d2ta02584a",
+"s": "A broad variety of morphologies including NWs, nanorods, NSs, nanospheres, and nanoribbons can be obtained using this approach [⟦58⟧].",
+"sec": "Synthesis of VN"
+},
+{
+"d": "10.1039/d2ta02584a",
+"s": "Under controlled conditions, CVD techniques can produce a diverse range of materials, including oxides, sulfides, nitrides, borides, dichalcogenides, and carbon‐based nanostructures [⟦58⟧, 80].",
+"sec": "Synthesis of VN"
+},
+{
+"d": "10.1039/d2ta02584a",
+"s": "For example, Chakrapani et al. used a hot‐filament chemical vapor deposition (HFCVD) method combined with a nitridation process to synthesize 2D TMNs [⟦58⟧, 81].",
+"sec": "Synthesis of VN"
+},
+{
+"d": "10.1039/d2ta02584a",
+"s": "Magnetron sputtering is a physical vapor deposition (PVD) method in which a metal target acting as a cathode (e.g., vanadium) is bombarded with energetic ions (Ar+ and N+/N2 +) generated in an argon/nitrogen plasma, resulting in the ejection of metal atoms and secondary electrons [⟦58⟧].",
+"sec": "Synthesis of VN"
+},
+{
+"d": "10.1039/d2ta02584a",
+"s": "Magnetron sputtering has been widely applied for the synthesis of TMNs, enabling control over surface morphology, porosity, and electrochemical properties [⟦58⟧].",
+"sec": "Synthesis of VN"
+},
+{
+"d": "10.1039/d2ta02584a",
+"s": "Overall, magnetron sputtering is an efficient method for the synthesis of VN thin‐film electrodes because of its precise controllability, scalability, and capability to generate high‐quality nitride films [⟦58⟧].",
+"sec": "Synthesis of VN"
+}
+]
+},
+"W4380048182": {
+"pmc": "PMC10248543",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4392102913": {
+"pmc": "PMC10934314",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d2ta02584a",
+"s": "Moreover, the nitrogen atoms in transition metal nitrides occupy gaps in the metal lattices, leading to lattice expansion and an increase in d electrons’ density of states so that transition metal nitrides exhibit excellent conductivity, similar to metals [⟦16⟧,17].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4391882824": {
+"pmc": "PMC11068572",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1021/acscatal.2c01618",
+"s": "Indeed, physical shielding is generally claimed as the explanation to prevent reconstruction of electrocatalysts covered by thick and dense coatings40–⟦42⟧.",
+"sec": "Mechanism behind the structural stability during CO2RR"
+}
+]
+},
+"W7125808398": {
+"pmc": "PMC12838226",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4402647625": {
+"pmc": "PMC11558078",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4366987310": {
+"pmc": "PMC10126579",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W7204889161": {
+"pmc": "PMC13631290",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4317517552": {
+"pmc": "PMC9917774",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1ma01220g",
+"s": "It means that probably weaker native oxide films have been formed in 99.5% Al 0.5% Fe and 99% Al 1% Fe anodes from the beginning [14,33,34,⟦35⟧,36].",
+"sec": "3. Results and Discussion"
+}
+]
+},
+"W4412389783": {
+"pmc": "PMC12298677",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1ma01220g",
+"s": "The addition of a small amount of Mg (0.1~1 wt%) and Zn (0.1~0.55 wt%) to the Al 1XXX alloys led to the formation of β-(Al3Mg2), τ-(Mg32(Al, Zn)49) phases [⟦29⟧].",
+"sec": "1. Introduction"
+},
+{
+"d": "10.1039/d1ma01220g",
+"s": "Adding suitable amount of Zn is beneficial for mechanical properties [24,53,54,55] and corrosion resistance [⟦29⟧,30,31,56] of the Al-Si alloys.",
+"sec": "1. Introduction"
+}
+]
+},
+"W4401666495": {
+"pmc": "PMC11330513",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1ma01220g",
+"s": "For example, the amount of Mg in the 2024 alloy is less than 7075 and 5083 samples, and according to the investigation of Wen et al.42, corrosion resistance increases with a higher amount of Al–Mg combination42,⟦43⟧.",
+"sec": "Results and discussion"
+}
+]
+},
+"W4365515090": {
+"pmc": "PMC10142962",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1ma01220g",
+"s": "The impedance is mostly increased at a low studied frequency, suggesting Rct where the cathodic reaction is slowed down [⟦57⟧].",
+"sec": "3. Results and Discussion"
+},
+{
+"d": "10.1039/d1ma01220g",
+"s": "The high and middle frequency capacitive loops of both coatings are smaller in size compared to the low frequency, as shown in the inset of Figure 9a, which suggests that the corrosion protection provided by Rct caused at coating/steel interface, where some oxides are formed and inhibit the transfer of electrons from the steel substrate [⟦57⟧].",
+"sec": "3. Results and Discussion"
+}
+]
+},
+"W4310707848": {
+"pmc": "PMC9715911",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/cey2.207",
+"s": "Xia et al. prepared the S self-doped activated camellia (SA-Came) carbon nanospheres from camellia flowers through a hydrothermal treatment–pyrolysis route (Fig. 12a) [⟦174⟧].",
+"sec": "Waste-Derived Bifunctional Catalysts for OWE"
+},
+{
+"d": "10.1002/cey2.207",
+"s": "a Scheme of the preparation of SA-Came nanospheres. b SEM image of SA-Came. c LSV curve and d Chronoamperometry analysis of the SA-Came assisted water electrolyzer [⟦174⟧].",
+"sec": "Waste-Derived Bifunctional Catalysts for OWE"
+}
+]
+},
+"W4407748514": {
+"pmc": "PMC11858120",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/cey2.207",
+"s": "These properties are particularly beneficial for enhancing the conductivity and cycling stability of electrodes in supercapacitors and batteries [⟦26⟧,27].",
+"sec": "3. Preparation Methods for Biomass-Derived Porous Carbon Materials"
+}
+]
+},
+"W4402332226": {
+"pmc": "PMC11416529",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W7161578767": {
+"pmc": "PMC13181729",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4389786731": {
+"pmc": "PMC10724157",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4304630328": {
+"pmc": "PMC9611847",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/cey2.207",
+"s": "Xia et al. [⟦35⟧] prepared a sulfur self-doped carbon material with Camellia japonica containing natural sulfur as a raw material and used it as an electrode material to achieve a specific capacitance of 125.42 F/g at a current density of 2 A/g.",
+"sec": "2. Advantages of Plant-Derived Carbon Materials"
+}
+]
+},
+"W4288720576": {
+"pmc": "PMC9370815",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/cey2.207",
+"s": "A variety of biomasses have been converted into biochar materials for applications including electrochemical supercapacitors [5,⟦6⟧,7,8], electrosynthesis [9,10], and environmental remediation [11,12,13].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4297523772": {
+"pmc": "PMC9565513",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4413255437": {
+"pmc": "PMC12383750",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/cey2.207",
+"s": "In an attempt to enhance the electrochemical characteristics of biochar, researchers have studied heteroatom doping for the substitution of the carbon matrix by elements like nitrogen, sulfur and phosphorus [24,25,⟦26⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4407643278": {
+"pmc": "PMC11858159",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/cey2.207",
+"s": "Biomass-based activated carbon (AC) has been made from sources like waste perilla frutescens, camellia, and rice husk with capacitance values of 270, 125, and 163 F g−1, respectively [14,15,⟦16⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4395455856": {
+"pmc": "PMC11168099",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/cey2.207",
+"s": "The X-ray photoelectron spectra (XPS) of the C1s in bare GR were deconvoluted into three peaks at binding energies of 284.5 eV, 284.9 eV, and 285.9 eV corresponding to sp2-hybridized C <svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.0\" width=\"13.200000pt\" height=\"16.000000pt\" viewBox=\"0 0 13.200000 16.000000\" preserveAspectRatio=\"xMidYMid meet\"><metadata> Created by potrace 1.16, written by Peter Selinger 2001-2019 </metadata><g transform=\"translate(1.000000,15.000000) …",
+"sec": "Results and discussion"
+},
+{
+"d": "10.1002/cey2.207",
+"s": "In contrast, the expanded and deconvoluted XPS spectra of C1s of ANT/GR show four contributions at 284.4 eV, 284.7 eV, 285.5 eV, and 286.1 eV for C <svg xmlns=\"http://www.w3.org/2000/svg\" version=\"1.0\" width=\"13.200000pt\" height=\"16.000000pt\" viewBox=\"0 0 13.200000 16.000000\" preserveAspectRatio=\"xMidYMid meet\"><metadata> Created by potrace 1.16, written by Peter Selinger 2001-2019 </metadata><g transform=\"translate(1.000000,15.000000) scale(0.017500,-0.017500)\" fill=\"currentColor\" …",
+"sec": "Results and discussion"
+}
+]
+},
+"W4315652369": {
+"pmc": "PMC9858659",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/cey2.207",
+"s": "Nitrogen (N) [14], sulfur (S) [⟦15⟧], and boron (B) [16] are generally used as the doping element.",
+"sec": "1. Introduction"
+}
+]
+},
+"W4409831488": {
+"pmc": "PMC12409846",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4411358250": {
+"pmc": "PMC12598808",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W7126271559": {
+"pmc": "PMC12897950",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/cey2.207",
+"s": "The potential combination of sulfur-modified concrete with polymer fiber reinforcement represents a promising, yet largely unexplored, research direction [⟦14⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4410824748": {
+"pmc": "PMC12376712",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4413835345": {
+"pmc": "PMC12424446",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1016/j.cej.2022.135503",
+"s": "For example, Lim et al. deposited core–shell–shell structured UCNPs (NaYF4:Yb, Nd, Tm@NaYF4:Yb, Nd@NaYF4) and ZnFe2O4 sequentially on the TiO2 nanorods.⟦119⟧ Compared with pure UCNPs, the PL spectrum of the TiO2/ZnFe2O4/UCNPs photoanodes under 980 nm light excitation showed a significant reduction in UV and blue-light emission intensities, indicating effective energy transfer from UCNPs to TiO2 and ZnFe2O4.",
+"sec": "Novel LbL-assembled photoelectrodes for PEC water splitting"
+}
+]
+},
+"W4294308108": {
+"pmc": "PMC9457290",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1016/j.cej.2022.135503",
+"s": "Additional light absorbers with narrower bandgaps have been introduced to solve the problems of wide-bandgap oxide semiconductors [14,15,16,17,18,19,⟦20⟧,21,22].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4379769356": {
+"pmc": "PMC10427382",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W7124552247": {
+"pmc": "PMC12923844",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W7126212223": {
+"pmc": "PMC12970234",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/app9010016",
+"s": "In a PEC water splitting system, the cathode is responsible for the hydrogen evolution reaction (HER), and the anode handles the oxygen evolution reaction (OER) [193, ⟦194⟧].",
+"sec": "PEC Applications of OS and HP Based Photoelectrodes"
+},
+{
+"d": "10.1016/j.ceramint.2020.09.261",
+"s": "Therefore, both HER and OER must proceed smoothly to develop a high‐efficiency system [195, ⟦196⟧, ⟦197⟧].",
+"sec": "PEC Applications of OS and HP Based Photoelectrodes"
+},
+{
+"d": "10.1016/j.jcat.2020.06.012",
+"s": "Therefore, both HER and OER must proceed smoothly to develop a high‐efficiency system [195, ⟦196⟧, ⟦197⟧].",
+"sec": "PEC Applications of OS and HP Based Photoelectrodes"
+}
+]
+},
+"W4377564776": {
+"pmc": "PMC10193030",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1016/j.compositesb.2019.107071",
+"s": "In order to utilize such hydrogen energy, water electrolyzer (Gago et al., 2016; ⟦An et al., 2019⟧; Klose et al., 2020; ⟦Janani et al., 2021⟧) and fuel cell (Du et al., 2016; Ren et al., 2022; Reshetenko et al., 2022) technologies are attracting attention.",
+"sec": "1 Introduction"
+},
+{
+"d": "10.1021/acssuschemeng.1c06514",
+"s": "In order to utilize such hydrogen energy, water electrolyzer (Gago et al., 2016; ⟦An et al., 2019⟧; Klose et al., 2020; ⟦Janani et al., 2021⟧) and fuel cell (Du et al., 2016; Ren et al., 2022; Reshetenko et al., 2022) technologies are attracting attention.",
+"sec": "1 Introduction"
+}
+]
+},
+"W7171432486": {
+"pmc": "PMC13466902",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1021/acssuschemeng.1c06514",
+"s": "The currently used coating and surface modification technologies frequently cannot provide a trade-off between scalability, durability, and electrochemical performance, particularly in complicated multi-layered structures and novel battery chemistries [1,2,3,⟦4⟧,5].",
+"sec": "1. Introduction"
+}
+]
+},
+"W7115791359": {
+"pmc": "PMC12735018",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1016/j.cej.2021.132086",
+"s": "At larger scales, direct plasma fluorination of GO has been demonstrated at ~9 kg h−1, producing F-doped materials for high-performance supercapacitors with energy densities of 25.9 Wh kg−1 and stable cycling over 20,000 cycles [⟦193⟧].",
+"sec": "3. Progress of APP Technology on Material Science"
+}
+]
+},
+"W7153346972": {
+"pmc": "PMC13449277",
+"ok": false,
+"err": true,
+"at": "2027-01-01",
+"tries": 1
+},
+"W4406216818": {
+"pmc": "PMC11878345",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4220717766": {
+"pmc": "PMC8917148",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1016/j.cej.2021.132086",
+"s": "In addition, XPS results show that fluoride ions remain within rGO even after the lightscribe step to some extent, which promotes the electrochemical properties of the rGO⟦38⟧.",
+"sec": "Results and discussion"
+},
+{
+"d": "10.1016/j.cej.2021.132086",
+"s": "Fluorine bonds not only improve the electrochemical reactions via generating polar states, but also increase the dielectric constant of GO, which leads to an increase in energy storage capacity⟦38⟧.",
+"sec": "Results and discussion"
+}
+]
+},
+"W4309842607": {
+"pmc": "PMC9729354",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1016/j.cej.2021.132086",
+"s": "Even under conditions of ambient pressure, plasma treatment can be applied to powder and sample solutions, resulting in an increase in discharge current (Ghanashyam and Jeong, 2020; ⟦Sim et al., 2022⟧).",
+"sec": "1 Introduction"
+}
+]
+},
+"W7170139892": {
+"pmc": "PMC13396649",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W7222703304": {
+"pmc": "PMC13673144",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1016/j.cej.2021.132086",
+"s": "Generally, after synthesizing GO by the Hummers' technique,54 researchers utilized other fabrication methods for the formation of numerous GO-based nanocomposites.55 For example, Sim et al. fabricated fluorine-functionalized GO composites through a plasma treatment process.⟦33⟧ The synthesized GO-based composites were applied for supercapacitors.",
+"sec": "Synthesis of GO-based nanocomposites"
+},
+{
+"d": "10.1016/j.cej.2021.132086",
+"s": "The large-scale synthesis of fluorine-doped graphene oxide with improved power density and energy density was achieved through a plasma treatment process for high-performance supercapacitor applications.⟦33⟧ The authors mentioned that the inherent covalent bond nature of 2D carbon-based materials may not be suitable for supercapacitor applications.",
+"sec": "Synthesis of GO-based nanocomposites"
+},
+{
+"d": "10.1016/j.cej.2021.132086",
+"s": "It is noteworthy to mention that KMnO4, H2SO4, and sodium nitrate were used in the synthesis process, and it is a solvent-free scale-up doping approach to obtain FGO through plasma treatment at ambient pressure.⟦33⟧",
+"sec": "Synthesis of GO-based nanocomposites"
+}
+]
+},
+"W4366463935": {
+"pmc": "PMC10294763",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "Their observed correlational effect can potentially decrease mortality and morbidity via co/secondary infections and super-infections.⟦37⟧ Using deterministic dynamic transmission model in Japan, a probable incremental disease burden of invasive Hib disease was recorded in children under 5 years old if reduced COVID-19 vaccination rate persisted.38 Similar to many live-attenuated vaccines, influenza vaccines have also been widely reported to lower the risk of SARS-CoV-2 infections, but their …",
+"sec": "Can routine immunization alleviate COVID-like outbreaks?"
+}
+]
+},
+"W4403216928": {
+"pmc": "PMC11510474",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "Vaccination against COVID-19 is strongly recommended for individuals with CLDs to mitigate virus spread and safeguard public health [⟦142⟧].",
+"sec": "8. Preventive Strategies for Managing CLDs"
+}
+]
+},
+"W4400250697": {
+"pmc": "PMC11302778",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "The prevalence of secondary or co-infections associated with COVID reached as high as 45.0%, posing an additional challenge during the pandemic.[⟦16⟧] Among these co-infections, Pneumococcus emerged as the most common pathogen that was co-infected with COVID, further complicating the clinical picture.",
+"sec": "INTRODUCTION"
+},
+{
+"d": "10.3390/vaccines9121507",
+"s": "The intersection of Pneumococcal pneumonia and COVID mortality, particularly with increasing age, can be as high as 25%, emphasising the vulnerability of older populations.[⟦16⟧]",
+"sec": "INTRODUCTION"
+},
+{
+"d": "10.3390/vaccines9121507",
+"s": "It is noteworthy that more than 50% of COVID-related deaths in India occurred in the 50-70 years age group, emphasising that Pneumococcal vaccination in the era of COVID has gained even greater relevance as a crucial public health measure.[⟦16⟧]",
+"sec": "INTRODUCTION"
+}
+]
+},
+"W7163566827": {
+"pmc": "PMC13238029",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4401410816": {
+"pmc": "PMC11359888",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "The most common co-infecting pathogen during the Coronavirus Disease 2019 (COVID-19) pandemic was Streptococcus pneumoniae [⟦7⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4311856754": {
+"pmc": "PMC9776999",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "Nevertheless, since vaccination is beneficial per se, it has been suggested that pneumococcal vaccination can, to some extent, provide additional protection to COVID-19 patients, reducing the morbidity and mortality [⟦85⟧].",
+"sec": "4. Discussion"
+}
+]
+},
+"W4407660555": {
+"pmc": "PMC11860627",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "In addition, studies have shown that individuals who experience milder symptoms of SARS-CoV-2 infection, such as fever, mild or moderate coughing, and shortness of breath, can have higher carriage rates of S. pneumoniae than those not infected with SARS-CoV-2 [⟦8⟧].",
+"sec": "1. Introduction"
+},
+{
+"d": "10.3390/vaccines9121507",
+"s": "Furthermore, infection with SARS-CoV-2 can compromise the immune system and is considered a primary risk factor for IPD [⟦8⟧,9].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4375841869": {
+"pmc": "PMC10222139",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "The simultaneous coexistence of these pathogens in people over 65 years of age may worsen the existing progression, and the immunosuppression of any of these infections may increase susceptibility to other infections [2,3,4,⟦5⟧].",
+"sec": "1. Introduction"
+},
+{
+"d": "10.3390/vaccines9121507",
+"s": "Being infected with COVID-19 is also a risk factor for pneumococcal disease, as it weakens immune function [⟦5⟧].",
+"sec": "4. Discussion and Conclusions"
+}
+]
+},
+"W4410746447": {
+"pmc": "PMC12107955",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "The COVID-19 pandemic, triggered by the SARS-CoV-2 and first reported in December 2019, was declared a Public Health Emergency of International Concern by the World Health Organization (WHO) on March 11, 2020 [⟦1⟧].",
+"sec": "Introduction"
+},
+{
+"d": "10.3390/vaccines9121507",
+"s": "The virus spreads mainly via respiratory droplets, affecting the upper respiratory tract with effects ranging from mild symptoms to severe conditions, especially in individuals over 60 years old or those with comorbidities [⟦1⟧].",
+"sec": "Introduction"
+},
+{
+"d": "10.3390/vaccines9121507",
+"s": "Similarly, Im et al. confirmed S. pneumoniae as the most common bacterial coinfection in COVID-19 patients [⟦1⟧].",
+"sec": "Discussion"
+},
+{
+"d": "10.3390/vaccines9121507",
+"s": "Previous research has indicated that pneumococcal vaccination, especially with PCV-13, can provide preventive benefits against infections, including those associated with COVID-19 [⟦1⟧].",
+"sec": "Discussion"
+},
+{
+"d": "10.3390/vaccines9121507",
+"s": "Our results highlight the importance of vaccination in reducing mortality, complications, and severe infections in coinfected patients, supporting recommendations for vaccination against S. pneumoniae with PCV-13 and PPV-23 vaccines to minimize the risk of coinfections, which may further reduce the risk of severe infections, including COVID-19, in children and the elderly [⟦1⟧].",
+"sec": "Discussion"
+}
+]
+},
+"W4393193282": {
+"pmc": "PMC11044189",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "Specifically, in patients aged >65 years, pneumonia-related COVID-19 mortality was observed to be 23% [⟦4⟧].",
+"sec": "Introduction"
+}
+]
+},
+"W4413684292": {
+"pmc": "PMC12469307",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "Pneumococcal vaccination was administered during the COVID-19 pandemic to prevent morbidity and mortality from co-/secondary infections and superinfections [⟦18⟧].",
+"sec": "3. Results"
+}
+]
+},
+"W4286751276": {
+"pmc": "PMC9308173",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "In a recent study, S. pneumoniae was deemed to be the most common co-infecting pathogen with a 59.5% coinfection rate in COVID-19 patients.⟦13⟧",
+"sec": "Imaging of COVID-19"
+},
+{
+"d": "10.3390/vaccines9121507",
+"s": "In addition, it is imperative that patients at high risk for superimposed pneumococcal infection obtain their pneumococcal vaccine for prevention.⟦13⟧",
+"sec": "Imaging of COVID-19"
+}
+]
+},
+"W7202095516": {
+"pmc": "PMC13646837",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.3390/vaccines9121507",
+"s": "During this period, pneumococcal vaccination was strongly promoted as part of respiratory infection prevention strategies [11,⟦12⟧].",
+"sec": "Introduction"
+}
+]
+},
+"W4319312130": {
+"pmc": "PMC9902437",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1en00529d",
+"s": "The eco-friendly hydrogen generation by urea-assisted water electrolysis using spinel M2GeO4 (M = Fe, Co) as an active electrocatalyst was done by the Choi research group⟦29⟧.",
+"sec": "Introduction"
+}
+]
+},
+"W4311533697": {
+"pmc": "PMC9736576",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1en00529d",
+"s": "A very similar synthesis was reported in [⟦30⟧]: the changes concerned the temperature of the heating step in the hydrothermal setup (160 °C) and that of the thermal treatment of the drying step (90 °C).",
+"sec": "3. Syntheses"
+},
+{
+"d": "10.1039/d1en00529d",
+"s": "In some cases, peak broadening (such as reported in [⟦30⟧]) or satellites can suggest the presence of a small number of Fe3+ ions.",
+"sec": "4. Physico-Chemical Properties"
+},
+{
+"d": "10.1039/d1en00529d",
+"s": "The presence of germanium as Ge4+ ions is demonstrated by collecting the 3d5/2 spectrum (peak at about 31.7 eV) [28] or the 2p3/2 spectrum (peak at about 1220 eV) [⟦30⟧].",
+"sec": "4. Physico-Chemical Properties"
+},
+{
+"d": "10.1039/d1en00529d",
+"s": "GFO was also recently used as electrochemical catalysts for the urea oxidation reaction (UOR) [⟦30⟧].",
+"sec": "5. Applications"
+}
+]
+},
+"W4220977570": {
+"pmc": "PMC8955885",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1en00529d",
+"s": "Amongst the various non-noble metal alternatives like copper [15], cobalt [16], iron [⟦17⟧], etc., it was found that nickel-based non-noble metal catalysts showed better electrocatalytic activity for urea electro-oxidation [18,19,20].",
+"sec": "1. Introduction"
+}
+]
+},
+"W7163214460": {
+"pmc": "PMC13360373",
+"ok": false,
+"err": true,
+"at": "2027-01-01",
+"tries": 1
+},
+"W4226317137": {
+"pmc": "PMC9159089",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/smll.202103613",
+"s": "The ZABs were originally developed as primary batteries; however, many different types of them have been demonstrated using a bifunctional electrocatalysts for recharging, flexible design, or solar-coupled rechargeable systems.8–17 Despite the high applicability of ZABs in various fields, the large overpotential at the air cathode during the charge and discharge cycles seriously hinders the practical application of the ZABs because of the sluggish kinetics of oxygen in the multi-step electron …",
+"sec": "Introduction"
+}
+]
+},
+"W4378085201": {
+"pmc": "PMC10254328",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1002/smll.202103613",
+"s": "References [46,47,48,49,50,51,52,⟦53⟧,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68] are cited in the supplementary materials.",
+"sec": "Supplementary Materials"
+}
+]
+},
+"W4225341291": {
+"pmc": "PMC8965501",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "However, with the development of synthetic technique, the targeted bioimaging and cancer therapy have been expanded to a broader field, such as uptake accumulation, charge or pH, targeting agent, self-targeting, drug delivery, light-activate theranostic, metabolism and precise therapy via different CDs and their nanocomposites (Figure 1 and Table 1) 116-⟦166⟧.",
+"sec": "1. Introduction"
+}
+]
+},
+"W4388637289": {
+"pmc": "PMC10641086",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4285726458": {
+"pmc": "PMC9335407",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "An example of a work in which red light was used to excite CD nanoparticles was demonstrated by Ge et al.,62 who obtained 38.5% iHCE and demonstrated in vivo studies on mice.⟦63⟧ Similarly, Geng et al. presented nitrogen and oxygen codoped CDs with 38.3% iHCE at 808 nm.100 Higher iHCE was obtained for supra-carbon nanodots: 52% for 732 nm and 53% for 808 nm.101",
+"sec": "Results and Discussion"
+}
+]
+},
+"W4280646198": {
+"pmc": "PMC9158127",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Kim et al. reported CQDs (S-CDs) from Camellia japonica with NIR absorbance (⟦Kim et al., 2021⟧).",
+"sec": "Characterization Techniques of Carbon Quantum Dots"
+},
+{
+"d": "10.1039/d1nr03999g",
+"s": "Here Kim et al. synthesized sulfur-doped CQD (S-CDs) from Camellia Japonica flowers for efficient photothermal therapy (⟦Kim et al., 2021⟧).",
+"sec": "Applications"
+}
+]
+},
+"W4304783136": {
+"pmc": "PMC9597315",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "They demonstrated a complete tumor ablation at low laser powers due to their high PCE (⟦Kim et al., 2021⟧).",
+"sec": "Photothermal applications"
+}
+]
+},
+"W4281708147": {
+"pmc": "PMC9183192",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Precursors can be citric acid, saccharides, ethylene glycol, and even the abundantly available biomass, such as waste cotton linter [18], olive solid wastes [19], orange juice [20], bitter apple peel [21], shrimp egg [22], muskmelon peel [23], ginkgo leaves [24], eggshell membranes [25], extract of waste tea [26], egg yolk [27], pine pollen [28], Colocasia esculenta leaves [29], Camellia japonica flowers [⟦30⟧], and other organic wastes [31,32].",
+"sec": "2. Preparation and Modification of CDs"
+}
+]
+},
+"W4401335483": {
+"pmc": "PMC11300426",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4391533225": {
+"pmc": "PMC11725112",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Another notable study by Kim et al. ⟦[170]⟧ also underscored the significance of designing CDs with enhanced NIR absorbance for efficacious cancer treatment.",
+"sec": "Application of carbon dots in photo-induced cancer treatment"
+},
+{
+"d": "10.1039/d1nr03999g",
+"s": "In vitro investigations conducted in this research shed light on the photothermal properties of CDs derived from Camellia japonica ⟦[170]⟧.",
+"sec": "Application of carbon dots in photo-induced cancer treatment"
+},
+{
+"d": "10.1039/d1nr03999g",
+"s": "By utilizing cultured cancer cells, such as MCF-7 cells, as a model, the study effectively demonstrated the cellular uptake and localization of these bioinspired CDs ⟦[170]⟧.",
+"sec": "Application of carbon dots in photo-induced cancer treatment"
+},
+{
+"d": "10.1039/d1nr03999g",
+"s": "The photothermal conversion efficiency of the CDs under NIR laser irradiation was examined, revealing their remarkable ability to convert NIR light into heat ⟦[170]⟧.",
+"sec": "Application of carbon dots in photo-induced cancer treatment"
+},
+{
+"d": "10.1039/d1nr03999g",
+"s": "The study employed a murine tumor model to evaluate the therapeutic efficacy of bioinspired CDs in vivo ⟦[170]⟧.",
+"sec": "Application of carbon dots in photo-induced cancer treatment"
+},
+{
+"d": "10.1039/d1nr03999g",
+"s": "NIR laser irradiation was applied to the tumor site post-intravenous administration of CDs, resulting in effective photothermal ablation of the tumor ⟦[170]⟧.",
+"sec": "Application of carbon dots in photo-induced cancer treatment"
+}
+]
+},
+"W4412387283": {
+"pmc": "PMC12301663",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Kim synthesized sulfur-doped CDs (S-CDs) with strong NIR absorption, achieving a photothermal conversion efficiency of 55.4% (⟦Kim et al., 2021⟧).",
+"sec": "2 Nanomaterials for photothermal therapy"
+}
+]
+},
+"W4414625257": {
+"pmc": "PMC12461562",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W7168419492": {
+"pmc": "PMC13370744",
+"ok": false,
+"err": true,
+"at": "2027-01-01",
+"tries": 1
+},
+"W3213110549": {
+"pmc": "PMC8618595",
+"ok": false,
+"err": true,
+"at": "2027-01-01",
+"tries": 1
+},
+"W4210749846": {
+"pmc": "PMC8840083",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Precursors can be obtained from renewable sources, such as orange juice [61], shrimp egg [62], ginkgo leaves [63], extract of waste tea [64], pine pollen [65], Camellia japonica flowers [⟦66⟧], or waste cotton linter [42].",
+"sec": "2. Strategies for CDs Synthesis"
+}
+]
+},
+"W4403865698": {
+"pmc": "PMC11711356",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W4412941633": {
+"pmc": "PMC12320983",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "These engineered features make BQDs promising agents for photothermal cancer therapy, especially when combined with imaging or drug delivery functionalities.⟦194,195⟧",
+"sec": "Applications of bioinspired QDs for breast cancer treatment"
+}
+]
+},
+"W4417036132": {
+"pmc": "PMC12678670",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "(a) FESEM image and corresponding elemental mapping of synthesized KFP-CDs, showing the distribution of carbon, oxygen, and nitrogen, (b) cell viability assay to determine the cytocompatibility of KFP-CDs on both normal human cells and cancer cell lines [72], (c) schematic illustration of sulfur-doped carbon dot synthesis and their application in photothermal cancer therapy, (d) in vivo photothermal therapeutic efficacy of S-CDs [⟦74⟧]",
+"sec": "Applications of bio source carbon dots cancer biomarker"
+},
+{
+"d": "10.1039/d1nr03999g",
+"s": "Bioinspired sulfur-doped CDs (S-CDs) with strong NIR absorbance were synthesized by Kim et al. [⟦74⟧], from Camellia japonica flowers using a simple hydrothermal method to enhance photothermal conversion efficiency.",
+"sec": "Applications of bio source carbon dots cancer biomarker"
+}
+]
+},
+"W3214555607": {
+"pmc": "PMC8623098",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "These unique features have led to much research development in bioimaging, drug delivery, cancer theranostics, photodynamic therapy, gene therapy, antimicrobial agents, and biosensing [7,8,9,10,11,⟦12⟧,13].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4229001081": {
+"pmc": "PMC9117726",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "And the lower dose of S-CDs was found to have higher PTT performance (⟦Kim et al., 2021⟧).",
+"sec": "3 In Vivo Bioimaging"
+}
+]
+},
+"W4411435510": {
+"pmc": "PMC12184703",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Their conclusions indicated that increasing the temperature to approximately 50 °C led to efficient tumor elimination through a synergistic photothermal effect, triggering irreversible protein denaturation and cell membrane disruption.109,130,⟦131⟧ Likewise, the dual PDT-PTT effect observed in CDs3 highlights its strong potential for tumor ablation, where ROS-mediated oxidative stress works in tandem with hyperthermia-induced apoptosis, thereby enhancing overall therapeutic efficacy.109,⟦131⟧,132",
+"sec": "Results and Discussion"
+}
+]
+},
+"W4416426271": {
+"pmc": "PMC12925875",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "CDs with extended π-conjugation structures exhibit superior NIR absorption and deep-tissue penetration for PTT.6 Functionalization with carbonyl or sulfoxide groups can shift absorption toward the NIR region, enhancing PCE.241 Sulfur-doped CDs synthesized from Camellia japonica flowers achieved a PCE of 55.4% under an 808 nm laser, confirming their effectiveness for cancer phototherapy.⟦242⟧",
+"sec": "Factors influencing the efficacy of CDs in cancer therapy"
+}
+]
+},
+"W4413785934": {
+"pmc": "PMC12423852",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Recently, bioinspired CDs have been explored as a green source for the synthesis of CDs as it aids in improved biocompatibility and optical properties. *−⟦*⟧ * Moreover, the use of biomass-derived carbon precursors reduces preparation costs and could aid in the green recycling of resources, for instance, in the utilization of waste. *,* Since most of the CDs synthesized using biomass show bare minimum or nil absorbance in the NIR region, they have been mainly exploited for sensing, bioimaging, …",
+"sec": "Introduction"
+}
+]
+},
+"W4313466504": {
+"pmc": "PMC9821771",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "The power density of the NIR laser was optimized to prevent normal tissue damage occurring by the laser power itself without PTT agents, as reported previously [31,⟦32⟧].",
+"sec": "2. Results"
+}
+]
+},
+"W4327924021": {
+"pmc": "PMC10209134",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "It has been reported that photo-irradiation with relatively high laser power can cause photodamage to normal tissues ⟦[46⟧,47].",
+"sec": "Results and discussion"
+}
+]
+},
+"W4220772791": {
+"pmc": "PMC8949487",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Previously, the power density of the 808 nm laser was optimally adjusted to prevent unnecessary damage in normal tissue owing to laser power alone, without any PTT agent [23,⟦24⟧].",
+"sec": "3. Results and Discussion"
+}
+]
+},
+"W4367626307": {
+"pmc": "PMC10224139",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Although many different types of PTT agents have shown great promise in cancer treatment, the optimization of nanoparticles is still required to overcome the limitations of nanoagent-based PTT, such as low tumor targetability, short tumor retention, poor biocompatibility, potential long-term toxicity, and complicated synthetic processes [17,18,⟦19⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4406159152": {
+"pmc": "PMC11708297",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Also, CDs with potential uses for the administration of drugs against cancer are considered advantageous systems to control drug release in the organism and increase the efficiency of treatments and reduce their toxicity [27–⟦30⟧].",
+"sec": "Introduction"
+}
+]
+},
+"W4411222042": {
+"pmc": "PMC12187729",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "As shown in Figure 3G , the photothermal conversion efficiency (PCE) for IMPP-c NPs was calculated through linear regression analysis against both IMPP-c and DI water values, yielding a PCE value of 67.9%—a result derived from methodologies detailed within the Supporting information—which ranks among the highest for both organic and inorganic materials as indicated in Table 1 in the Supporting Information The pronounced photothermal conversion characteristics exhibited by IMPP-c may be …",
+"sec": "Results and discussion"
+}
+]
+},
+"W4320492331": {
+"pmc": "PMC9964456",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Although many different types of nanomaterials (e.g., synthetic-polymer-, noble-metal-, and carbon-based nanomaterials) have been developed and used as PTT agents, owing to their strong light absorption, high photothermal properties, and excellent photostability, most of them are not approved yet for clinical applications because of their poor biocompatibility and potential long-term toxicity [4,⟦5⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W3207082987": {
+"pmc": "PMC8537849",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "Previously, the power density of an 808 nm laser was determined optimal, capable of avoiding the unnecessary photothermal effect of only laser power, without any PTT agent [26,⟦27⟧].",
+"sec": "3. Results and Discussion"
+}
+]
+},
+"W7225326572": {
+"pmc": "PMC13861506",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1039/d1nr03999g",
+"s": "CDs represent highly relevant systems that can be synthesized from bio-based and renewable reagents such as lignin, plant or food waste via hydrothermal or microwave-assisted carbonization [133,⟦143⟧,144].",
+"sec": "4. Organic Nanoparticles"
+},
+{
+"d": "10.1039/d1nr03999g",
+"s": "Another interesting example of bio-based CDs was reported by Kim et al. in 2021 [⟦143⟧].",
+"sec": "4. Organic Nanoparticles"
+},
+{
+"d": "10.1039/d1nr03999g",
+"s": "C-NPs, particularly CNSI and CDs, are generally synthesized through relatively simple bottom-up or top-down approaches and can achieve high PCE values, typically around 50–60% for optimized CDs and CNSI [131,133,134,⟦143⟧].",
+"sec": "4. Organic Nanoparticles"
+}
+]
+},
+"W4400071004": {
+"pmc": "PMC11238620",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W7117885075": {
+"pmc": "PMC12756335",
+"ok": true,
+"at": "2027-01-01",
+"ctx": []
+},
+"W3096376333": {
+"pmc": "PMC7663192",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1016/j.ceramint.2020.09.261",
+"s": "Metal oxides are widely used in many applications such as optical coatings, transparent conducting oxides (TCOs), photocatalysis, sensors and photo-electrochemistry [1,2,3,4,⟦5⟧,⟦6⟧,⟦7⟧].",
+"sec": "1. Introduction"
+},
+{
+"d": "10.1016/j.apsusc.2019.07.162",
+"s": "Metal oxides are widely used in many applications such as optical coatings, transparent conducting oxides (TCOs), photocatalysis, sensors and photo-electrochemistry [1,2,3,4,⟦5⟧,⟦6⟧,⟦7⟧].",
+"sec": "1. Introduction"
+},
+{
+"d": "10.1016/j.jcat.2020.06.012",
+"s": "Metal oxides are widely used in many applications such as optical coatings, transparent conducting oxides (TCOs), photocatalysis, sensors and photo-electrochemistry [1,2,3,4,⟦5⟧,⟦6⟧,⟦7⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4220758686": {
+"pmc": "PMC9003420",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1016/j.ceramint.2020.09.261",
+"s": "The splitting of water under solar radiation or a light source of suitable wavelength is pertinent to the advent of new photocatalysts [1,⟦2⟧].",
+"sec": "1. Introduction"
+},
+{
+"d": "10.1016/j.jcat.2020.06.012",
+"s": "These problems have been addressed by engineering the appropriate bandgap and improving charge-recombination ratios or electron affinities for a radiation source using a combination of semiconducting materials with conducting oxides of metals or non-metals [4,⟦5⟧].",
+"sec": "1. Introduction"
+},
+{
+"d": "10.3390/ma13010114",
+"s": "Therefore, doping of g-C3N4 with other materials such as cadmium sulphide, molybdenum disulphide, gold, graphene and low dimension carbon-based materials supports the suppression of rapid charge recombinations and narrows the bandgap, which is highly required for large-scale photocatalytic H2 production [14,⟦15⟧].",
+"sec": "1. Introduction"
+}
+]
+},
+"W4415719906": {
+"pmc": "PMC12610124",
+"ok": true,
+"at": "2027-01-01",
+"ctx": [
+{
+"d": "10.1149/1945-7111/abc593",
+"s": "With these distinct structural and performance advantages, SACs have shown great potential for selectively regulating multi-carbon products (especially C2 products) in CO2RR [74,⟦75⟧], consistent with the critical role of Cu-based catalysts in C2 product formation.",
+"sec": "3. Active Center Tuning"
+}
+]
 }
 }
