@@ -56677,6 +56677,18 @@
   ],
   "press": [
    {
+    "date": "2026-12-31",
+    "title": "정진욱 의원, 아·태 평화상 첫 대상…5·18 정신·균형발전 활동 평가 (심욱 교수 아·태 학술상, 최진욱 연구원 신진과학자상 수상)",
+    "url": "https://www.mt.co.kr/policy/2026/12/31/2026123020170367686",
+    "src": "seed"
+   },
+   {
+    "date": "2026-12-30",
+    "title": "[2026 에너지·친환경 기술대상] 수전해 소재·부품·장비 국산화 나서 (㈜닐사이언스)",
+    "url": "https://www.joongang.co.kr/article/25491882",
+    "src": "seed"
+   },
+   {
     "date": "2026-08-08",
     "title": "SAINT 심욱 교수, 스승의 날 교육부장관 표창 수상",
     "url": "https://saint.skku.edu/05_01/157",
@@ -57190,6 +57202,18 @@
      "text": "Prof. Uk Sim — Technical Seminar, SK hynix",
      "text_ko": "심욱 교수 — SK하이닉스 기술세미나",
      "page": "presentation"
+    },
+    {
+     "date": "2026.12.31",
+     "kind": "press",
+     "text": "정진욱 의원, 아·태 평화상 첫 대상…5·18 정신·균형발전 활동 평가 (심욱 교수 아·태 학술상, 최진욱 연구원 신진과학자상 수상)",
+     "link": "https://www.mt.co.kr/policy/2026/12/31/2026123020170367686"
+    },
+    {
+     "date": "2026.12.30",
+     "kind": "press",
+     "text": "[2026 에너지·친환경 기술대상] 수전해 소재·부품·장비 국산화 나서 (㈜닐사이언스)",
+     "link": "https://www.joongang.co.kr/article/25491882"
     },
     {
      "date": "2026.12.29",
