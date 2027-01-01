@@ -148,6 +148,10 @@
    "s": "<b>NEEL 단체 축구관람</b>",
    "t": "<b>NEEL Group Soccer Match Viewing</b>"
   },
+  "0b0a300d": {
+   "s": "기사는 2026년에 신설된 ‘아·태 평화상’의 첫 대상을 받은 정진욱 국회의원을 중심으로 다뤘습니다.",
+   "t": "The article centers on National Assembly member Jeong Jin-uk, the first Grand Prize winner of the Asia-Pacific Peace Award established in 2026."
+  },
   "0b12570d": {
    "s": "<b>34. 박효리</b>",
    "t": "<b>34. Hyori Park</b>"
@@ -399,6 +403,10 @@
   "1d35161d": {
    "s": "5. 김창구, 김상욱, <b><u>정경화</u></b>, 이혜민, “금속산화물-그래핀 나노복합체의 제조방법 및 금속산화물-그래핀 나노복합체를 이용한 전극 제조방법”, 국내 특허 등록 일자: 2013년 9월 9일, 등록 번호: 1020130107919",
    "t": "5. Changgu Kim, Sanguk Kim, <b><u>Gyoung Hwa Jeong</u></b>, Hyemin Lee, “Method for Preparing a Metal Oxide–Graphene Nanocomposite and Method for Manufacturing an Electrode Using the Metal Oxide–Graphene Nanocomposite”, Korean patent registration date: September 9, 2013, Registration No.: 1020130107919"
+  },
+  "1d5b5fc8": {
+   "s": "사진 출처: 중앙일보",
+   "t": "Photo: JoongAng Ilbo"
   },
   "1d7da1ed": {
    "s": "라이언과 쿠마몬이 보고있다.....",
@@ -840,6 +848,10 @@
    "s": "□ 본 연구 동향 보고에서는 NRR 메커니즘, 주요 측정 기준 및 NRR 전기화학의 구동 방식이 소개되며, 이어서 효율적인 NRR을 위한 전기촉매 설계에 대해 소개한다. 이밖에도 NRR 성능에 영향을 미치는 전해질, 전해액 첨가제, 경쟁반응 억제전략의 연구 동향도 소개하며, 암모니아 합성 응용을 넘어 금속-질소 전지의 전망에 대한 방향성을 제시하였다.",
    "t": "□ This research trend report introduces the NRR mechanism, key measurement criteria, and the operating modes of NRR electrochemistry, followed by electrocatalyst design for efficient NRR. In addition, it introduces research trends in electrolytes, electrolyte additives, and strategies for suppressing competing reactions that affect NRR performance, and presents a direction for the outlook of metal–nitrogen batteries beyond ammonia synthesis applications."
   },
+  "3d9eb768": {
+   "s": "중앙일보 ‘2026 에너지·친환경 기술대상’에 닐사이언스 소개 — 수전해 소재·부품·장비 국산화",
+   "t": "JoongAng Ilbo features NEEL Sciences in its 2026 Energy & Eco-Friendly Technology Awards — localizing water-electrolysis materials, components and equipment"
+  },
   "3f99a5b3": {
    "s": "이를 활용하여 본 연구에서는 다양한 변수를 적용하고 전기화학 반응 결과와의 상관관계를 규명하여 최적화된 전기화학 반응을 예측하였으며, 전기화학 반응에 최적이 되는 전기 촉매의 합성 조건을 얻을 수 있었다.",
    "t": "Using this, the study applied various variables and identified their correlations with the electrochemical reaction results to predict optimized electrochemical reactions, and was able to obtain the synthesis conditions for electrocatalysts that are optimal for electrochemical reactions."
@@ -1176,6 +1188,10 @@
    "s": "KENTECH 입학식!   2022.03.02",
    "t": "KENTECH Entrance Ceremony!   2022.03.02"
   },
+  "5458a51b": {
+   "s": "기사는 인공지능 기반 촉매 설계, 귀금속을 줄인 촉매, 정밀 전극 코팅, 모듈형 스택 통합 기술을 다뤘습니다. 면적 100 cm²의 셀 30개를 쌓은 PEM 스택이 자체 내구성 평가에서 3,744시간을 통과했다는 내용도 실렸습니다.",
+   "t": "The article covers AI-based catalyst design, catalysts with less precious metal, precision electrode coating and modular stack integration. It also reports that a PEM stack of thirty 100 cm² cells passed 3,744 hours in the company's own durability test."
+  },
   "545aab54": {
    "s": "촉매의 선택성 향상을 통한 장수명 수계 이차 전지 시스템 개발",
    "t": "Development of Long-Life Aqueous Secondary Battery Systems through Improved Catalyst Selectivity"
@@ -1271,6 +1287,10 @@
   "5b77a201": {
    "s": "2024-Present. 한국세라믹학회 학술운영이사",
    "t": "2024-Present. Director of Academic Operations, The Korean Ceramic Society"
+  },
+  "5ba0f2ab": {
+   "s": "심욱 교수가 대표이사를 맡고 있는 ㈜닐사이언스가 2026년 12월 30일 중앙일보 ‘2026 에너지·친환경 기술대상’ 기사에 소개되었습니다. 닐사이언스는 2020년에 설립된 대학 기술창업 기업으로, 수전해용 촉매와 전극, 스택을 개발합니다.",
+   "t": "NEEL Sciences, led by Prof. Uk Sim as CEO, was featured on December 30, 2026 in JoongAng Ilbo's coverage of the 2026 Energy & Eco-Friendly Technology Awards. Founded in 2020 as a university technology startup, the company develops catalysts, electrodes and stacks for water electrolysis."
   },
   "5c7a1de7": {
    "s": "Uk Sim, 삼성 강의, 2027.05.31",
@@ -1391,6 +1411,10 @@
   "640bb1af": {
    "s": "□ 친환경 녹색 수소를 생산하는 경로로 인식되는 전기화학적 물분해 시스템의 효율적인 구축 전략은 전기 촉매의 선택에 의해 크게 좌우된다. 본 연구에서는 전기방사법을 기반으로 황과 질소가 풍부한 탄소나노섬유에 내장된 이종 구조의 코발트-니켈 산화물이 산소 및 수소 발생 반응을 활성화시킴으로써 10mA/cm2의 전류 밀도에서 낮은 산소발생반응 및 수소발생반응 과전위를 보였다. 또한 제작된 촉매는 전체 전기화학적 물 분해에서 이기능성 전기촉매로 작용함을 확인하였다.",
    "t": "□ An efficient strategy for building electrochemical water-splitting systems, recognized as a route to producing eco-friendly green hydrogen, depends greatly on the choice of electrocatalyst. In this study, heterostructured cobalt-nickel oxides embedded in sulfur- and nitrogen-rich carbon nanofibers prepared by electrospinning activated the oxygen and hydrogen evolution reactions, showing low oxygen evolution reaction and hydrogen evolution reaction overpotentials at a current density of 10mA/cm2. In addition, the fabricated catalyst was confirmed to act as a bifunctional electrocatalyst for overall electrochemical water splitting."
+  },
+  "64235c2f": {
+   "s": "앞으로는 가역연료전지(URFC)와 에너지 저장, 수소·암모니아·이산화탄소 전환 기술로 사업을 넓힐 계획입니다.",
+   "t": "The company plans to expand into unitized regenerative fuel cells (URFC), energy storage, and hydrogen, ammonia and carbon dioxide conversion."
   },
   "6487cc8b": {
    "s": "2002-2004. Sergeant, Army, Rep. of Korea (육군병장 만기전역)",
@@ -1940,6 +1964,10 @@
    "s": "<a href=\"https://news.mt.co.kr/mtview.php?no=2024092713474440075\" target=\"_blank\" rel=\"noopener\"><b><i><u>심욱 켄텍 교수 연구팀, 수전해 양극 촉매로 사용할 수 있는 질화물 기반 차세대 촉매 개발</u></i></b></a>",
    "t": "<a href=\"https://news.mt.co.kr/mtview.php?no=2024092713474440075\" target=\"_blank\" rel=\"noopener\"><b><i><u>Prof. Uk Sim's KENTECH research team develops next-generation nitride-based catalyst for use as an anode catalyst in water electrolysis</u></i></b></a>"
   },
+  "8cbaf693": {
+   "s": "머니투데이, 아·태 유네스코협회연맹 시상식 보도 — 심욱 교수 학술상, 최진욱 박사과정생 신진과학자상",
+   "t": "Money Today reports on the AFUCA awards — Academic Award for Prof. Uk Sim, Emerging Scientist Award for Jinuk Choi"
+  },
   "8d0c9440": {
    "s": "한국에너지공대 심욱 교수 연구팀 효율적인 질소 환원 반응 위한 차세대 전기촉매 개발",
    "t": "KENTECH Prof. Uk Sim's research team develops next-generation electrocatalyst for efficient nitrogen reduction reaction"
@@ -2223,6 +2251,10 @@
   "a3ed5217": {
    "s": "한국재료학회 사업이사 (2021-2023), 총무국제이사 (2023-현재), 에너지재료분과 총무간사 (2024-현재)",
    "t": "The Materials Research Society of Korea: Director of Business Affairs (2021-2023), Director of General & International Affairs (2023-Present), General Secretary of the Energy Materials Division (2024-Present)"
+  },
+  "a4063815": {
+   "s": "사진: 이선주 AFUCA 회장(왼쪽)과 정진욱 국회의원(오른쪽). 정진욱 의원실 제공, 머니투데이 보도",
+   "t": "Photo: AFUCA President Sunjoo Lee (left) and National Assembly member Jeong Jin-uk (right). Courtesy of Jeong's office, via Money Today"
   },
   "a41b619e": {
    "s": "42. <b><u>정경화(주저자)</u></b>, 김양 (교신저자), Crystal Structures of Dehydrated and Hydrogenated Pd2+-and Tl+- Exchanged Zeolite X Pd2Tl50-X and PdTl50H6-X (X = Si100Al92O384), Korean Zeolites. 3:1, 2001",
@@ -2779,6 +2811,10 @@
   "cb43bae1": {
    "s": "전남대학교 대학원 기획위원",
    "t": "Graduate School Planning Committee Member, Chonnam National University"
+  },
+  "cb4c4482": {
+   "s": "머니투데이가 2026년 12월 31일 아시아·태평양지역 유네스코협회연맹(AFUCA) 시상식 소식을 전하면서, 심욱 교수의 아·태 학술상과 최진욱 박사과정생의 아·태 신진과학자상 수상을 함께 소개했습니다.",
+   "t": "On December 31, 2026, Money Today reported on the awards of the Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA), including the Asia-Pacific Academic Award for Prof. Uk Sim and the Asia-Pacific Emerging Scientist Award for Ph.D. student Jinuk Choi."
   },
   "cb56b506": {
    "s": "한국재료학회 특별심포지엄 세션 조직위 (2020.11, 2021.04)",
