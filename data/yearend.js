@@ -1041,6 +1041,20 @@ window.NEEL_YEARS = {
         "ko": "최진욱, 2026 아시아·태평양 신진과학자상(Asia-Pacific Emerging Scientist Award) 대상 — 아·태 유네스코협회연맹",
         "en": "Jinuk Choi. 2026 Asia-Pacific Emerging Scientist Award (Grand Prize), Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA)",
         "href": "#/award"
+       },
+       {
+        "k": "press",
+        "d": 30,
+        "ko": "[2026 에너지·친환경 기술대상] 수전해 소재·부품·장비 국산화 나서 (㈜닐사이언스)",
+        "en": "[2026 에너지·친환경 기술대상] 수전해 소재·부품·장비 국산화 나서 (㈜닐사이언스)",
+        "href": "https://www.joongang.co.kr/article/25491882"
+       },
+       {
+        "k": "press",
+        "d": 31,
+        "ko": "정진욱 의원, 아·태 평화상 첫 대상…5·18 정신·균형발전 활동 평가 (심욱 교수 아·태 학술상, 최진욱 연구원 신진과학자상 수상)",
+        "en": "정진욱 의원, 아·태 평화상 첫 대상…5·18 정신·균형발전 활동 평가 (심욱 교수 아·태 학술상, 최진욱 연구원 신진과학자상 수상)",
+        "href": "https://www.mt.co.kr/policy/2026/12/31/2026123020170367686"
        }
       ]
      }
@@ -1051,25 +1065,25 @@ window.NEEL_YEARS = {
      "confs": 3
     },
     "cites": {
-     "n": 1379,
+     "n": 1381,
      "prev": 1052,
-     "asof": "2026.12.29",
+     "asof": "2027.01.01",
      "years": [
       [
        2019,
-       206
+       207
       ],
       [
        2020,
-       328
+       326
       ],
       [
        2021,
-       383
+       380
       ],
       [
        2022,
-       491
+       493
       ],
       [
        2023,
@@ -1077,7 +1091,7 @@ window.NEEL_YEARS = {
       ],
       [
        2024,
-       950
+       951
       ],
       [
        2025,
@@ -1085,7 +1099,7 @@ window.NEEL_YEARS = {
       ],
       [
        2026,
-       1379
+       1381
       ]
      ]
     }

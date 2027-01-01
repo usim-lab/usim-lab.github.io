@@ -21,13 +21,13 @@
   ],
   "generator": "sync_site.py",
   "feed": {
-   "updated": "2027-01-01T05:49Z",
+   "updated": "2027-01-01T14:40Z",
    "sources": {
     "sheet": "ok",
     "calendar": "calendar: 10 new talks, 0 new chair/judge lines, 5 classes; 4 evaluation-type lines left out",
     "inbox": "ok: 0 ticked rows",
     "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
-    "saint": "kept (HTTPError 503)"
+    "saint": "kept (URLError)"
    }
   }
  },
@@ -10398,7 +10398,7 @@
         },
         {
          "t": "p",
-         "html": "<b>※ Acknowledgment<br><br></b>"
+         "html": "<b>※ Acknowledgment<br></b>RS‐2026‐25491959 <b>(정박사님)</b>, RS-2026-25554569 (<b>성균관대 글로컬랩</b>), RS-2026-25501632 (<b>NRL</b>), RS-2025-24873259 <b>(개척)</b>, RS‐2024‐00429941(외부)"
         }
        ]
       }
@@ -10426,7 +10426,7 @@
         },
         {
          "t": "p",
-         "html": "<b><i>Small</i></b><i>, 2026, Accepted</i>"
+         "html": "<b><i>Small</i></b><i>, 2026, Accepted, </i><a href=\"https://doi.org/10.1002/smll.77470\" target=\"_blank\" rel=\"noopener\"><i><u>https://doi.org/10.1002/smll.77470</u></i></a>"
         },
         {
          "t": "p",
@@ -10438,7 +10438,7 @@
         },
         {
          "t": "p",
-         "html": "<b>※ Acknowledgment<br><br></b>"
+         "html": "<b>※ Acknowledgment<br></b>2022R1A2C1012419 <b>(중견 켄택)</b>, RS-2026-25554569 (<b>성균관대 글로컬랩</b>), RS-2026-25501632 (<b>NRL</b>), 2026-1408-01(외부)"
         }
        ]
       }
@@ -10594,7 +10594,7 @@
         },
         {
          "t": "p",
-         "html": "<b>※ Acknowledgment</b>"
+         "html": "<b>※ Acknowledgment<br></b>RS-2025-07852969<b> (ETU)</b>, RS-2026-25501632 (<b>NRL</b>), RS-2026-25554569 (<b>글로컬</b>)"
         }
        ]
       }
@@ -10634,7 +10634,7 @@
         },
         {
          "t": "p",
-         "html": "<b>※ Acknowledgment<br></b>RS-2023-00236572 (<b>단국대</b>),RS-2026-25501632 (<b>NRL</b>) RS-2026-25554569 (<b>글로컬</b>)"
+         "html": "<b>※ Acknowledgment<br></b>RS-2023-00236572 (<b>단국대</b>), RS-2026-25501632 (<b>NRL</b>), RS-2026-25554569 (<b>글로컬</b>)"
         }
        ]
       }
@@ -21003,7 +21003,7 @@
         },
         {
          "t": "p",
-         "html": "<b>연구실에서 출간한 관련 대표 논문</b><br>Applied Catalysis B: Environmental (<a href=\"https://doi.org/10.1016/j.apcatb.2023.122485\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1016/j.apcatb.2023.122485</u></a>)<br>ACS Applied Materials &amp; Interfaces (Cover Article, <a href=\"https://doi.org/10.1021/acsami.3c07947\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1021/acsami.3c07947</u></a>)<br>Electrochemical Energy Reviews (<a href=\"https://doi.org/10.1007/s41918-023-00186-6\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1007/s41918-023-00186-6</u></a>)<br>Nano Convergence (<a href=\"https://doi.org/10.1186/s40580-019-0182-5\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1186/s40580-019-0182-5</u></a>)<br>SusMat (<a href=\"https://doi.org/10.1002/sus2.226\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/sus2.226</u></a>)<br>Journal of Energy Chemistry (<a href=\"https://doi.org/10.1016/j.jechem.2024.07.057\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1016/j.jechem.2024.07.057</u></a>)<br>Advanced Composites and Hybrid Materials (<a href=\"https://doi.org/10.1007/s42114-024-00960-0\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1007/s42114-024-00960-0</u></a>)<br>Advanced Functional Materials (Cover Article, <a href=\"https://doi.org/10.1002/adfm.202422585\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/adfm.202422585</u></a>)<br>Advanced Science (<a href=\"https://doi.org/10.1002/advs.202514504\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/advs.202514504</u></a>)<br>ACS Applied Materials &amp; Interfaces (Cover Article, <a href=\"https://doi.org/10.1021/acsami.6c09892\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1021/acsami.6c09892</u></a>)<br>Small (<a href=\"https://doi.org/10.1002/smll.75549\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/smll.75549</u></a>)"
+         "html": "<b>연구실에서 출간한 관련 대표 논문</b><br>Applied Catalysis B: Environmental (<a href=\"https://doi.org/10.1016/j.apcatb.2023.122485\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1016/j.apcatb.2023.122485</u></a>)<br>ACS Applied Materials &amp; Interfaces (Cover Article, <a href=\"https://doi.org/10.1021/acsami.3c07947\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1021/acsami.3c07947</u></a>)<br>Electrochemical Energy Reviews (<a href=\"https://doi.org/10.1007/s41918-023-00186-6\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1007/s41918-023-00186-6</u></a>)<br>Nano Convergence (<a href=\"https://doi.org/10.1186/s40580-019-0182-5\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1186/s40580-019-0182-5</u></a>)<br>SusMat (<a href=\"https://doi.org/10.1002/sus2.226\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/sus2.226</u></a>)<br>Journal of Energy Chemistry (<a href=\"https://doi.org/10.1016/j.jechem.2024.07.057\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1016/j.jechem.2024.07.057</u></a>)<br>Advanced Composites and Hybrid Materials (<a href=\"https://doi.org/10.1007/s42114-024-00960-0\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1007/s42114-024-00960-0</u></a>)<br>Advanced Functional Materials (Cover Article, <a href=\"https://doi.org/10.1002/adfm.202422585\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/adfm.202422585</u></a>)<br>Advanced Science (<a href=\"https://doi.org/10.1002/advs.202514504\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/advs.202514504</u></a>)<br>ACS Applied Materials &amp; Interfaces (Cover Article, <a href=\"https://doi.org/10.1021/acsami.6c09892\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1021/acsami.6c09892</u></a>)<br>Small (<a href=\"https://doi.org/10.1002/smll.75549\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/smll.75549</u></a>)<br>Small (<a href=\"https://doi.org/10.1002/smll.77470\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/smll.77470</u></a>)"
         }
        ]
       },
@@ -37619,6 +37619,12 @@
       "html": "Small (<a href=\"https://doi.org/10.1002/smll.75549\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/smll.75549</u></a>)",
       "cover": false,
       "url": "https://doi.org/10.1002/smll.75549"
+     },
+     {
+      "journal": "Small",
+      "html": "Small (<a href=\"https://doi.org/10.1002/smll.77470\" target=\"_blank\" rel=\"noopener\"><u>https://doi.org/10.1002/smll.77470</u></a>)",
+      "cover": false,
+      "url": "https://doi.org/10.1002/smll.77470"
      }
     ],
     "papers_label": "연구실에서 출간한 관련 대표 논문"
@@ -44631,7 +44637,9 @@
     "accepted": true,
     "in_press": false,
     "publisher": "Wiley",
-    "ack": [],
+    "ack": [
+     "RS‐2026‐25491959 <b>(정박사님)</b>, RS-2026-25554569 (<b>성균관대 글로컬랩</b>), RS-2026-25501632 (<b>NRL</b>), RS-2025-24873259 <b>(개척)</b>, RS‐2024‐00429941(외부)"
+    ],
     "notes": [],
     "news": [],
     "cover": false,
@@ -44644,8 +44652,8 @@
     "authors": "Jinuk Choi†, Hyojung Lim†, Seonghyeon Park†, Seungil Park† , Youngtak Kim, Kyoung Mo Park, Erica Jiyeon Song, Subramani Surendran, Poonchi Sivasankaran Ramesh, Gyoung Hwa Jeong, Geun Ho Gu, Tae-Hoon Kim*, Young Soo Kang*, and Uk Sim*",
     "title": "Multielement Cooperation in a High-Entropy Spinel Oxide Enables Bifunctional Nitrate Reduction and Oxygen Evolution",
     "title_html": "\"Multielement Cooperation in a High-Entropy Spinel Oxide Enables Bifunctional Nitrate Reduction and Oxygen Evolution\"",
-    "journal_html": "<b><i>Small</i></b><i>, 2026, Accepted</i>",
-    "journal_text": "Small, 2026, Accepted",
+    "journal_html": "<b><i>Small</i></b><i>, 2026, Accepted, </i><a href=\"https://doi.org/10.1002/smll.77470\" target=\"_blank\" rel=\"noopener\"><i><u>https://doi.org/10.1002/smll.77470</u></i></a>",
+    "journal_text": "Small, 2026, Accepted, https://doi.org/10.1002/smll.77470",
     "journal": "Small",
     "year": 2026,
     "doi": "https://doi.org/10.1002/smll.77470",
@@ -44655,12 +44663,13 @@
     "accepted": true,
     "in_press": false,
     "publisher": "Wiley",
-    "ack": [],
+    "ack": [
+     "2022R1A2C1012419 <b>(중견 켄택)</b>, RS-2026-25554569 (<b>성균관대 글로컬랩</b>), RS-2026-25501632 (<b>NRL</b>), 2026-1408-01(외부)"
+    ],
     "notes": [],
     "news": [],
     "cover": false,
-    "extra_html": [],
-    "doi_auto": true
+    "extra_html": []
    },
    {
     "num": 166,
@@ -44759,7 +44768,9 @@
     "accepted": true,
     "in_press": false,
     "publisher": "Wiley",
-    "ack": [],
+    "ack": [
+     "RS-2025-07852969<b> (ETU)</b>, RS-2026-25501632 (<b>NRL</b>), RS-2026-25554569 (<b>글로컬</b>)"
+    ],
     "notes": [],
     "news": [],
     "cover": false,
@@ -44785,7 +44796,7 @@
     "in_press": false,
     "publisher": "Elsevier",
     "ack": [
-     "RS-2023-00236572 (<b>단국대</b>),RS-2026-25501632 (<b>NRL</b>) RS-2026-25554569 (<b>글로컬</b>)"
+     "RS-2023-00236572 (<b>단국대</b>), RS-2026-25501632 (<b>NRL</b>), RS-2026-25554569 (<b>글로컬</b>)"
     ],
     "notes": [],
     "news": [],
@@ -63260,14 +63271,6 @@
   "assets/covers/admt.202370110.jpg": [
    1219,
    1600
-  ],
-  "assets/img/news-2026-joongang-neelsciences.jpg": [
-   1024,
-   840
-  ],
-  "assets/img/news-2026-mt-afuca.jpg": [
-   1200,
-   900
   ]
  }
 }
