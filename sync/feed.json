@@ -5302,22 +5302,6 @@
   ],
   "articles": [
    {
-    "date": "2026-12-31",
-    "title": "머니투데이, 아·태 유네스코협회연맹 시상식 보도 — 심욱 교수 학술상, 최진욱 박사과정생 신진과학자상",
-    "images": [
-     "assets/img/news-2026-mt-afuca.jpg"
-    ],
-    "body": [
-     "머니투데이가 2026년 12월 31일 아시아·태평양지역 유네스코협회연맹(AFUCA) 시상식 소식을 전하면서, 심욱 교수의 아·태 학술상과 최진욱 박사과정생의 아·태 신진과학자상 수상을 함께 소개했습니다.",
-     "기사는 2026년에 신설된 ‘아·태 평화상’의 첫 대상을 받은 정진욱 국회의원을 중심으로 다뤘습니다.",
-     "사진: 이선주 AFUCA 회장(왼쪽)과 정진욱 국회의원(오른쪽). 정진욱 의원실 제공, 머니투데이 보도"
-    ],
-    "source": "https://www.mt.co.kr/policy/2026/12/31/2026123020170367686",
-    "weight": -1,
-    "src": "seed",
-    "note": "photo taken from the article; weight -1: same event as the 2026-12-29 article, so it stays behind the lab's own stories (user, 2027-01-01)"
-   },
-   {
     "date": "2026-12-30",
     "title": "중앙일보 ‘2026 에너지·친환경 기술대상’에 닐사이언스 소개 — 수전해 소재·부품·장비 국산화",
     "images": [
@@ -5337,6 +5321,7 @@
     "date": "2026-12-29",
     "title": "심욱 교수·최진욱 박사과정생, 2026 아시아·태평양 학술상·신진과학자상 대상 수상",
     "images": [
+     "assets/img/news-2026-mt-afuca.jpg",
      "assets/img/award-2026-apaa-uksim.jpg",
      "assets/img/award-2026-apesa-jinukchoi.jpg"
     ],
@@ -5344,13 +5329,16 @@
      "심욱 교수와 최진욱 박사과정생이 2026년 12월 29일 아시아·태평양지역 유네스코협회연맹(AFUCA)이 수여하는 상을 나란히 받았습니다. 심욱 교수는 ‘2026 아시아·태평양 학술상(Asia-Pacific Academic Award)’ 대상을, 최진욱 박사과정생은 ‘2026 아시아·태평양 신진과학자상(Asia-Pacific Emerging Scientist Award)’ 대상을 수상했습니다.",
      "연맹은 상장에서 두 사람의 뛰어난 학문적·과학적 성과와 함께, 교육·과학·문화와 지속가능한 발전에 기여한 공로를 수상 이유로 밝혔습니다.",
      "최진욱 박사과정생은 지난해 한국유네스코협회연맹의 ‘2025 젊은과학자상’ 대상에 이어 다시 상을 받았습니다. 하루 전인 12월 28일에는 공동 제1저자로 참여한 질산염–암모니아 전환 촉매(CoNiCuRu/MWCNT) 논문이 국제 학술지 Small에 게재 승인되기도 했습니다.",
-     "아시아·태평양지역 유네스코협회연맹은 1974년 일본에서 설립된 국제 민간단체로, 한국을 비롯한 14개국이 참여하고 있습니다. 연맹은 같은 날 올해 새로 제정한 ‘2026 아·태 평화상’ 대상도 수여했습니다 (<a href=\"https://www.hankyung.com/article/202612297988i\" target=\"_blank\" rel=\"noopener\">한국경제 보도</a>)."
+     "아시아·태평양지역 유네스코협회연맹은 1974년 일본에서 설립된 국제 민간단체로, 한국을 비롯한 14개국이 참여하고 있습니다. 연맹은 같은 날 올해 새로 제정한 ‘2026 아·태 평화상’ 대상도 수여했습니다 (<a href=\"https://www.hankyung.com/article/202612297988i\" target=\"_blank\" rel=\"noopener\">한국경제 보도</a>).",
+     "머니투데이는 2026년 12월 31일 시상식 소식을 전하면서 두 사람의 수상을 함께 소개했습니다 (<a href=\"https://www.mt.co.kr/policy/2026/12/31/2026123020170367686\" target=\"_blank\" rel=\"noopener\">머니투데이 보도</a>)."
     ],
-    "source": "https://www.hankyung.com/article/202612297988i",
-    "source_ko": "관련 보도 · 한국경제(아·태 평화상) →",
-    "source_en": "Related coverage · Hankyung (Peace Award, Korean) →",
+    "source": "https://www.mt.co.kr/policy/2026/12/31/2026123020170367686",
+    "source_ko": "머니투데이 기사 원문 →",
+    "source_en": "Read on Money Today (Korean) →",
     "src": "seed",
-    "note": "the Hankyung article reports the federation's Peace Award of the same day (another recipient); it does not name the lab"
+    "note": "cover photo and link from the Money Today article, which names both recipients (user, 2027-01-01); the Hankyung link in the text covers the Peace Award only",
+    "photo_ko": "사진: 이선주 연맹 회장(왼쪽)·정진욱 의원(오른쪽), 정진욱 의원실 제공 · 머니투데이",
+    "photo_en": "Photo: AFUCA President Sunjoo Lee (left) and Rep. Jeong Jin-uk (right), courtesy of Jeong's office · Money Today"
    },
    {
     "date": "2026-07-23",

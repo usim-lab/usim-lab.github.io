@@ -148,10 +148,6 @@
    "s": "<b>NEEL 단체 축구관람</b>",
    "t": "<b>NEEL Group Soccer Match Viewing</b>"
   },
-  "0b0a300d": {
-   "s": "기사는 2026년에 신설된 ‘아·태 평화상’의 첫 대상을 받은 정진욱 국회의원을 중심으로 다뤘습니다.",
-   "t": "The article centers on National Assembly member Jeong Jin-uk, the first Grand Prize winner of the Asia-Pacific Peace Award established in 2026."
-  },
   "0b12570d": {
    "s": "<b>34. 박효리</b>",
    "t": "<b>34. Hyori Park</b>"
@@ -1964,10 +1960,6 @@
    "s": "<a href=\"https://news.mt.co.kr/mtview.php?no=2024092713474440075\" target=\"_blank\" rel=\"noopener\"><b><i><u>심욱 켄텍 교수 연구팀, 수전해 양극 촉매로 사용할 수 있는 질화물 기반 차세대 촉매 개발</u></i></b></a>",
    "t": "<a href=\"https://news.mt.co.kr/mtview.php?no=2024092713474440075\" target=\"_blank\" rel=\"noopener\"><b><i><u>Prof. Uk Sim's KENTECH research team develops next-generation nitride-based catalyst for use as an anode catalyst in water electrolysis</u></i></b></a>"
   },
-  "8cbaf693": {
-   "s": "머니투데이, 아·태 유네스코협회연맹 시상식 보도 — 심욱 교수 학술상, 최진욱 박사과정생 신진과학자상",
-   "t": "Money Today reports on the AFUCA awards — Academic Award for Prof. Uk Sim, Emerging Scientist Award for Jinuk Choi"
-  },
   "8d0c9440": {
    "s": "한국에너지공대 심욱 교수 연구팀 효율적인 질소 환원 반응 위한 차세대 전기촉매 개발",
    "t": "KENTECH Prof. Uk Sim's research team develops next-generation electrocatalyst for efficient nitrogen reduction reaction"
@@ -2020,6 +2012,10 @@
    "s": "<b>&lt;-- 1차🍻</b>",
    "t": "<b>&lt;-- Round 1🍻</b>"
   },
+  "9142c3e5": {
+   "s": "사진: 이선주 연맹 회장(왼쪽)·정진욱 의원(오른쪽), 정진욱 의원실 제공 · 머니투데이",
+   "t": "Photo: AFUCA President Sunjoo Lee (left) and Rep. Jeong Jin-uk (right), courtesy of Jeong's office · Money Today"
+  },
   "91c63a38": {
    "s": "한국세라믹학회 편집운영이사 (2023), 포상위원회 위원 (2023),  학술운영이사 (2024-현재)",
    "t": "The Korean Ceramic Society: Director of Editorial Operations (2023), Awards Committee Member (2023),  Director of Academic Affairs (2024-present)"
@@ -2031,6 +2027,10 @@
   "9201ff2b": {
    "s": "B.S., Magna cum laude (Top 5%),  Dept. of Materials Science & Engineering, Seoul National University, Rep. of Korea (서울대학교 재료공학부)",
    "t": "B.S., Magna cum laude (Top 5%),  Dept. of Materials Science & Engineering, Seoul National University, Rep. of Korea"
+  },
+  "92982d42": {
+   "s": "머니투데이는 2026년 12월 31일 시상식 소식을 전하면서 두 사람의 수상을 함께 소개했습니다 (<a href=\"https://www.mt.co.kr/policy/2026/12/31/2026123020170367686\" target=\"_blank\" rel=\"noopener\">머니투데이 보도</a>).",
+   "t": "Money Today covered the ceremony on December 31, 2026 and reported both awards (<a href=\"https://www.mt.co.kr/policy/2026/12/31/2026123020170367686\" target=\"_blank\" rel=\"noopener\">Money Today, in Korean</a>)."
   },
   "932a6fdd": {
    "s": "27. <b><u>정경화(주저자)</u></b>, 윤성훈(교신저자), 김상욱(교신저자), 배형봉, 김영훈, 최동혁, Highly Stable Metal Mono-Oxide Alloy Nanoparticles and Their Potential as Anode Materials for Li-Ion Battery, JPCC. 116(26):23851-23857, 2012",
@@ -2251,10 +2251,6 @@
   "a3ed5217": {
    "s": "한국재료학회 사업이사 (2021-2023), 총무국제이사 (2023-현재), 에너지재료분과 총무간사 (2024-현재)",
    "t": "The Materials Research Society of Korea: Director of Business Affairs (2021-2023), Director of General & International Affairs (2023-Present), General Secretary of the Energy Materials Division (2024-Present)"
-  },
-  "a4063815": {
-   "s": "사진: 이선주 AFUCA 회장(왼쪽)과 정진욱 국회의원(오른쪽). 정진욱 의원실 제공, 머니투데이 보도",
-   "t": "Photo: AFUCA President Sunjoo Lee (left) and National Assembly member Jeong Jin-uk (right). Courtesy of Jeong's office, via Money Today"
   },
   "a41b619e": {
    "s": "42. <b><u>정경화(주저자)</u></b>, 김양 (교신저자), Crystal Structures of Dehydrated and Hydrogenated Pd2+-and Tl+- Exchanged Zeolite X Pd2Tl50-X and PdTl50H6-X (X = Si100Al92O384), Korean Zeolites. 3:1, 2001",
@@ -2812,10 +2808,6 @@
    "s": "전남대학교 대학원 기획위원",
    "t": "Graduate School Planning Committee Member, Chonnam National University"
   },
-  "cb4c4482": {
-   "s": "머니투데이가 2026년 12월 31일 아시아·태평양지역 유네스코협회연맹(AFUCA) 시상식 소식을 전하면서, 심욱 교수의 아·태 학술상과 최진욱 박사과정생의 아·태 신진과학자상 수상을 함께 소개했습니다.",
-   "t": "On December 31, 2026, Money Today reported on the awards of the Asia-Pacific Federation of Associations and Clubs for UNESCO (AFUCA), including the Asia-Pacific Academic Award for Prof. Uk Sim and the Asia-Pacific Emerging Scientist Award for Ph.D. student Jinuk Choi."
-  },
   "cb56b506": {
    "s": "한국재료학회 특별심포지엄 세션 조직위 (2020.11, 2021.04)",
    "t": "The Materials Research Society of Korea, Special Symposium Session Organizing Committee (2020.11, 2021.04)"
@@ -3083,6 +3075,10 @@
   "df96c9ac": {
    "s": "1. 아연-납-탄소 분리판 특허 출원 진행중",
    "t": "1. Zinc-lead-carbon separator plate patent application in progress"
+  },
+  "df9a3ea4": {
+   "s": "머니투데이 기사 원문 →",
+   "t": "Read on Money Today (Korean) →"
   },
   "dfc47c79": {
    "s": "한국전기화학회 재료전기화학분과 총무간사 (2022-현재)",

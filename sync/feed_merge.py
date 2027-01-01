@@ -379,13 +379,12 @@ def _merge_articles(data, feed, log):
         return 0
     arts = N.setdefault("articles", [])
     add = []
-    # "weight": -1 keeps an item behind the others whatever its date (the first recent one is the big card on top of News)
-    for x in sorted((feed.get("additions") or {}).get("articles", []), key=lambda a: (a.get("weight", 0), a.get("date", "")), reverse=True):
+    for x in sorted((feed.get("additions") or {}).get("articles", []), key=lambda a: a.get("date", ""), reverse=True):
         if any(_norm(a.get("title"))[:30] == _norm(x["title"])[:30] or (x.get("source") and a.get("source") == x["source"]) for a in arts):
             continue
         art = {"title": x["title"], "images": list(x.get("images", [])), "body": list(x.get("body", [])),
                "source": x.get("source", ""), "date": x.get("date", ""), "src": x.get("src", "seed")}
-        for k in ("source_ko", "source_en"):  # link label when the source is related coverage, not the article itself
+        for k in ("source_ko", "source_en", "photo_ko", "photo_en"):  # link label; who is in the first photo
             if x.get(k):
                 art[k] = x[k]
         add.append(art)
