@@ -503,9 +503,9 @@ window.NEEL_YEARS = {
     ]
    ],
    "activity": {
-    "asof": "2027.01.01",
-    "pres": 74,
-    "talks": 16,
+    "asof": "2027.01.02",
+    "pres": 75,
+    "talks": 17,
     "awards": 14,
     "confs": 12,
     "places": [
@@ -912,6 +912,13 @@ window.NEEL_YEARS = {
         "d": 0,
         "ko": "대한금속·재료학회 2026 추계학술대회 발표 2건 (구두 2건)",
         "en": "Korean Institute of Metals and Materials (KIM) 2026 Fall Meeting, 2 presentations — 2 oral",
+        "href": "#/presentation"
+       },
+       {
+        "k": "talk",
+        "d": 1,
+        "ko": "현대제철 수전해 강의",
+        "en": "Invited talk, 현대제철 수전해 강의",
         "href": "#/presentation"
        },
        {

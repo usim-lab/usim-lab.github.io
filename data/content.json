@@ -21,13 +21,13 @@
   ],
   "generator": "sync_site.py",
   "feed": {
-   "updated": "2027-01-01T14:40Z",
+   "updated": "2027-01-01T23:21Z",
    "sources": {
     "sheet": "ok",
-    "calendar": "calendar: 10 new talks, 0 new chair/judge lines, 5 classes; 4 evaluation-type lines left out",
+    "calendar": "calendar: 11 new talks, 0 new chair/judge lines, 5 classes; 4 evaluation-type lines left out",
     "inbox": "ok: 0 ticked rows",
     "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
-    "saint": "kept (URLError)"
+    "saint": "kept (HTTPError 503)"
    }
   }
  },
@@ -51026,7 +51026,7 @@
     "year": 2027,
     "items": [
      {
-      "num": 456,
+      "num": 457,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.06.30",
       "text": "Uk Sim, 삼성 강의, 2027.06.30",
@@ -51038,7 +51038,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 455,
+      "num": 456,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.06.28",
       "text": "Uk Sim, 삼성 강의, 2027.06.28",
@@ -51050,7 +51050,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 454,
+      "num": 455,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.06.23",
       "text": "Uk Sim, 삼성 강의, 2027.06.23",
@@ -51062,7 +51062,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 453,
+      "num": 454,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.06.21",
       "text": "Uk Sim, 삼성 강의, 2027.06.21",
@@ -51074,7 +51074,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 452,
+      "num": 453,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.06.16",
       "text": "Uk Sim, 삼성 강의, 2027.06.16",
@@ -51086,7 +51086,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 451,
+      "num": 452,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.06.14",
       "text": "Uk Sim, 삼성 강의, 2027.06.14",
@@ -51098,7 +51098,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 450,
+      "num": 451,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.05.31",
       "text": "Uk Sim, 삼성 강의, 2027.05.31",
@@ -51110,7 +51110,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 449,
+      "num": 450,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.05.17",
       "text": "Uk Sim, 삼성 강의, 2027.05.17",
@@ -51122,7 +51122,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 448,
+      "num": 449,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.04.26",
       "text": "Uk Sim, 삼성 강의, 2027.04.26",
@@ -51134,7 +51134,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 447,
+      "num": 448,
       "type": "Invited Lecture",
       "html": "Uk Sim, 삼성 강의, 2027.04.14",
       "text": "Uk Sim, 삼성 강의, 2027.04.14",
@@ -51146,7 +51146,7 @@
       "text_ko": "삼성 강의"
      },
      {
-      "num": 446,
+      "num": 447,
       "type": "Invited Seminar",
       "html": "Uk Sim, Technical Seminar, SK hynix, 2027.02.10",
       "text": "Uk Sim, Technical Seminar, SK hynix, 2027.02.10",
@@ -51163,7 +51163,7 @@
     "year": 2026,
     "items": [
      {
-      "num": 445,
+      "num": 446,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, Invited Talk, MCARE 2026, Bangkok, Thailand, 2026.12.14-18",
       "text": "Uk Sim, Invited Talk, MCARE 2026, Bangkok, Thailand, 2026.12.14-18",
@@ -51175,7 +51175,7 @@
       "text_ko": "MCARE 2026 초청강연"
      },
      {
-      "num": 444,
+      "num": 445,
       "type": "Invited Seminar",
       "html": "Uk Sim, Invited Seminar, Department of Materials Science and Engineering, Korea University, 2026.12.08",
       "text": "Uk Sim, Invited Seminar, Department of Materials Science and Engineering, Korea University, 2026.12.08",
@@ -51187,7 +51187,7 @@
       "text_ko": "고려대학교 신소재공학과 초청 세미나"
      },
      {
-      "num": 443,
+      "num": 444,
       "type": "Invited Conference Presentation",
       "html": "Uk Sim, Invited Talk, ISEED 2026, 2026.12.06-08, Taiwan",
       "text": "Uk Sim, Invited Talk, ISEED 2026, 2026.12.06-08, Taiwan",
@@ -51199,7 +51199,7 @@
       "text_ko": "대만 ISEED 2026 초청강연"
      },
      {
-      "num": 442,
+      "num": 443,
       "type": "Invited Seminar",
       "html": "Uk Sim, Invited Seminar, Advanced Institutes of Convergence Technology (AICT), Seoul National University, 2026.12.02",
       "text": "Uk Sim, Invited Seminar, Advanced Institutes of Convergence Technology (AICT), Seoul National University, 2026.12.02",
@@ -51211,7 +51211,7 @@
       "text_ko": "서울대 차세대융합기술연구원 발표"
      },
      {
-      "num": 441,
+      "num": 442,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, UK Sim*, \"High-Entropy NiCuFeCoSn Electrocatalysts for Ammonia Oxidation Reaction\", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
       "text": "Jinuk Choi, Minseo Jeon, Chanmin Jo, Gyoung Hwa Jeong, UK Sim*, \"High-Entropy NiCuFeCoSn Electrocatalysts for Ammonia Oxidation Reaction\", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
@@ -51219,7 +51219,7 @@
       "year": 2026
      },
      {
-      "num": 440,
+      "num": 441,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, TaeYong An, Kiho Bae, Uk Sim*, \"Surface Thiocyanate Reduction Generates Active Carbon Sites on Nickel Sulfide for Ammonia Electrosynthesis\", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
       "text": "Jinuk Choi, TaeYong An, Kiho Bae, Uk Sim*, \"Surface Thiocyanate Reduction Generates Active Carbon Sites on Nickel Sulfide for Ammonia Electrosynthesis\", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
@@ -51227,7 +51227,7 @@
       "year": 2026
      },
      {
-      "num": 439,
+      "num": 440,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, and Uk Sim*, \"1T-Phase MoSSe Electrocatalyst for Efficient Nitrate Reduction to Ammonia \", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, and Uk Sim*, \"1T-Phase MoSSe Electrocatalyst for Efficient Nitrate Reduction to Ammonia \", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
@@ -51235,7 +51235,7 @@
       "year": 2026
      },
      {
-      "num": 438,
+      "num": 439,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, and Uk Sim*, \"High-Entropy AlFeCoNiCu Catalysts for Efficient Nitrate-to-Ammonia Conversion and Oxygen Evolution\", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, and Uk Sim*, \"High-Entropy AlFeCoNiCu Catalysts for Efficient Nitrate-to-Ammonia Conversion and Oxygen Evolution\", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
@@ -51243,7 +51243,7 @@
       "year": 2026
      },
      {
-      "num": 437,
+      "num": 438,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, and Uk Sim*, \"High-Entropy Dichalcogenide for Efficient Urea Oxidation-Assisted Hydrogen Production through Anion Vacancy Engineering \", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
       "text": "Jinuk Choi, Hyojung Lim, and Uk Sim*, \"High-Entropy Dichalcogenide for Efficient Urea Oxidation-Assisted Hydrogen Production through Anion Vacancy Engineering \", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
@@ -51251,7 +51251,7 @@
       "year": 2026
      },
      {
-      "num": 436,
+      "num": 437,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, and Uk Sim*, \"CoNiCuRu Multimetal Catalyst on MWCNT for Efficient Electrochemical Nitrate-to-Ammonia Conversion\", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
       "text": "Jinuk Choi, Hyojung Lim, and Uk Sim*, \"CoNiCuRu Multimetal Catalyst on MWCNT for Efficient Electrochemical Nitrate-to-Ammonia Conversion\", 2026.11.15~18, ENGE 2026, Jeju, Rep of Korea",
@@ -51259,7 +51259,7 @@
       "year": 2026
      },
      {
-      "num": 435,
+      "num": 436,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Tae-Yong An, Yoongu Lim, Uk Sim*, \"Electrochemical Ammonia Production via Nitrogen Reduction Using a Wadsley–Roth Structured Catalyst\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
       "text": "Seonghyeon Park, Tae-Yong An, Yoongu Lim, Uk Sim*, \"Electrochemical Ammonia Production via Nitrogen Reduction Using a Wadsley–Roth Structured Catalyst\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
@@ -51267,7 +51267,7 @@
       "year": 2026
      },
      {
-      "num": 434,
+      "num": 435,
       "type": "Conference Presentation",
       "html": "Junho Shim, Seonghyeon Park, Uk Sim*, \"Machine Learning-Guided Design of Li-Rich NiFe/MnO2 Catalysts for Selective Nitrate-to-Ammonia Conversion\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
       "text": "Junho Shim, Seonghyeon Park, Uk Sim*, \"Machine Learning-Guided Design of Li-Rich NiFe/MnO2 Catalysts for Selective Nitrate-to-Ammonia Conversion\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
@@ -51275,7 +51275,7 @@
       "year": 2026
      },
      {
-      "num": 433,
+      "num": 434,
       "type": "Conference Presentation",
       "html": "Junho Shim, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim*, \"Single-Atom Cu Sites Promoting Fast  Iodine Conversion for High-Performance Zn–I2 Batteries\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
       "text": "Junho Shim, Yoongu Lim, Gyoung Hwa Jeong, Uk Sim*, \"Single-Atom Cu Sites Promoting Fast  Iodine Conversion for High-Performance Zn–I2 Batteries\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
@@ -51283,7 +51283,7 @@
       "year": 2026
      },
      {
-      "num": 432,
+      "num": 433,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Dongin Choi, Subramani Surendran, Uk Sim*, \"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting: Toward Solar-Assisted Green Hydrogen Production\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
       "text": "Seonghyeon Park, Dongin Choi, Subramani Surendran, Uk Sim*, \"Unlocking the Catalytic Potential of Ni Foam: Electrochemically Reconstructed High-Performance Electrode for Sustainable Water Splitting: Toward Solar-Assisted Green Hydrogen Production\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
@@ -51291,7 +51291,7 @@
       "year": 2026
      },
      {
-      "num": 431,
+      "num": 432,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Gyoung Hwa Jeong, Uk Sim*, \"BINDER-FREE MICROCUBIC NICKEL COBALT OXIDE ELECTROCATALYST FOR SOLAR-ASSISTED NITRATE REDUCTION TO AMMONIA\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
       "text": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Junho Shim, Gyoung Hwa Jeong, Uk Sim*, \"BINDER-FREE MICROCUBIC NICKEL COBALT OXIDE ELECTROCATALYST FOR SOLAR-ASSISTED NITRATE REDUCTION TO AMMONIA\", 2026.11.15~20, WCPEC-9 / GPVC 2026, Daejeon, Rep of Korea",
@@ -51299,7 +51299,7 @@
       "year": 2026
      },
      {
-      "num": 430,
+      "num": 431,
       "type": "Invited Lecture",
       "html": "Uk Sim, Invited Lecture, UNIST, Ulsan, 2026.11.12",
       "text": "Uk Sim, Invited Lecture, UNIST, Ulsan, 2026.11.12",
@@ -51311,7 +51311,7 @@
       "text_ko": "UNIST 초청강의 (울산)"
      },
      {
-      "num": 429,
+      "num": 430,
       "type": "Invited Seminar",
       "html": "Uk Sim, Invited Seminar, KENTECH, 2026.11.05",
       "text": "Uk Sim, Invited Seminar, KENTECH, 2026.11.05",
@@ -51323,7 +51323,7 @@
       "text_ko": "KENTECH 초청 발표"
      },
      {
-      "num": 428,
+      "num": 429,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Seonghyeon Park, Jinuk Choi, Uk Sim, \"Composition-Dependent NiCoO2 Microcube Electrodes for Energy-Efficient Electrochemical Nitrate-to-Ammonia Conversion\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Hyojung Lim, Seonghyeon Park, Jinuk Choi, Uk Sim, \"Composition-Dependent NiCoO2 Microcube Electrodes for Energy-Efficient Electrochemical Nitrate-to-Ammonia Conversion\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -51334,7 +51334,7 @@
       "date": "2026.11"
      },
      {
-      "num": 427,
+      "num": 428,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Seonghyeon Park, Uk Sim, \"Chalcogen Engineering of Mo-Based Dichalcogenides for Selective Nitrate-to-Ammonia Electrosynthesis\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Seonghyeon Park, Uk Sim, \"Chalcogen Engineering of Mo-Based Dichalcogenides for Selective Nitrate-to-Ammonia Electrosynthesis\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -51345,7 +51345,7 @@
       "date": "2026.11"
      },
      {
-      "num": 426,
+      "num": 427,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Seonghyeon Park, Uk Sim, \"High-Entropy Spinel Oxide as a Bifunctional Electrocatalyst for Nitrate-to-Ammonia Conversion\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Seonghyeon Park, Uk Sim, \"High-Entropy Spinel Oxide as a Bifunctional Electrocatalyst for Nitrate-to-Ammonia Conversion\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -51356,7 +51356,7 @@
       "date": "2026.11"
      },
      {
-      "num": 425,
+      "num": 426,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim, \"Multimetallic CoNiCuRu/MWCNT Catalysts for Electrochemical Ammonia Synthesis via Nitrate Reduction\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim, \"Multimetallic CoNiCuRu/MWCNT Catalysts for Electrochemical Ammonia Synthesis via Nitrate Reduction\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -51367,7 +51367,7 @@
       "date": "2026.11"
      },
      {
-      "num": 424,
+      "num": 425,
       "type": "Conference Presentation",
       "html": "Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim, \"Anion-Vacancy-Rich High-Entropy Dichalcogenide as an Efficient Urea Oxidation Electrocatalyst for Hydrogen Production\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
       "text": "Jinuk Choi, Hyojung Lim, Seonghyeon Park, Uk Sim, \"Anion-Vacancy-Rich High-Entropy Dichalcogenide as an Efficient Urea Oxidation Electrocatalyst for Hydrogen Production\", 2026.11, Korean Electrochemical Society (KECS) 2026 Fall Meeting, Rep. of Korea",
@@ -51378,7 +51378,7 @@
       "date": "2026.11"
      },
      {
-      "num": 423,
+      "num": 424,
       "type": "Invited Presentation",
       "html": "Uk Sim*, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production and System Integration\", 2026.10.28~30, Fall Annual Conference of KIM 2026, Daejeon, Rep of Korea",
       "text": "Uk Sim*, \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production and System Integration\", 2026.10.28~30, Fall Annual Conference of KIM 2026, Daejeon, Rep of Korea",
@@ -51386,7 +51386,7 @@
       "year": 2026
      },
      {
-      "num": 422,
+      "num": 423,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Taeyong An, and Uk Sim*, \"탄소중립을 위한 폐질산염 활용 전기화학적 암모니아 생산 고엔트로피 촉매 개발\", 2026.10.28~30, Fall Annual Conference of KIM 2026, Daejeon, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Taeyong An, and Uk Sim*, \"탄소중립을 위한 폐질산염 활용 전기화학적 암모니아 생산 고엔트로피 촉매 개발\", 2026.10.28~30, Fall Annual Conference of KIM 2026, Daejeon, Rep of Korea",
@@ -51394,7 +51394,7 @@
       "year": 2026
      },
      {
-      "num": 421,
+      "num": 422,
       "type": "Conference Presentation",
       "html": "Taeyong An, and Uk Sim*, \"Hydration-Mediated Electronic Coupling Enables Tunable Narrow-Band Emission from Zeolite-Confined Lead Halide Quantum Dots\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
       "text": "Taeyong An, and Uk Sim*, \"Hydration-Mediated Electronic Coupling Enables Tunable Narrow-Band Emission from Zeolite-Confined Lead Halide Quantum Dots\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
@@ -51402,7 +51402,7 @@
       "year": 2026
      },
      {
-      "num": 420,
+      "num": 421,
       "type": "Conference Presentation",
       "html": "Jinuk Choi,  Hyojung Lim, Taeyong An, and Uk Sim*, \"Multimetallic CoNiCuRu/MWCNT Electrocatalysts for Efficient Nitrate-to-Ammonia Conversion under Ambient Conditions\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
       "text": "Jinuk Choi,  Hyojung Lim, Taeyong An, and Uk Sim*, \"Multimetallic CoNiCuRu/MWCNT Electrocatalysts for Efficient Nitrate-to-Ammonia Conversion under Ambient Conditions\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
@@ -51410,7 +51410,7 @@
       "year": 2026
      },
      {
-      "num": 419,
+      "num": 420,
       "type": "Conference Presentation",
       "html": "Hyojung Lim, Jinuk Choi, Taeyong An, and Uk Sim*, \"Bifunctional MoSSe Electrocatalyst for Nitrate-to-Ammonia Conversion and Oxygen Evolution in a Zero-Gap System\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
       "text": "Hyojung Lim, Jinuk Choi, Taeyong An, and Uk Sim*, \"Bifunctional MoSSe Electrocatalyst for Nitrate-to-Ammonia Conversion and Oxygen Evolution in a Zero-Gap System\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
@@ -51418,7 +51418,7 @@
       "year": 2026
      },
      {
-      "num": 418,
+      "num": 419,
       "type": "Conference Presentation",
       "html": "Junho Shim, Seonghyeon Park, Taeyong An, and Uk Sim*, \"그린 수소 생산을 위한 선택적 전기화학적 질산염-암모니아 전환용 망간 산화물 상 리튬 부화 니켈-철 나노 합금의 데이터 주도형 기계학습 유도 설계\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
       "text": "Junho Shim, Seonghyeon Park, Taeyong An, and Uk Sim*, \"그린 수소 생산을 위한 선택적 전기화학적 질산염-암모니아 전환용 망간 산화물 상 리튬 부화 니켈-철 나노 합금의 데이터 주도형 기계학습 유도 설계\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
@@ -51426,12 +51426,24 @@
       "year": 2026
      },
      {
-      "num": 417,
+      "num": 418,
       "type": "Conference Presentation",
       "html": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Taeyong An, and Uk Sim*, \"조성 제어 기반 마이크로큐브형 니켈-코발트 산화물 전극의 물질전달 향상을 통한 고효율 전기화학적 질산염-암모니아 전환\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
       "text": "Seonghyeon Park, Hyojung Lim, Jinuk Choi, Taeyong An, and Uk Sim*, \"조성 제어 기반 마이크로큐브형 니켈-코발트 산화물 전극의 물질전달 향상을 통한 고효율 전기화학적 질산염-암모니아 전환\", 2026.10.14~16, 2026 Korean Solar Energy Society Fall Conference, Boryeong, Rep of Korea",
       "invited": false,
       "year": 2026
+     },
+     {
+      "num": 417,
+      "type": "Invited Lecture",
+      "html": "Uk Sim, 현대제철 수전해 강의, 2026.10.01",
+      "text": "Uk Sim, 현대제철 수전해 강의, 2026.10.01",
+      "invited": true,
+      "year": 2026,
+      "src": "calendar",
+      "fmt": "",
+      "date": "2026.10.01",
+      "text_ko": "현대제철 수전해 강의"
      },
      {
       "num": 416,
@@ -54997,7 +55009,7 @@
     ]
    }
   ],
-  "count": 456,
+  "count": 457,
   "roles": [
    {
     "date": "2026.11.18-20",
@@ -57352,6 +57364,13 @@
      "kind": "talk",
      "text": "Prof. Uk Sim — \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production and System Integration\", Fall Annual Conference of KIM 2026, Daejeon, Rep of Korea",
      "text_ko": "심욱 교수 — \"Advanced Catalytic Materials For Efficient Hydrogen Carrier Production and System Integration\", Fall Annual Conference of KIM 2026, Daejeon, Rep of Korea (초청강연)",
+     "page": "presentation"
+    },
+    {
+     "date": "2026.10.01",
+     "kind": "talk",
+     "text": "Prof. Uk Sim — 현대제철 수전해 강의",
+     "text_ko": "심욱 교수 — 현대제철 수전해 강의",
      "page": "presentation"
     },
     {
@@ -60641,7 +60660,7 @@
   "publications_listed": 168,
   "patents_registered": 17,
   "patents_applications": 30,
-  "presentations": 456,
+  "presentations": 457,
   "awards": 78,
   "covers": 25,
   "projects": 27,

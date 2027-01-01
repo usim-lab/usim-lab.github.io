@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T14:40Z",
+ "updated": "2027-01-01T23:21Z",
  "sources": {
   "sheet": "ok",
-  "calendar": "calendar: 10 new talks, 0 new chair/judge lines, 5 classes; 4 evaluation-type lines left out",
+  "calendar": "calendar: 11 new talks, 0 new chair/judge lines, 5 classes; 4 evaluation-type lines left out",
   "inbox": "ok: 0 ticked rows",
   "conflist": "ok: 240 conferences, 7 invited talks and 1 organizer roles of the professor",
-  "saint": "kept (URLError)"
+  "saint": "kept (HTTPError 503)"
  },
  "sheet": [
   {
@@ -4766,6 +4766,16 @@
     "type": "Invited Seminar",
     "text": "Uk Sim, Invited Seminar, Department of Materials Science and Engineering, Korea University, 2026.12.08",
     "text_ko": "고려대학교 신소재공학과 초청 세미나"
+   },
+   {
+    "src": "calendar",
+    "date": "2026.10.01",
+    "year": 2026,
+    "month": 10,
+    "key": "84fa589ee2995621",
+    "text": "Uk Sim, 현대제철 수전해 강의, 2026.10.01",
+    "text_ko": "현대제철 수전해 강의",
+    "type": "Invited Lecture"
    },
    {
     "src": "calendar",
